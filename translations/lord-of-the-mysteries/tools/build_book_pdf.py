@@ -78,6 +78,21 @@ def display_pt(text, want, floor=MIN_HEADING_PT):
     return round(pt, 1)
 
 
+class _Block(Flowable):
+    """Fixed vertical space; unlike Spacer it also works at a frame's top."""
+
+    def __init__(self, height):
+        Flowable.__init__(self)
+        self.height = height
+
+    def wrap(self, aw, ah):
+        self.width = aw
+        return aw, self.height
+
+    def draw(self):
+        pass
+
+
 def _esc(text):
     """Rye has no bold and no italic, so display strings go in as plain text.
 
@@ -290,14 +305,14 @@ def build(pdf_path, chapters, toc_pages=None):
     for path, caption, (w, h), own in front:
         plate(path, w, h, caption, own)
 
-    story += [Spacer(1, 56 * mm),
+    story += [_Block(58 * mm),          # optical centre, not a top-aligned block
              Paragraph(_esc(TITLE_TEXT), _title_style()),
-             Spacer(1, 4 * mm),
+             Spacer(1, 5 * mm),
              Paragraph(_esc('Vol. 1: Clown — Hinglish anuvaad'), _sub_style()),
-             Spacer(1, 3 * mm),
+             Spacer(1, 3.5 * mm),
              Paragraph(_esc('Hindi-first · Roman script · Converter'),
                        S['tagline']),
-             Spacer(1, 4 * mm),
+             Spacer(1, 5 * mm),
              Paragraph(f'{len(chapters)} adhyaay anuvaad ho chuke hain',
                        S['label']),
              PageBreak(),
@@ -311,7 +326,8 @@ def build(pdf_path, chapters, toc_pages=None):
             story.append(Paragraph(
                 f'{html.escape(text)} <font color="#c9c0ae">{dots}</font> '
                 f'{tail}', S['toc']))
-    story.append(PageBreak())
+    # no PageBreak here: every chapter opens with its own, and stacking the two
+    # left one blank page between the contents and Chapter 1
 
     for kind, text in blocks:
         if kind == 'chapter':
