@@ -1,0 +1,27 @@
+{
+  "document_id": "14mlNBH2jJYkkdtOXtCwHDdAM4PNPQLtLEmB3EftnJ_w",
+  "title": "Lord of the Mysteries \u2014 Vol. 1: Clown (Hinglish)",
+  "url": "https://docs.google.com/document/d/14mlNBH2jJYkkdtOXtCwHDdAM4PNPQLtLEmB3EftnJ_w/edit",
+  "tab_id": "t.0",
+  "header_id": "kix.if1cf4o09jvv",
+  "doc_end_index": 64635,
+  "chapters_appended": 5,
+  "chapter_spans": {
+    "1": [95, 114],
+    "2": [10521, 10542],
+    "3": [23372, 23391],
+    "4": [36085, 36107],
+    "5": [50912, 50930]
+  },
+  "next_chapter_start_index": 64635,
+  "formatting": {
+    "page": "A5 420x595pt, margins 45pt",
+    "body": "EB Garamond 400, 11pt, justified, lineSpacing 145, spaceBelow 6pt",
+    "chapter": "HEADING_1, EB Garamond 700, 17pt, #8c1f28, centered, pageBreakBefore, keepWithNext",
+    "title": "26pt bold #8c1f28 centered",
+    "subtitle": "12pt italic muted centered",
+    "footnote": "8pt muted left-aligned",
+    "header": "Lord of the Mysteries \u00b7 Hinglish, 8pt italic centered"
+  },
+  "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'"
+}
