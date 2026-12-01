@@ -29,53 +29,123 @@ _sys.path.insert(0, str(Path(__file__).resolve().parent))
 from book_matter import plates as _plates  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[3]
 CHAPTERS = ROOT / 'batches' / 'chapters'
-FONT_DIR = Path(__file__).resolve().parent / 'fonts'
+FONT_DIR = REPO / 'assets' / 'fonts'
 OUT_DIR = ROOT / 'book'
 OUT_NAME = 'Lord-of-the-Mysteries-Vol-1-Hinglish.pdf'
+MIN_HEADING_PT = 13.0
 
 TITLE = 'Lord of the Mysteries'
 SUBTITLE = 'Vol. 1: Clown — Hinglish anuvaad'
+# On the title page the words are set as two blocks: the wide all-caps line
+# needs the auto-shrink budget, so 'Vol. 1: Clown' stays a separate stamp.
+TITLE_TEXT = 'Lord of the Mysteries'
 
 CRIMSON = colors.HexColor('#8c1f28')
 INK = colors.HexColor('#1b1a17')
 MUTED = colors.HexColor('#8a8272')
 RULE = colors.HexColor('#d8cfbc')
 
-for name, file in (('Body', 'Vera.ttf'), ('Body-Bold', 'VeraBd.ttf'),
-                   ('Body-Italic', 'VeraIt.ttf'),
-                   ('Body-BoldItalic', 'VeraBI.ttf')):
+for name, file in (('Body', 'EBGaramond-Regular.ttf'),
+                   ('Body-Bold', 'EBGaramond-Bold.ttf'),
+                   ('Body-Italic', 'EBGaramond-Regular-Italic.ttf'),
+                   ('Body-BoldItalic', 'EBGaramond-Bold-Italic.ttf')):
     pdfmetrics.registerFont(TTFont(name, FONT_DIR / file))
 pdfmetrics.registerFontFamily('Body', normal='Body', bold='Body-Bold',
                               italic='Body-Italic',
                               boldItalic='Body-BoldItalic')
 
+# Display face: Rye (SIL OFL). Victorian inline slab -- used only where the
+# text is a signpost, never for sentences: its hatched white inner line turns
+# to noise under ~12pt, and it has no bold/italic and no Devanagari.
+pdfmetrics.registerFont(TTFont('Display', FONT_DIR / 'Rye-Regular.ttf'))
+
+# Widest line a centred heading may occupy inside the frame. Rye is a very
+# wide face ("To Be Continued — Faceless" is 367pt at 26pt); anything longer
+# wraps into a broken block, so headings auto-shrink instead.
+# Frames carry 6pt padding on each side by default, so the usable width is
+# narrower than the page minus margins -- forgetting that made the title wrap.
+FRAME_PADDING = 6
+FRAME_W = A5[0] - 2 * (16 * mm) - 2 * FRAME_PADDING
+
+
+def display_pt(text, want, floor=MIN_HEADING_PT):
+    """Largest size <= `want` at which `text` still fits on one line."""
+    pt = want
+    while pt > floor and pdfmetrics.stringWidth(text, 'Display', pt) > FRAME_W:
+        pt -= 0.5
+    return round(pt, 1)
+
+
+def _esc(text):
+    """Rye has no bold and no italic, so display strings go in as plain text.
+
+    ReportLab would otherwise fake-bold inside a Rye paragraph, which is the
+    one thing this face cannot survive.
+    """
+    return html.escape(text, quote=False).replace('**', '')
+
+
+def _display_style(name, text, want, **kw):
+    pt = display_pt(text, want)
+    return ParagraphStyle(name, fontName='Display', fontSize=pt,
+                          leading=round(pt * 1.32, 1), textColor=CRIMSON,
+                          alignment=TA_CENTER, **kw)
+
+
+# Display sizes mirror the Google Doc's plan (tools/docs_type_plan.py), which
+# is measured in text-box pixels: pt = px / 2 because A5 is 420pt wide and the
+# Doc's text box is 800px. Keeping one table means the two editions agree.
+TITLE_PT = 14.5        # Doc: 29px
+SUBTITLE_PT = 11.5     # Doc: 23px
+CHAPTER_PT = 10.5      # Doc: 21px, matches the Doc's Heading 1
+
+
+def _title_style():
+    return _display_style('title', TITLE_TEXT, TITLE_PT, spaceAfter=2)
+
+
+def _sub_style():
+    return _display_style('sub', 'Vol. 1: Clown — Hinglish anuvaad', SUBTITLE_PT)
+
+
+def _chapter_style(text):
+    return _display_style('chapter', text, CHAPTER_PT, spaceBefore=4,
+                          spaceAfter=15)
+
+
+def _section_style(text, want=TITLE_PT):
+    return _display_style('section', text, want, spaceAfter=4)
+
 PAGE_W, PAGE_H = A5
 MARGIN = 16 * mm
 
+# Styles that never use the display face live here. Display styles (title,
+# subtitle, chapter, section marks) are built per string by _display_style so
+# a long heading can shrink instead of wrapping into a broken 3-line block.
 S = {
-    'title': ParagraphStyle('title', fontName='Body-Bold', fontSize=23,
-                            leading=30, textColor=CRIMSON,
+    'tagline': ParagraphStyle('tagline', fontName='Body-Italic', fontSize=11.5,
+                              leading=17, textColor=colors.HexColor('#4a453c'),
+                              alignment=TA_CENTER),
+    'label': ParagraphStyle('label', fontName='Body', fontSize=8.6,
+                            leading=12.5, textColor=MUTED,
                             alignment=TA_CENTER),
-    'sub': ParagraphStyle('sub', fontName='Body-Italic', fontSize=11.5,
-                          leading=17, textColor=colors.HexColor('#4a453c'),
-                          alignment=TA_CENTER),
-    'label': ParagraphStyle('label', fontName='Body', fontSize=7.6,
-                            leading=12, textColor=MUTED,
-                            alignment=TA_CENTER),
-    'chapter': ParagraphStyle('chapter', fontName='Body-Bold', fontSize=14.5,
-                              leading=20, textColor=CRIMSON,
-                              alignment=TA_CENTER, spaceBefore=4,
-                              spaceAfter=15),
-    'body': ParagraphStyle('body', fontName='Body', fontSize=9.6, leading=15,
+    # a section mark, not a title: 15pt keeps it the same weight as the
+    # chapter headings instead of shouting over the title page
+    'contents': ParagraphStyle('contents', fontName='Display', fontSize=15,
+                               leading=21, textColor=CRIMSON,
+                               alignment=TA_CENTER, spaceAfter=14),
+    'body': ParagraphStyle('body', fontName='Body', fontSize=10,
+                           leading=15.4,
                            textColor=INK, alignment=TA_JUSTIFY,
-                           spaceAfter=5.5),
-    'footnote': ParagraphStyle('footnote', fontName='Body', fontSize=7.6,
-                               leading=11,
+                           spaceAfter=5.5, hyphenationLang=''),
+    'footnote': ParagraphStyle('footnote', fontName='Body', fontSize=8.2,
+                               leading=11.6,
                                textColor=colors.HexColor('#4a453c'),
                                alignment=TA_JUSTIFY, spaceBefore=12,
                                spaceAfter=6, leftIndent=2),
-    'toc': ParagraphStyle('toc', fontName='Body', fontSize=9.4, leading=15.5,
+    'toc': ParagraphStyle('toc', fontName='Body', fontSize=9.6, leading=15.5,
                           textColor=INK),
 }
 
@@ -132,19 +202,36 @@ class BookDoc(BaseDocTemplate):
 
 
 class EndMark(Flowable):
+    """Closing mark on the last page: a display-face stamp, not a footnote."""
+
+    TEXT = 'Itna hi anuvaad hua hai'
+
     def wrap(self, aw, ah):
         self.width = aw
-        return aw, 30
+        self.pt = display_pt(self.TEXT, 13)
+        self.h = self.pt * 1.6
+        return aw, self.h + 26
 
     def draw(self):
-        self.canv.setStrokeColor(RULE)
-        self.canv.setLineWidth(0.6)
-        self.canv.line(self.width / 2 - 20, 20, self.width / 2 + 20, 20)
-        self.canv.setFont('Body', 7.2)
-        self.canv.setFillColor(MUTED)
-        self.canv.drawCentredString(
-            self.width / 2, 7, 'ITNA HI ANUVAAD HUA HAI — aage ke adhyaay aate '
-                               'rahenge')
+        c = self.canv
+        pt = self.pt
+        c.setFont('Display', pt)
+        c.setFillColor(CRIMSON)
+        c.drawCentredString(self.width / 2, 20, self.TEXT)
+        # short rules either side of the mark, sized to the text
+        tw = pdfmetrics.stringWidth(self.TEXT, 'Display', pt)
+        c.setStrokeColor(RULE)
+        c.setLineWidth(0.6)
+        y = 20 + pt * 0.34
+        for x0, x1 in ((self.width / 2 - tw / 2 - 26,
+                        self.width / 2 - tw / 2 - 8),
+                       (self.width / 2 + tw / 2 + 8,
+                        self.width / 2 + tw / 2 + 26)):
+            c.line(x0, y, x1, y)
+        c.setFont('Body-Italic', 8.2)
+        c.setFillColor(MUTED)
+        c.drawCentredString(self.width / 2, 4,
+                            'aage ke adhyaay aate rahenge')
 
 
 def build(pdf_path, chapters, toc_pages=None):
@@ -166,10 +253,17 @@ def build(pdf_path, chapters, toc_pages=None):
             canvas.drawRightString(PAGE_W - MARGIN, 11 * mm, str(doc.page))
         canvas.restoreState()
 
+    # initialFontName: ReportLab opens every page with "BT /F1 <size> Tf" even
+    # when nothing draws in it, and its default initial font is Helvetica --
+    # an unembedded base-14 face that landed in the resources of all 66 pages.
+    # Starting from the embedded body face keeps every font in the file
+    # embedded, which is what print shops check for.
     doc = BookDoc(str(pdf_path), pagesize=A5, leftMargin=MARGIN,
                   rightMargin=MARGIN, topMargin=22 * mm, bottomMargin=18 * mm,
                   title=f'{TITLE} — {SUBTITLE}', author='Converter',
-                  subject='Hinglish translation of Vol. 1: Clown')
+                  subject='Hinglish translation of Vol. 1: Clown',
+                  initialFontName='Body', initialFontSize=10,
+                  initialLeading=15)
     frame = Frame(MARGIN, 18 * mm, PAGE_W - 2 * MARGIN, PAGE_H - 40 * mm,
                   id='main')
     doc.addPageTemplates([PageTemplate(id='page', frames=[frame],
@@ -182,7 +276,9 @@ def build(pdf_path, chapters, toc_pages=None):
         story.append(Image(str(path), width=w, height=h))
         if caption:
             story.append(Spacer(1, 2 * mm))
-            story.append(Paragraph(html.escape(caption), S['label']))
+            # section marks are signposts, so they wear the display face
+            story.append(Paragraph(_esc(caption),
+                                   _section_style(caption, want=15)))
         if own_page:
             story.append(PageBreak())
 
@@ -194,15 +290,18 @@ def build(pdf_path, chapters, toc_pages=None):
     for path, caption, (w, h), own in front:
         plate(path, w, h, caption, own)
 
-    story += [Spacer(1, 42 * mm),
-             Paragraph(html.escape(TITLE), S['title']),
-             Spacer(1, 5 * mm),
-             Paragraph(html.escape(SUBTITLE), S['sub']),
+    story += [Spacer(1, 56 * mm),
+             Paragraph(_esc(TITLE_TEXT), _title_style()),
              Spacer(1, 4 * mm),
-             Paragraph(f'{len(chapters)} adhyaay anuvaad ho chuke hain · '
-                       'Hindi-first, Roman script', S['label']),
+             Paragraph(_esc('Vol. 1: Clown — Hinglish anuvaad'), _sub_style()),
+             Spacer(1, 3 * mm),
+             Paragraph(_esc('Hindi-first · Roman script · Converter'),
+                       S['tagline']),
+             Spacer(1, 4 * mm),
+             Paragraph(f'{len(chapters)} adhyaay anuvaad ho chuke hain',
+                       S['label']),
              PageBreak(),
-             Paragraph('Contents', S['chapter'])]
+             Paragraph('Contents', S['contents'])]
 
     for kind, text in blocks:
         if kind == 'chapter':
@@ -214,11 +313,11 @@ def build(pdf_path, chapters, toc_pages=None):
                 f'{tail}', S['toc']))
     story.append(PageBreak())
 
-    first = True
     for kind, text in blocks:
         if kind == 'chapter':
             story.append(PageBreak())   # every chapter opens on a fresh page
-            story.append(Paragraph(inline(text), S['chapter']))
+            # display face: plain text only, never inline() markup
+            story.append(Paragraph(_esc(text), _chapter_style(text)))
         elif kind == 'footnote':
             story.append(Paragraph(inline(text), S['footnote']))
         else:
