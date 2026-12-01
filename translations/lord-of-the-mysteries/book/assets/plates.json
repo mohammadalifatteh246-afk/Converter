@@ -138,6 +138,14 @@
    "how": "extracted"
   },
   {
+   "file": "assets/map-tingen-spread.jpg",
+   "source_page": 2057,
+   "label": "Map — Tingen (full spread)",
+   "width": 822,
+   "height": 581,
+   "how": "spread half"
+  },
+  {
    "file": "assets/map-tingen-left.jpg",
    "source_page": 2057,
    "label": "Map — Tingen (left half)",
@@ -150,6 +158,14 @@
    "source_page": 2057,
    "label": "Map — Tingen (right half)",
    "width": 411,
+   "height": 581,
+   "how": "spread half"
+  },
+  {
+   "file": "assets/map-club-spread.jpg",
+   "source_page": 2058,
+   "label": "Map — Divination Club (full spread)",
+   "width": 822,
    "height": 581,
    "how": "spread half"
   },

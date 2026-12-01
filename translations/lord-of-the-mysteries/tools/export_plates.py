@@ -41,8 +41,10 @@ PLATES = [
     (2054, 'char-klein-scholar.jpg', 'Character — Klein Moretti, Seer'),
     (2055, 'char-klein-nighthawk.jpg', 'Character — Klein Moretti, Nighthawk'),
     (2056, 'char-dunn.jpg', 'Character — Dunn Smith'),
+    (2057, 'map-tingen-spread.jpg', 'Map — Tingen (full spread)'),
     (2057, 'map-tingen-left.jpg', 'Map — Tingen (left half)'),
     (2057, 'map-tingen-right.jpg', 'Map — Tingen (right half)'),
+    (2058, 'map-club-spread.jpg', 'Map — Divination Club (full spread)'),
     (2058, 'map-club-left.jpg', 'Map — Divination Club (left half)'),
     (2058, 'map-club-right.jpg', 'Map — Divination Club (right half)'),
     (2060, 'to-be-continued.png', 'To Be Continued — Faceless'),
@@ -71,10 +73,14 @@ def main(pdf):
             tmp.write_bytes(data)
             from PIL import Image
             with Image.open(tmp) as im:
+                im = im.convert('RGB')
                 w, h = im.size
-                box = (0, 0, w // 2, h) if name.endswith('left.jpg') \
-                    else (w // 2, 0, w, h)
-                im.convert('RGB').crop(box).save(dest, quality=93)
+                if name.endswith('spread.jpg'):
+                    im.save(dest, quality=93)
+                else:
+                    box = (0, 0, w // 2, h) if name.endswith('left.jpg') \
+                        else (w // 2, 0, w, h)
+                    im.crop(box).save(dest, quality=93)
             tmp.unlink()
             how = 'spread half'
         elif page_no in RENDER:

@@ -21,8 +21,12 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (BaseDocTemplate, Flowable, Frame, PageBreak,
-                                PageTemplate, Paragraph, Spacer)
+from reportlab.platypus import (BaseDocTemplate, Flowable, Frame, Image,
+                                PageBreak, PageTemplate, Paragraph, Spacer)
+
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from book_matter import plates as _plates  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CHAPTERS = ROOT / 'batches' / 'chapters'
@@ -171,7 +175,26 @@ def build(pdf_path, chapters, toc_pages=None):
     doc.addPageTemplates([PageTemplate(id='page', frames=[frame],
                                        onPage=deco)])
 
-    story = [Spacer(1, 42 * mm),
+    def plate(path, width, height, caption='', own_page=True):
+        """An original artwork page, kept at the source PDF's position."""
+        w, h = width, height
+        story.append(Spacer(1, 8 * mm))
+        story.append(Image(str(path), width=w, height=h))
+        if caption:
+            story.append(Spacer(1, 2 * mm))
+            story.append(Paragraph(html.escape(caption), S['label']))
+        if own_page:
+            story.append(PageBreak())
+
+    story = []
+
+    # ---- front matter, exactly as in the source PDF: cover, full cover,
+    #      copyright, synopsis (source p1, p3, p4, p5)
+    front = [p for p in _plates()][:4]
+    for path, caption, (w, h), own in front:
+        plate(path, w, h, caption, own)
+
+    story += [Spacer(1, 42 * mm),
              Paragraph(html.escape(TITLE), S['title']),
              Spacer(1, 5 * mm),
              Paragraph(html.escape(SUBTITLE), S['sub']),
@@ -194,14 +217,22 @@ def build(pdf_path, chapters, toc_pages=None):
     first = True
     for kind, text in blocks:
         if kind == 'chapter':
-            if not first:
-                story.append(PageBreak())
-            first = False
+            story.append(PageBreak())   # every chapter opens on a fresh page
             story.append(Paragraph(inline(text), S['chapter']))
         elif kind == 'footnote':
             story.append(Paragraph(inline(text), S['footnote']))
         else:
             story.append(Paragraph(inline(text), S['body']))
+    story.append(PageBreak())
+
+    # ---- back matter, exactly as in the source PDF (p2043-2061):
+    #      end of volume, pathways guide, image gallery, character cards,
+    #      the two map spreads, then the closing plates
+    for path, caption, (w, h), own in _plates()[4:]:
+        plate(path, w, h, caption or '', own if own else False)
+        if not own:
+            story.append(Spacer(1, 3 * mm))
+
     story.append(EndMark())
 
     doc.build(story)
