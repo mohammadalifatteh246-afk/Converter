@@ -26,6 +26,7 @@ Source: `Clown - LotM Vol. 1-compressed.pdf` — **2,061 pages, 213 chapters**.
 |---|---|---|---|
 | 1 | 16–67 (52 pages) | 1–5 (Crimson → Ritual) | ✅ done, verified |
 | 2 | 68–117 (50 pages) | 6–10 (Beyonder → The Norm) | ✅ done, Doc me live |
+| 3 | 123–170 (48 pages) | 11–15 (Real Culinary Skills → The Invitation) | ✅ done, Doc me live |
 
 Page 1–15 = blank + Table of Contents (headers, front/full cover, synopsis).
 Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na toote.
@@ -35,8 +36,8 @@ Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na to
 ```
 book/Lord-of-the-Mysteries-Vol-1-Hinglish.pdf   # ✅ print edition (A5 PDF)
 book/docs-payload.json         # ✅ Doc transfer payload (text + ranges)
-book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (48 + 57 + 135 + 20 requests)
-book/expected.txt              # ✅ Doc ka canonical text (132,290 chars)
+book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (53 + 67 + 188 + 3 requests, 21 plates)
+book/expected.txt              # ✅ Doc ka canonical text (190,315 chars)
 book/docs-plan.json            # ✅ per-chapter spans + style plan
 batches/
   batch01.pdf             # ✅ batch 1 ki A5 copy (50 pages)
@@ -45,9 +46,12 @@ batches/
   batch01.html            # book-jaisa reading copy (browser me kholein)
   batch01-meta.json       # pages, chapters, block counts, verification
   batch02-meta.json       # Ch 6–10 ka wahi record
+  batch03.pdf             # ✅ batch 3 ki A5 copy (45 pages)
+  batch03.md / .html      # Ch 11–15 reading copy
+  batch03-meta.json       # Ch 11–15 ka wahi record
   batch01-source.json     # extract kiya hua English source (audit ke liye)
   chapters/
-    ch01.md … ch10.md     # rendered Hinglish (deliverable)
+    ch01.md … ch15.md     # rendered Hinglish (deliverable)
     ch01-tr.json …        # block-aligned translations (editing ke liye)
     ch01-source.json …    # per-chapter English source (verification ke liye)
 tools/
@@ -106,7 +110,7 @@ apne aap jud jaate hain — naya chapter translate hote hi bas:
 Aur ye PDF dobara ban jati hai, saare chapters ke saath, fresh contents aur
 bookmarks ke saath. Koi manual jodna nahi.
 
-Abhi: **10 adhyaay · 108 pages** · PDF bookmarks (Ch 1–10) · A5.
+Abhi: **15 adhyaay · 146 pages** · PDF bookmarks (Ch 1–15) · A5.
 
 
 ## 📗 THE GOOGLE DOC BOOK (asli book — yahi badhti hai)
@@ -117,10 +121,10 @@ Abhi: **10 adhyaay · 108 pages** · PDF bookmarks (Ch 1–10) · A5.
 document_id : 1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk
 tab_id      : t.0
 header_id   : kix.if1cf4o09jvv
-end_index   : 132313
+end_index   : 190338
 ```
 
-Abhi: **10 adhyaay · 950 paragraphs · 132,290 characters · 133 italics · 2 footnotes · 21 plates.**
+Abhi: **15 adhyaay · 1,355 paragraphs · 190,315 characters · 188 italics · 3 footnotes · 21 plates.**
 Digits ke bawajood ye `docs-state.json`, `docs-applied.json` aur `doc_anchors.py`
 me record hain — live `find_text` hi ground truth hai.
 
@@ -135,7 +139,7 @@ me record hain — live `find_text` hi ground truth hai.
 | Contents + index | Rye 10.5 pt crimson, CENTER; Contents se page break |
 | Chapter headings | Rye 10.5 pt crimson |
 | Plate captions | Rye 7.5–14 pt, crimson (baday) ya muted `#4a4538` (chhote) |
-| Italic runs | 133 spans, true italic (sirf italic field, baaki style chhua nahi) |
+| Italic runs | 188 spans, true italic (sirf italic field, baaki style chhua nahi) |
 | Footnote | 8 pt, muted, non-italic |
 | Running header | *Lord of the Mysteries · Hinglish* — 8 pt italic, CENTER |
 

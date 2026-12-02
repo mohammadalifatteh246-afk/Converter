@@ -36,18 +36,23 @@ ANCHORS = {
     'chapter-8': ('Chapter 8: A New Era', 90972),
     'chapter-9': ('Chapter 9: The Notebook', 107050),
     'chapter-10': ('Chapter 10: The Norm', 120378),
-    'end-of-volume': ('End of Volume', 131974),
-    'pathways-guide': ('Pathways Guide', 131989),
-    'pathway-twilight': ('Twilight Giant Pathway', 132007),
-    'pathway-death': ('Death Pathway', 132030),
-    'pathway-darkness': ('Darkness Pathway', 132047),
-    'image-gallery': ('Image Gallery', 132067),
-    'to-be-continued': ('To Be Continued — Faceless', 132279),
-    'last-mark': ('·', 132308),
+    'chapter-11': ('Chapter 11: Real Culinary Skills', 131974),
+    'chapter-12': ('Chapter 12: Here Again', 143312),
+    'chapter-13': ('Chapter 13: Nighthawk', 153881),
+    'chapter-14': ('Chapter 14: The Medium', 164980),
+    'chapter-15': ('Chapter 15: The Invitation', 179396),
+    'end-of-volume': ('End of Volume', 189999),
+    'pathways-guide': ('Pathways Guide', 190014),
+    'pathway-twilight': ('Twilight Giant Pathway', 190032),
+    'pathway-death': ('Death Pathway', 190055),
+    'pathway-darkness': ('Darkness Pathway', 190072),
+    'image-gallery': ('Image Gallery', 190092),
+    'to-be-continued': ('To Be Continued — Faceless', 190304),
+    'last-mark': ('·', 190333),
 }
 
 # last line of the body, used to sanity-check the very end of the tab
-DOC_END = 132313
+DOC_END = 190338
 
 
 def paragraph_end(text: str, start: int) -> int:

@@ -1,7 +1,7 @@
 {
  "document_id": "1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk",
  "tab_id": "t.0",
- "order": "type (48) -> paragraph (57) -> italics+footnotes (135) -> images (20, descending index). Images were inserted last so no index drift affects earlier requests; text style requests never shift indices.",
+ "order": "type (48+5) -> paragraph (57+10) -> italics+footnotes (135+56) -> images (21, descending index). Batch 3 inserts no image; its body went in before 'End of Volume' and shifted every back-matter index +58,025.",
  "type_requests": [
   {
    "updateTextStyle": {
@@ -1490,6 +1490,161 @@
     },
     "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
    }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 131974,
+     "endIndex": 132006,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "bold": false,
+     "italic": false,
+     "fontSize": {
+      "magnitude": 10.5,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.549,
+        "green": 0.122,
+        "blue": 0.157
+       }
+      }
+     },
+     "weightedFontFamily": {
+      "fontFamily": "Rye",
+      "weight": 400
+     }
+    },
+    "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 143312,
+     "endIndex": 143334,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "bold": false,
+     "italic": false,
+     "fontSize": {
+      "magnitude": 10.5,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.549,
+        "green": 0.122,
+        "blue": 0.157
+       }
+      }
+     },
+     "weightedFontFamily": {
+      "fontFamily": "Rye",
+      "weight": 400
+     }
+    },
+    "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 153881,
+     "endIndex": 153899,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "bold": false,
+     "italic": false,
+     "fontSize": {
+      "magnitude": 10.5,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.549,
+        "green": 0.122,
+        "blue": 0.157
+       }
+      }
+     },
+     "weightedFontFamily": {
+      "fontFamily": "Rye",
+      "weight": 400
+     }
+    },
+    "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 164980,
+     "endIndex": 165001,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "bold": false,
+     "italic": false,
+     "fontSize": {
+      "magnitude": 10.5,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.549,
+        "green": 0.122,
+        "blue": 0.157
+       }
+      }
+     },
+     "weightedFontFamily": {
+      "fontFamily": "Rye",
+      "weight": 400
+     }
+    },
+    "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 179396,
+     "endIndex": 179418,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "bold": false,
+     "italic": false,
+     "fontSize": {
+      "magnitude": 10.5,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.549,
+        "green": 0.122,
+        "blue": 0.157
+       }
+      }
+     },
+     "weightedFontFamily": {
+      "fontFamily": "Rye",
+      "weight": 400
+     }
+    },
+    "fields": "bold,italic,fontSize,foregroundColor,weightedFontFamily"
+   }
   }
  ],
  "paragraph_requests": [
@@ -2296,6 +2451,151 @@
      "pageBreakBefore": true
     },
     "fields": "alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 131974,
+     "endIndex": 132006,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "HEADING_1",
+     "alignment": "CENTER",
+     "pageBreakBefore": true
+    },
+    "fields": "namedStyleType,alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 143312,
+     "endIndex": 143334,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "HEADING_1",
+     "alignment": "CENTER",
+     "pageBreakBefore": true
+    },
+    "fields": "namedStyleType,alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 153881,
+     "endIndex": 153899,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "HEADING_1",
+     "alignment": "CENTER",
+     "pageBreakBefore": true
+    },
+    "fields": "namedStyleType,alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 164980,
+     "endIndex": 165001,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "HEADING_1",
+     "alignment": "CENTER",
+     "pageBreakBefore": true
+    },
+    "fields": "namedStyleType,alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 179396,
+     "endIndex": 179418,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "HEADING_1",
+     "alignment": "CENTER",
+     "pageBreakBefore": true
+    },
+    "fields": "namedStyleType,alignment,pageBreakBefore"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 132006,
+     "endIndex": 143312,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "NORMAL_TEXT",
+     "alignment": "JUSTIFIED"
+    },
+    "fields": "namedStyleType,alignment"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 143335,
+     "endIndex": 153881,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "NORMAL_TEXT",
+     "alignment": "JUSTIFIED"
+    },
+    "fields": "namedStyleType,alignment"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 153899,
+     "endIndex": 164980,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "NORMAL_TEXT",
+     "alignment": "JUSTIFIED"
+    },
+    "fields": "namedStyleType,alignment"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 165002,
+     "endIndex": 179396,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "NORMAL_TEXT",
+     "alignment": "JUSTIFIED"
+    },
+    "fields": "namedStyleType,alignment"
+   }
+  },
+  {
+   "updateParagraphStyle": {
+    "range": {
+     "startIndex": 179418,
+     "endIndex": 189999,
+     "tabId": "t.0"
+    },
+    "paragraphStyle": {
+     "namedStyleType": "NORMAL_TEXT",
+     "alignment": "JUSTIFIED"
+    },
+    "fields": "namedStyleType,alignment"
    }
   }
  ],
@@ -4028,6 +4328,721 @@
     },
     "fields": "italic"
    }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 132007,
+     "endIndex": 132121,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 132291,
+     "endIndex": 132400,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 132401,
+     "endIndex": 132434,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 132435,
+     "endIndex": 132498,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 132836,
+     "endIndex": 132979,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 133694,
+     "endIndex": 133777,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 136748,
+     "endIndex": 136789,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 136790,
+     "endIndex": 136921,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 142474,
+     "endIndex": 142554,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 143335,
+     "endIndex": 143436,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 144019,
+     "endIndex": 144025,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 144026,
+     "endIndex": 144039,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 144232,
+     "endIndex": 144288,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 144375,
+     "endIndex": 144469,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 146093,
+     "endIndex": 146143,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 146346,
+     "endIndex": 146486,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 149091,
+     "endIndex": 149132,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 150167,
+     "endIndex": 150235,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 150506,
+     "endIndex": 150640,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 151112,
+     "endIndex": 151129,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 152119,
+     "endIndex": 152180,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 152454,
+     "endIndex": 152604,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 153903,
+     "endIndex": 153908,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 154194,
+     "endIndex": 154470,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 155224,
+     "endIndex": 155418,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 155618,
+     "endIndex": 155684,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 155748,
+     "endIndex": 155862,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 157089,
+     "endIndex": 157227,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 158073,
+     "endIndex": 158122,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 158123,
+     "endIndex": 158196,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 158758,
+     "endIndex": 158859,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 158941,
+     "endIndex": 159074,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 159256,
+     "endIndex": 159305,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 159490,
+     "endIndex": 159548,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 164088,
+     "endIndex": 164162,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 164163,
+     "endIndex": 164211,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 164212,
+     "endIndex": 164246,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 165003,
+     "endIndex": 165124,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 167016,
+     "endIndex": 167205,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 167977,
+     "endIndex": 168024,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 168321,
+     "endIndex": 168528,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 168903,
+     "endIndex": 169055,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 169209,
+     "endIndex": 169269,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 169826,
+     "endIndex": 169908,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 173140,
+     "endIndex": 173365,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 175879,
+     "endIndex": 175907,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 175908,
+     "endIndex": 175971,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 178064,
+     "endIndex": 178187,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 178188,
+     "endIndex": 178249,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 178910,
+     "endIndex": 178989,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 179534,
+     "endIndex": 179693,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 180904,
+     "endIndex": 181117,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 181388,
+     "endIndex": 181499,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 184742,
+     "endIndex": 184925,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 187286,
+     "endIndex": 187312,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": true
+    },
+    "fields": "italic"
+   }
   }
  ],
  "footnote_requests": [
@@ -4062,6 +5077,32 @@
     "range": {
      "startIndex": 78211,
      "endIndex": 78231,
+     "tabId": "t.0"
+    },
+    "textStyle": {
+     "italic": false,
+     "fontSize": {
+      "magnitude": 8,
+      "unit": "PT"
+     },
+     "foregroundColor": {
+      "color": {
+       "rgbColor": {
+        "red": 0.29,
+        "green": 0.27,
+        "blue": 0.235
+       }
+      }
+     }
+    },
+    "fields": "italic,fontSize,foregroundColor"
+   }
+  },
+  {
+   "updateTextStyle": {
+    "range": {
+     "startIndex": 179197,
+     "endIndex": 179395,
      "tabId": "t.0"
     },
     "textStyle": {
@@ -4485,5 +5526,32 @@
    }
   }
  ],
- "note": "Images were inserted in descending index order, but the front cover sits at index 1 and was inserted last, which shifted every later index by +1; text styles and paragraph styles move with the text, so nothing needed re-applying."
+ "note": "Images were inserted in descending index order, but the front cover sits at index 1 and was inserted last, which shifted every later index by +1; text styles and paragraph styles move with the text, so nothing needed re-applying.",
+ "batch3": {
+  "chapters": "11-15",
+  "blocks": 405,
+  "chars": 58025,
+  "body_span": [
+   131974,
+   189999
+  ],
+  "insert_points": [
+   131974,
+   143312,
+   153881,
+   164980,
+   179396
+  ],
+  "headings": [
+   "Chapter 11: Real Culinary Skills",
+   "Chapter 12: Here Again",
+   "Chapter 13: Nighthawk",
+   "Chapter 14: The Medium",
+   "Chapter 15: The Invitation"
+  ],
+  "italics": 55,
+  "footnotes": 1,
+  "images": 0,
+  "verified": "find_text: each chapter title exactly 1 match; 'End of Volume' -> 189999; 'To Be Continued — Faceless' -> 190304; end index 190338"
+ }
 }
