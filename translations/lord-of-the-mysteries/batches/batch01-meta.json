@@ -1,0 +1,55 @@
+{
+ "batch": 1,
+ "source_pdf": "Clown - LotM Vol. 1-compressed.pdf",
+ "source_pages": "16-67",
+ "page_count": 52,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Crimson",
+   "pages": "16-24",
+   "blocks": 74
+  },
+  {
+   "chapter": 2,
+   "title": "Situation",
+   "pages": "25-34",
+   "blocks": 78
+  },
+  {
+   "chapter": 3,
+   "title": "Melissa",
+   "pages": "35-43",
+   "blocks": 70
+  },
+  {
+   "chapter": 4,
+   "title": "Divination",
+   "pages": "44-55",
+   "blocks": 102
+  },
+  {
+   "chapter": 5,
+   "title": "Ritual",
+   "pages": "56-67",
+   "blocks": 106
+  }
+ ],
+ "totals": {
+  "blocks": 430,
+  "source_words": 10801,
+  "hinglish_words": 11660
+ },
+ "verification": "all 5 chapters: OK — shape preserved (heading / italic / footnote parity, no merged or split paragraphs)",
+ "glossary": "../glossary.json",
+ "next_batch": {
+  "batch": 2,
+  "source_pages": "68-117",
+  "starts_at": "Chapter 6: Beyonder"
+ },
+ "deliverables": {
+  "pdf": "batches/batch01.pdf (50 pages, A5, print-ready)",
+  "html": "batches/batch01.html (browser reading copy)",
+  "markdown": "batches/batch01.md"
+ }
+}

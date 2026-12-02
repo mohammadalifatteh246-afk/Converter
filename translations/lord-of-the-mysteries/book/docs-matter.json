@@ -1,0 +1,1038 @@
+{
+ "document_id": "14mlNBH2jJYkkdtOXtCwHDdAM4PNPQLtLEmB3EftnJ_w",
+ "steps": [
+  {
+   "id": "index-text",
+   "insert_at": 771,
+   "text": "Contents\nFRONT COVER\nFULL COVER\nVOLUME 1: CLOWN\nCOPYRIGHT\nSYNOPSIS\nCHAPTER 1: CRIMSON\nCHAPTER 2: SITUATION\nCHAPTER 3: MELISSA\nCHAPTER 4: DIVINATION\nCHAPTER 5: RITUAL\nEND OF VOLUME\nPATHWAYS GUIDE\nIMAGE GALLERY\nCHARACTER CARDS\nMAPS — TINGEN · DIVINATION CLUB\nTO BE CONTINUED: FACELESS\n\n\n\n",
+   "requests": [
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 771,
+       "endIndex": 780
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": true
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 771,
+       "endIndex": 779
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": true,
+       "fontSize": {
+        "magnitude": 17,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.549,
+          "green": 0.122,
+          "blue": 0.157
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 700
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 780,
+       "endIndex": 792
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 780,
+       "endIndex": 791
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 792,
+       "endIndex": 803
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 792,
+       "endIndex": 802
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 803,
+       "endIndex": 819
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 803,
+       "endIndex": 818
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 819,
+       "endIndex": 829
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 819,
+       "endIndex": 828
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 829,
+       "endIndex": 838
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 829,
+       "endIndex": 837
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 838,
+       "endIndex": 857
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 838,
+       "endIndex": 856
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 857,
+       "endIndex": 878
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 857,
+       "endIndex": 877
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 878,
+       "endIndex": 897
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 878,
+       "endIndex": 896
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 897,
+       "endIndex": 919
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 897,
+       "endIndex": 918
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 919,
+       "endIndex": 937
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 919,
+       "endIndex": 936
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 937,
+       "endIndex": 951
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 937,
+       "endIndex": 950
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 951,
+       "endIndex": 966
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 951,
+       "endIndex": 965
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 966,
+       "endIndex": 980
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 966,
+       "endIndex": 979
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 980,
+       "endIndex": 996
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 980,
+       "endIndex": 995
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 996,
+       "endIndex": 1028
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 996,
+       "endIndex": 1027
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 1028,
+       "endIndex": 1054
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": false
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateTextStyle": {
+      "range": {
+       "startIndex": 1028,
+       "endIndex": 1053
+      },
+      "textStyle": {
+       "italic": false,
+       "bold": false,
+       "fontSize": {
+        "magnitude": 10,
+        "unit": "PT"
+       },
+       "foregroundColor": {
+        "color": {
+         "rgbColor": {
+          "red": 0.29,
+          "green": 0.27,
+          "blue": 0.235
+         }
+        }
+       },
+       "weightedFontFamily": {
+        "fontFamily": "EB Garamond",
+        "weight": 400
+       }
+      },
+      "fields": "italic,bold,fontSize,foregroundColor,weightedFontFamily"
+     }
+    }
+   ],
+   "spans": [
+    [
+     771,
+     779
+    ],
+    [
+     780,
+     791
+    ],
+    [
+     792,
+     802
+    ],
+    [
+     803,
+     818
+    ],
+    [
+     819,
+     828
+    ],
+    [
+     829,
+     837
+    ],
+    [
+     838,
+     856
+    ],
+    [
+     857,
+     877
+    ],
+    [
+     878,
+     896
+    ],
+    [
+     897,
+     918
+    ],
+    [
+     919,
+     936
+    ],
+    [
+     937,
+     950
+    ],
+    [
+     951,
+     965
+    ],
+    [
+     966,
+     979
+    ],
+    [
+     980,
+     995
+    ],
+    [
+     996,
+     1027
+    ],
+    [
+     1028,
+     1053
+    ]
+   ],
+   "empties": [
+    1054,
+    1055,
+    1056
+   ]
+  },
+  {
+   "id": "front-plates",
+   "requests": [
+    {
+     "insertInlineImage": {
+      "location": {
+       "index": 1056
+      },
+      "objectSize": {
+       "width": {
+        "magnitude": 311.8,
+        "unit": "PT"
+       },
+       "height": {
+        "magnitude": 402.5,
+        "unit": "PT"
+       }
+      },
+      "uri": "https://cdn.statically.io/gh/mohammadalifatteh246-afk/Converter/27cae20/translations/lord-of-the-mysteries/book/assets/synopsis.jpg"
+     }
+    },
+    {
+     "insertInlineImage": {
+      "location": {
+       "index": 1055
+      },
+      "objectSize": {
+       "width": {
+        "magnitude": 311.8,
+        "unit": "PT"
+       },
+       "height": {
+        "magnitude": 402.5,
+        "unit": "PT"
+       }
+      },
+      "uri": "https://cdn.statically.io/gh/mohammadalifatteh246-afk/Converter/27cae20/translations/lord-of-the-mysteries/book/assets/copyright.jpg"
+     }
+    },
+    {
+     "insertInlineImage": {
+      "location": {
+       "index": 1054
+      },
+      "objectSize": {
+       "width": {
+        "magnitude": 311.8,
+        "unit": "PT"
+       },
+       "height": {
+        "magnitude": 402.5,
+        "unit": "PT"
+       }
+      },
+      "uri": "https://cdn.statically.io/gh/mohammadalifatteh246-afk/Converter/27cae20/translations/lord-of-the-mysteries/book/assets/full-cover.jpg"
+     }
+    }
+   ],
+   "after": [
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 1054,
+       "endIndex": 1056
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": true
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 1055,
+       "endIndex": 1057
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": true
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    },
+    {
+     "updateParagraphStyle": {
+      "range": {
+       "startIndex": 1056,
+       "endIndex": 1058
+      },
+      "paragraphStyle": {
+       "alignment": "CENTER",
+       "pageBreakBefore": true
+      },
+      "fields": "alignment,pageBreakBefore"
+     }
+    }
+   ],
+   "order": [
+    "full-cover.jpg",
+    "copyright.jpg",
+    "synopsis.jpg"
+   ]
+  },
+  {
+   "id": "back-text",
+   "append": "\nEnd of Volume\nPathways Guide\nTwilight Giant Pathway\nDeath Pathway\nDarkness Pathway\nImage Gallery\n\nAudrey Hall — Justice\nAlger Wilson — The Hanged Man\nDerrick Berg — The Sun\nKlein Moretti — Seer\nKlein Moretti — Nighthawk\nDunn Smith\nTingen City — Loen Kingdom\nDivination Club\nTo Be Continued — Faceless\n",
+   "captions": [
+    "End of Volume",
+    "Pathways Guide",
+    "Twilight Giant Pathway",
+    "Death Pathway",
+    "Darkness Pathway",
+    "Image Gallery",
+    "",
+    "Audrey Hall — Justice",
+    "Alger Wilson — The Hanged Man",
+    "Derrick Berg — The Sun",
+    "Klein Moretti — Seer",
+    "Klein Moretti — Nighthawk",
+    "Dunn Smith",
+    "Tingen City — Loen Kingdom",
+    "Divination Club",
+    "To Be Continued — Faceless",
+    ""
+   ]
+  },
+  {
+   "id": "back-plates",
+   "order": [
+    "end-of-volume.png",
+    "pathways-guide.jpg",
+    "pathway-twilight-giant.jpg",
+    "pathway-death.jpg",
+    "pathway-darkness.jpg",
+    "image-gallery.jpg",
+    "char-klein-fool.jpg",
+    "char-audrey.jpg",
+    "char-alger.jpg",
+    "char-derrick.jpg",
+    "char-klein-scholar.jpg",
+    "char-klein-nighthawk.jpg",
+    "char-dunn.jpg",
+    "map-tingen-spread.jpg",
+    "map-club-spread.jpg",
+    "to-be-continued.png",
+    "end-poster.png"
+   ],
+   "sizes": [
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     328.8,
+     232.4
+    ],
+    [
+     328.8,
+     232.4
+    ],
+    [
+     311.8,
+     402.5
+    ],
+    [
+     311.8,
+     402.5
+    ]
+   ]
+  }
+ ]
+}

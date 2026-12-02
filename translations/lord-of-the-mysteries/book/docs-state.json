@@ -1,0 +1,64 @@
+{
+ "document_id": "1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk",
+ "title": "Lord of the Mysteries — Vol. 1: Clown (Hinglish)",
+ "url": "https://docs.google.com/document/d/1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk/edit",
+ "tab_id": "t.0",
+ "header_id": "kix.if1cf4o09jvv",
+ "doc_end_index": 132313,
+ "chapters_appended": 10,
+ "chapter_spans": {
+  "1": [
+   506,
+   525
+  ],
+  "2": [
+   10931,
+   10952
+  ],
+  "3": [
+   23782,
+   23801
+  ],
+  "4": [
+   36495,
+   36517
+  ],
+  "5": [
+   51322,
+   51340
+  ],
+  "6": [
+   65044,
+   65064
+  ],
+  "7": [
+   78233,
+   78255
+  ],
+  "8": [
+   90971,
+   90991
+  ],
+  "9": [
+   107049,
+   107072
+  ],
+  "10": [
+   120377,
+   120398
+  ]
+ },
+ "next_chapter_start_index": 132313,
+ "formatting": {
+  "page": "A5 420x595pt, margins 45pt",
+  "body": "NORMAL_TEXT style: EB Garamond 400, 10.5pt, #1b1a17, justified; per-paragraph overrides only for title/index/chapter/caption",
+  "chapter": "HEADING_1, EB Garamond 700, 17pt, #8c1f28, centered, pageBreakBefore, keepWithNext",
+  "title": "26pt bold #8c1f28 centered",
+  "subtitle": "12pt italic muted centered",
+  "footnote": "8pt muted left-aligned",
+  "header": "Lord of the Mysteries · Hinglish, 8pt italic centered"
+ },
+ "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'",
+ "built_by": "tools/docs_build.py plan -> 11 insert_text chunks (11-15 verified ends 24483..132292), 48 Rye type requests, 57 paragraph requests (front index/chapter HEADING_1/plates), 133 inline italics + 2 footnote spans, 20 inline images (descending index inserts)",
+ "indices_note": "Doc indexes drift non-uniformly from the plan (live find_text is ground truth). Images add one char each, so every index after a plate shifts again - never reuse plan offsets."
+}
