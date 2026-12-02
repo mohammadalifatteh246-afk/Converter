@@ -21,7 +21,9 @@ import sys
 IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
                 'Pa!', '“The Hanged Man.”', 'The Hanged Man.', '“Justice!”',
                 # invocations and proper names the glossary keeps in English
-                '“Holy Lord of Storms...”', '“The Pritz!”', '“The Fool!”'}
+                '“Holy Lord of Storms...”', '“The Pritz!”', '“The Fool!”',
+                # batch 3: a paragraph that is nothing but a name, kept as-is
+                'Dunn Smith!'}
 
 
 def md_blocks(path):

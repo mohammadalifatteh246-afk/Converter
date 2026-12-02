@@ -6,38 +6,456 @@
   "script": "Roman (Latin)",
   "numbers": "Arabic numerals, as in the source",
   "terms": [
-    {"source": "Zhou Mingrui", "target": "Zhou Mingrui", "category": "person", "rule": "naam as-is"},
-    {"source": "Klein Moretti", "target": "Klein Moretti", "category": "person", "rule": "naam as-is"},
-    {"source": "Benson", "target": "Benson", "category": "person", "rule": "naam as-is"},
-    {"source": "Melissa", "target": "Melissa", "category": "person", "rule": "naam as-is"},
-    {"source": "Mr. Franky", "target": "Mr. Franky", "category": "person", "rule": "Mr. + naam as-is"},
-    {"source": "Loen Kingdom", "target": "Loen Kingdom", "category": "place", "rule": "rajya/dेश नहीं, proper noun as-is"},
-    {"source": "Tingen", "target": "Tingen", "category": "place", "rule": "as-is"},
-    {"source": "Awwa County", "target": "Awwa County", "category": "place", "rule": "as-is"},
-    {"source": "Northern Continent", "target": "Northern Continent", "category": "place", "rule": "as-is"},
-    {"source": "Southern Continent", "target": "Southern Continent", "category": "place", "rule": "as-is"},
-    {"source": "Khoy University", "target": "Khoy University", "category": "org", "rule": "as-is"},
-    {"source": "Hermes language", "target": "Hermes bhasha", "category": "concept", "rule": "common noun translated: 'bhasha' Hinglish me, naam as-is"},
-    {"source": "Feysac language", "target": "Feysac bhasha", "category": "concept", "rule": "same as Hermes"},
-    {"source": "Evernight Goddess", "target": "Evernight Devi", "category": "deity", "rule": "Devi = goddess; 'Evernight' proper noun as-is"},
-    {"source": "King George III", "target": "King George III", "category": "person", "rule": "as-is"},
-    {"source": "copper penny / penny / pence", "target": "copper penny / penny / pence", "category": "currency", "rule": "currency naam as-is"},
-    {"source": "gas lamp", "target": "gas lamp", "category": "object", "rule": "as-is (Hindi 'lamp' common)"},
-    {"source": "gas meter", "target": "gas meter", "category": "object", "rule": "as-is"},
-    {"source": "revolver", "target": "revolver", "category": "object", "rule": "as-is"},
-    {"source": "cylinder (of revolver)", "target": "cylinder", "category": "object", "rule": "as-is"},
-    {"source": "cartridge shell", "target": "cartridge shell", "category": "object", "rule": "as-is"},
-    {"source": "transmigration / transmigrated", "target": "transmigration / transmigrate", "category": "core-concept", "rule": "series ka core term; translate NAHI karna — as-is rakho"},
-    {"source": "luck enhancement ritual", "target": "luck enhancement ritual", "category": "core-concept", "rule": "ritual ka naam as-is + quote marks"},
-    {"source": "Quintessential Divination and Arcane Arts of the Qin and Han Dynasty", "target": "'Quintessential Divination and Arcane Arts of the Qin and Han Dynasty'", "category": "book-title", "rule": "kitaab ka naam as-is, quote marks me"},
-    {"source": "The Immortal Lord of Heaven and Earth for Blessings", "target": "The Immortal Lord of Heaven and Earth for Blessings", "category": "mantra", "rule": "mantra kabhi translate mat karo — as-is, quote marks me"},
-    {"source": "The Sky Lord of Heaven and Earth for Blessings", "target": "The Sky Lord of Heaven and Earth for Blessings", "category": "mantra", "rule": "as-is"},
-    {"source": "The Exalted Thearch of Heaven and Earth for Blessings", "target": "The Exalted Thearch of Heaven and Earth for Blessings", "category": "mantra", "rule": "as-is"},
-    {"source": "The Celestial Worthy of Heaven and Earth for Blessings", "target": "The Celestial Worthy of Heaven and Earth for Blessings", "category": "mantra", "rule": "as-is"},
-    {"source": "Beyonder", "target": "Beyonder", "category": "core-concept", "rule": "as-is"},
-    {"source": "Nighthawk", "target": "Nighthawk", "category": "core-concept", "rule": "as-is"},
-    {"source": "Mr. Fool", "target": "Mr. Fool", "category": "core-concept", "rule": "as-is"},
-    {"source": "Amon / Audrey / Alger / Azik", "target": "as-is", "category": "person", "rule": "naam kabhi translate nahi"}
+    {
+      "source": "Zhou Mingrui",
+      "target": "Zhou Mingrui",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Klein Moretti",
+      "target": "Klein Moretti",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Benson",
+      "target": "Benson",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Melissa",
+      "target": "Melissa",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Mr. Franky",
+      "target": "Mr. Franky",
+      "category": "person",
+      "rule": "Mr. + naam as-is"
+    },
+    {
+      "source": "Loen Kingdom",
+      "target": "Loen Kingdom",
+      "category": "place",
+      "rule": "rajya/dेश नहीं, proper noun as-is"
+    },
+    {
+      "source": "Tingen",
+      "target": "Tingen",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Awwa County",
+      "target": "Awwa County",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Northern Continent",
+      "target": "Northern Continent",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Southern Continent",
+      "target": "Southern Continent",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Khoy University",
+      "target": "Khoy University",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Hermes language",
+      "target": "Hermes bhasha",
+      "category": "concept",
+      "rule": "common noun translated: 'bhasha' Hinglish me, naam as-is"
+    },
+    {
+      "source": "Feysac language",
+      "target": "Feysac bhasha",
+      "category": "concept",
+      "rule": "same as Hermes"
+    },
+    {
+      "source": "Evernight Goddess",
+      "target": "Evernight Devi",
+      "category": "deity",
+      "rule": "Devi = goddess; 'Evernight' proper noun as-is"
+    },
+    {
+      "source": "King George III",
+      "target": "King George III",
+      "category": "person",
+      "rule": "as-is"
+    },
+    {
+      "source": "copper penny / penny / pence",
+      "target": "copper penny / penny / pence",
+      "category": "currency",
+      "rule": "currency naam as-is"
+    },
+    {
+      "source": "gas lamp",
+      "target": "gas lamp",
+      "category": "object",
+      "rule": "as-is (Hindi 'lamp' common)"
+    },
+    {
+      "source": "gas meter",
+      "target": "gas meter",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "revolver",
+      "target": "revolver",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "cylinder (of revolver)",
+      "target": "cylinder",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "cartridge shell",
+      "target": "cartridge shell",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "transmigration / transmigrated",
+      "target": "transmigration / transmigrate",
+      "category": "core-concept",
+      "rule": "series ka core term; translate NAHI karna — as-is rakho"
+    },
+    {
+      "source": "luck enhancement ritual",
+      "target": "luck enhancement ritual",
+      "category": "core-concept",
+      "rule": "ritual ka naam as-is + quote marks"
+    },
+    {
+      "source": "Quintessential Divination and Arcane Arts of the Qin and Han Dynasty",
+      "target": "'Quintessential Divination and Arcane Arts of the Qin and Han Dynasty'",
+      "category": "book-title",
+      "rule": "kitaab ka naam as-is, quote marks me"
+    },
+    {
+      "source": "The Immortal Lord of Heaven and Earth for Blessings",
+      "target": "The Immortal Lord of Heaven and Earth for Blessings",
+      "category": "mantra",
+      "rule": "mantra kabhi translate mat karo — as-is, quote marks me"
+    },
+    {
+      "source": "The Sky Lord of Heaven and Earth for Blessings",
+      "target": "The Sky Lord of Heaven and Earth for Blessings",
+      "category": "mantra",
+      "rule": "as-is"
+    },
+    {
+      "source": "The Exalted Thearch of Heaven and Earth for Blessings",
+      "target": "The Exalted Thearch of Heaven and Earth for Blessings",
+      "category": "mantra",
+      "rule": "as-is"
+    },
+    {
+      "source": "The Celestial Worthy of Heaven and Earth for Blessings",
+      "target": "The Celestial Worthy of Heaven and Earth for Blessings",
+      "category": "mantra",
+      "rule": "as-is"
+    },
+    {
+      "source": "Beyonder",
+      "target": "Beyonder",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Nighthawk",
+      "target": "Nighthawk",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Mr. Fool",
+      "target": "Mr. Fool",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Amon / Audrey / Alger / Azik",
+      "target": "as-is",
+      "category": "person",
+      "rule": "naam kabhi translate nahi"
+    },
+    {
+      "source": "Dunn Smith",
+      "target": "Dunn Smith",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Naya",
+      "target": "Naya",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Welch McGovern",
+      "target": "Welch McGovern",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Daly",
+      "target": "Daly",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Wright",
+      "target": "Wright",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Roselle",
+      "target": "Roselle",
+      "category": "person",
+      "rule": "naam as-is (Emperor Roselle)"
+    },
+    {
+      "source": "Leumi",
+      "target": "Leumi",
+      "category": "person",
+      "rule": "naam as-is"
+    },
+    {
+      "source": "Backlund",
+      "target": "Backlund",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Enmat Harbor",
+      "target": "Enmat Harbor",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Pritz",
+      "target": "Pritz",
+      "category": "place",
+      "rule": "as-is (city, nama as-is)"
+    },
+    {
+      "source": "Tussock River",
+      "target": "Tussock River",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Iron Cross Street",
+      "target": "Iron Cross Street",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Besik Street",
+      "target": "Besik Street",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Heart of the Wild Bar",
+      "target": "Heart of the Wild Bar",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Hound Pub",
+      "target": "Hound Pub",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Desi Bay",
+      "target": "Desi Bay",
+      "category": "place",
+      "rule": "as-is"
+    },
+    {
+      "source": "Midseashire",
+      "target": "Midseashire",
+      "category": "place",
+      "rule": "as-is (flavour/region)"
+    },
+    {
+      "source": "Fourth Epoch",
+      "target": "Fourth Epoch",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Age of Steam",
+      "target": "Age of Steam",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Church of Evernight",
+      "target": "Church of Evernight",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Church of Storms",
+      "target": "Church of Storms",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Lord of the Storms",
+      "target": "Lord of the Storms",
+      "category": "deity",
+      "rule": "as-is"
+    },
+    {
+      "source": "Mandated Punishers",
+      "target": "Mandated Punishers",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Machinery Hivemind",
+      "target": "Machinery Hivemind",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Judiciary / Judiciaries",
+      "target": "Judiciary / Judiciaries",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Nighthawks",
+      "target": "Nighthawks",
+      "category": "org",
+      "rule": "Nighthawk ka plural as-is"
+    },
+    {
+      "source": "Spirit Medium / spirit medium",
+      "target": "Spirit Medium / spirit medium",
+      "category": "core-concept",
+      "rule": "as-is (capital jab title ho)"
+    },
+    {
+      "source": "Sleepless",
+      "target": "Sleepless",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Psychology Alchemists",
+      "target": "Psychology Alchemists",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "Antigonus family notebook",
+      "target": "Antigonus family notebook",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "cacodemon",
+      "target": "cacodemon",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "spirit / spirits",
+      "target": "spirit / spirits",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "civilian staff",
+      "target": "civilian staff",
+      "category": "concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Beyonder team",
+      "target": "Beyonder team",
+      "category": "org",
+      "rule": "as-is"
+    },
+    {
+      "source": "solie / soli",
+      "target": "solie / soli",
+      "category": "currency",
+      "rule": "currency naam as-is"
+    },
+    {
+      "source": "pound",
+      "target": "pound",
+      "category": "currency",
+      "rule": "currency naam as-is"
+    },
+    {
+      "source": "trench coat",
+      "target": "trench coat",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "top hat",
+      "target": "top hat",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "veil hat",
+      "target": "veil ki topi",
+      "category": "object",
+      "rule": "'veil hat' -> 'veil ki topi'"
+    },
+    {
+      "source": "tobacco pipe",
+      "target": "tobacco pipe",
+      "category": "object",
+      "rule": "as-is"
+    },
+    {
+      "source": "seance",
+      "target": "seance",
+      "category": "concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "divination",
+      "target": "divination",
+      "category": "core-concept",
+      "rule": "as-is"
+    },
+    {
+      "source": "Gaia / Giants' language",
+      "target": "Giants ki bhasha",
+      "category": "concept",
+      "rule": "footnote ke liye"
+    }
   ],
   "rules": [
     "Format 100% source jaisa: headings, paragraph breaks, italics, footnote apni jagah",
