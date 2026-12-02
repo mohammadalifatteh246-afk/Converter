@@ -165,20 +165,14 @@ S = {
 }
 
 
-def chapter_files(only=None):
-    """Translated chapters in numeric order (ch01, ch02, ...).
-
-    `only` limits the set, so a batch can be typeset without waiting for the
-    rest of the volume.
-    """
+def chapter_files():
+    """Translated chapters in numeric order (ch01, ch02, ...)."""
     found = {}
     for path in sorted(CHAPTERS.glob('ch*.md')):
         m = re.fullmatch(r'ch(\d+)', path.stem)
         if m:
             found[int(m.group(1))] = path
-    keys = sorted(found) if only is None else [k for k in sorted(found)
-                                               if k in only]
-    return [found[k] for k in keys]
+    return [found[k] for k in sorted(found)]
 
 
 def md_blocks(md):
@@ -255,14 +249,7 @@ class EndMark(Flowable):
                             'aage ke adhyaay aate rahenge')
 
 
-def build(pdf_path, chapters, toc_pages=None, batch=None):
-    """Typeset `chapters` into a book.
-
-    batch=(label, page_note) drops the source's plates and back matter and sets
-    a small batch line under the title: a batch is a reading copy of what was
-    translated so far, while the full book keeps the source's front and back
-    matter. Same faces and sizes either way, so a batch previews the book.
-    """
+def build(pdf_path, chapters, toc_pages=None):
     blocks = []
     for path in chapters:
         blocks.extend(md_blocks(path.read_text(encoding='utf-8')))
@@ -314,9 +301,9 @@ def build(pdf_path, chapters, toc_pages=None, batch=None):
 
     # ---- front matter, exactly as in the source PDF: cover, full cover,
     #      copyright, synopsis (source p1, p3, p4, p5)
-    if not batch:
-        for path, caption, (w, h), own in [p for p in _plates()][:4]:
-            plate(path, w, h, caption, own)
+    front = [p for p in _plates()][:4]
+    for path, caption, (w, h), own in front:
+        plate(path, w, h, caption, own)
 
     story += [_Block(58 * mm),          # optical centre, not a top-aligned block
              Paragraph(_esc(TITLE_TEXT), _title_style()),
@@ -326,8 +313,7 @@ def build(pdf_path, chapters, toc_pages=None, batch=None):
              Paragraph(_esc('Hindi-first · Roman script · Converter'),
                        S['tagline']),
              Spacer(1, 5 * mm),
-             Paragraph(_esc(batch[0]) if batch else
-                       f'{len(chapters)} adhyaay anuvaad ho chuke hain',
+             Paragraph(f'{len(chapters)} adhyaay anuvaad ho chuke hain',
                        S['label']),
              PageBreak(),
              Paragraph('Contents', S['contents'])]
@@ -357,11 +343,10 @@ def build(pdf_path, chapters, toc_pages=None, batch=None):
     # ---- back matter, exactly as in the source PDF (p2043-2061):
     #      end of volume, pathways guide, image gallery, character cards,
     #      the two map spreads, then the closing plates
-    if not batch:
-        for path, caption, (w, h), own in _plates()[4:]:
-            plate(path, w, h, caption or '', own if own else False)
-            if not own:
-                story.append(Spacer(1, 3 * mm))
+    for path, caption, (w, h), own in _plates()[4:]:
+        plate(path, w, h, caption or '', own if own else False)
+        if not own:
+            story.append(Spacer(1, 3 * mm))
 
     story.append(EndMark())
 
@@ -370,18 +355,7 @@ def build(pdf_path, chapters, toc_pages=None, batch=None):
 
 
 def main():
-    # --batch N-M: typeset only those chapters into batches/batchNN.pdf
-    batch = None
-    only = None
-    for arg in sys.argv[1:]:
-        if arg.startswith('--batch='):
-            nums = re.fullmatch(r'(\d+)-(\d+)', arg.split('=', 1)[1])
-            if not nums:
-                raise SystemExit('--batch=<first>-<last>, e.g. --batch=6-10')
-            lo, hi = int(nums.group(1)), int(nums.group(2))
-            only = set(range(lo, hi + 1))
-            batch = (f'Batch {lo}-{hi} · adhyaay {lo} se {hi} tak', None)
-    chapters = chapter_files(only)
+    chapters = chapter_files()
     if not chapters:
         raise SystemExit('koi translated chapter nahi mila')
     if '--check' in sys.argv:
@@ -389,17 +363,9 @@ def main():
             print(path.name)
         return
     OUT_DIR.mkdir(exist_ok=True)
-    if batch:
-        lo, hi = min(only), max(only)
-        # batches are five chapters each (1-5, 6-10, ...), so the file name
-        # follows the batch number, not the first chapter
-        if lo % 5 != 1 or hi != lo + 4:
-            raise SystemExit('ek batch paanch adhyaay ka hota hai: 1-5, 6-10…')
-        out = ROOT / 'batches' / f'batch{lo // 5 + 1:02d}.pdf'
-    else:
-        out = OUT_DIR / OUT_NAME
-    found = build(out, chapters, batch=batch)
-    build(out, chapters, toc_pages=found, batch=batch)   # 2nd pass: page nos.
+    out = OUT_DIR / OUT_NAME
+    found = build(out, chapters)
+    build(out, chapters, toc_pages=found)   # second pass: real page numbers
     from pypdf import PdfReader
     total = len(PdfReader(out).pages)
     print(f'{out}')
