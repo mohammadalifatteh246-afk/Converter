@@ -26,22 +26,22 @@ ANCHORS = {
     'copyright': ('Copyright', 129),
     'synopsis': ('Synopsis', 139),
     'chapters-index': ('End of Volume', 148),
-    'chapter-1': ('Chapter 1: Crimson', 507),
-    'chapter-2': ('Chapter 2: Situation', 10932),
-    'chapter-3': ('Chapter 3: Melissa', 23783),
-    'chapter-4': ('Chapter 4: Divination', 36496),
-    'chapter-5': ('Chapter 5: Ritual', 51323),
-    'chapter-6': ('Chapter 6: Beyonder', 65045),
-    'chapter-7': ('Chapter 7: Code Names', 78234),
-    'chapter-8': ('Chapter 8: A New Era', 90972),
-    'chapter-9': ('Chapter 9: The Notebook', 107050),
-    'chapter-10': ('Chapter 10: The Norm', 120378),
-    'chapter-11': ('Chapter 11: Real Culinary Skills', 131974),
-    'chapter-12': ('Chapter 12: Here Again', 143312),
-    'chapter-13': ('Chapter 13: Nighthawk', 153881),
-    'chapter-14': ('Chapter 14: The Medium', 164980),
-    'chapter-15': ('Chapter 15: The Invitation', 179396),
-    'end-of-volume': ('End of Volume', 189999),
+    'chapter-1': ('Chapter 1: Crimson', 600),
+    'chapter-2': ('Chapter 2: Situation', 11025),
+    'chapter-3': ('Chapter 3: Melissa', 23876),
+    'chapter-4': ('Chapter 4: Divination', 36589),
+    'chapter-5': ('Chapter 5: Ritual', 51416),
+    'chapter-6': ('Chapter 6: Beyonder', 65138),
+    'chapter-7': ('Chapter 7: Code Names', 78327),
+    'chapter-8': ('Chapter 8: A New Era', 91065),
+    'chapter-9': ('Chapter 9: The Notebook', 107143),
+    'chapter-10': ('Chapter 10: The Norm', 120471),
+    'chapter-11': ('Chapter 11: Real Culinary Skills', 132067),
+    'chapter-12': ('Chapter 12: Here Again', 143413),
+    'chapter-13': ('Chapter 13: Nighthawk', 153985),
+    'chapter-14': ('Chapter 14: The Medium', 165084),
+    'chapter-15': ('Chapter 15: The Invitation', 179500),
+    'end-of-volume': ('End of Volume', 190101),
     'pathways-guide': ('Pathways Guide', 190014),
     'pathway-twilight': ('Twilight Giant Pathway', 190032),
     'pathway-death': ('Death Pathway', 190055),
@@ -52,7 +52,7 @@ ANCHORS = {
 }
 
 # last line of the body, used to sanity-check the very end of the tab
-DOC_END = 190338
+DOC_END = 190440
 
 
 def paragraph_end(text: str, start: int) -> int:

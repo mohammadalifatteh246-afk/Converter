@@ -22,7 +22,7 @@ Yeh soch ke unka mann kaafi shaant ho gaya aur woh ab itna ghabraya nahi. Unhone
 
 Kadmon ki awaaz dheere hoti gayi aur apartment ki sabse neechi manzil me kho gayi.
 
-Klein ne naso me halki hansi ke saath kaha, “Yeh response to bahut fake hai! Unki acting skills standard par hi nahi hain!”
+Klein ne honthon par halki hansi ke saath kaha, “Yeh response to bahut fake hai! Unki acting skills standard par hi nahi hain!”
 
 Woh unke peeche nahi bhaage. Balki woh mud kar kamre me aaye aur darwaza apne peeche band kar liya.
 
@@ -116,7 +116,7 @@ Jab tak Melissa apni cheezein samet kar, haath-muh dho kar wapas aayi, mez par n
 
 Melissa thodi uljhi hui thi. Usne mana nahi kiya; apne fork se ek aalu uthaya, muh me daala aur halka sa kaat diya.
 
-Starchy aalu ka swaad aur gravy ki khushbu uske muh me bhar gayi. Uske thook ka secretion pagaalon ki tarah tez ho gaya aur usne kuch hi kaur me aalu nigal liya.
+Starchy aalu ka swaad aur gravy ki khushbu uske muh me bhar gayi. Uske thook ka secretion pagaalon ki tarah tez ho gaya aur usne kuch hi chabaav me aalu nigal liya.
 
 “Mutton chakho.” Klein ne thuddi ke ishare se plate ki taraf dikhaya.
 
@@ -136,7 +136,7 @@ Hosh aane tak woh mutton ke kayi tukde kha chuki thi.
 
 Melissa khul gayi aur Klein ke is normal behaviour se phir se us lazeez swaad me kho gayi.
 
-“Sach me bahut swaadisht hai. Lagta nahi ki aapne pehli baar bnaya.” Melissa ne khaali dish dekh kar poore dil se tareef ki. Gravy bhi khatam ho gayi thi.
+“Sach me bahut swaadisht hai. Lagta nahi ki aapne pehli baar banaya.” Melissa ne khaali dish dekh kar poore dil se tareef ki. Gravy bhi khatam ho gayi thi.
 
 “Welch ke chef se abhi bahut door hai. Jab main ameer ho jaunga, to tumhe aur Benson ko restaurant le jaakar accha khana khilaunga!” Klein ne kaha. Unhe khud bhi us baat ka intezaar hone laga.
 
@@ -290,7 +290,7 @@ Klein ke paas zyada sochne ka waqt nahi tha; woh aage jhuke aur bheed ki taraf b
 
 Kabhi dhakka dete, kabhi bachte, woh pagaalon ki tarah gali ke doosre sire ki taraf bhaagte gaye.
 
-Is waqt, us ‘expert’ se na “milne” ke liye, unke paas bas yeh raasta tha ki woh shehar ke bahar wale pier tak jaye, Tussock River se kashti le aur capital, Backlund bhaag jaye. Wahan aabadi zyada thi, chhupna aasan tha.
+Is waqt, us ‘expert’ se na “milne” ke liye, unke paas bas yeh raasta tha ki woh shehar ke bahar wale pier tak jaayein, Tussock River se kashti le aur capital, Backlund bhaag jaye. Wahan aabadi zyada thi, chhupna aasan tha.
 
 Beshak, woh steam train se bhi ja sakte the, purab ki taraf sabse kareeb Enmat Harbor tak, phir samundari raaste se Pritz, aur wahan se Backlund.
 
@@ -684,7 +684,7 @@ Usi waqt, Dunn thoda mudhe. Unki grey aankhein gehri thi. Chehre par muskaan ka 
 
 Dunn ki baat sun kar Klein ke dil me jazbaat ki ek toofani lehar uthi. Be-ikhtiyaar unke muh se nikla, “Kyun?”
 
-<em>Beyonders ke andar gaheree khatre chhipe hain? Itne ki Church ka internal Judiciary aur ajeeb ghatnaon se nipatne wale Beyonders bhi dikkat me padh jaate hain?</em>
+<em>Beyonders ke andar gehre khatre chhipe hain? Itne ki Church ka internal Judiciary aur ajeeb ghatnaon se nipatne wale Beyonders bhi dikkat me padh jaate hain?</em>
 
 Dunn carriage me chadhe aur apni seat par peechhe baith gaye. Unke chehre ke bhaav aur lehja wahi raha.
 
@@ -700,7 +700,7 @@ Dunn Smith ne phir se pipe nikaala, naak se lagaya aur soongha.
 
 “Tumne shayad galat samjha; civilian staff member bhi hum me se hi ek hota hai.”
 
-“Yaani, jis din main aap logon ka civilian staff member ban gaya, usi din main sambandhit raaz samajh sakta hoon, yeh bhi samajh sakta hoon ki Beyonders ko kaunse chhupe khatre pareshan karte hain, kaunse khatre padh sakte hain, aur baad me soch sakta hoon ki mujhe Beyonder banna hai ya nahi?” Klein ne apne khayaalon ko tarteeb diya aur Dunn ki baat ko dohraya.
+“Yaani, jis din main aap logon ka civilian staff member ban gaya, usi din main sambandhit raaz samajh sakta hoon, yeh bhi samajh sakta hoon ki Beyonders ko kaunse chhupe khatre pareshan karte hain, kaunse khatre aa sakte hain, aur baad me soch sakta hoon ki mujhe Beyonder banna hai ya nahi?” Klein ne apne khayaalon ko tarteeb diya aur Dunn ki baat ko dohraya.
 
 Dunn muskuraye aur bole, “Haan, baat wahi hai, bas ek baat ka farq hai. Tum sirf apni marzi se Beyonder nahi ban sakte, kyunki har church is maamle me barabar sakht hai.”
 
@@ -722,7 +722,7 @@ Klein ka chehra blank hone dekh kar Dunn halke se muskuraye.
 
 “Theek hai, isse mazaakiya baat samajh lo. Doosre, tum Khoy University ke history department ke graduate ho; yeh cheez hamare liye bahut zaroori hai. Halanki Lord of the Storms ke maanne wale Leumi ki nazar aurton par ghinauni hai, lekin samaj, humanities, economics aur politics par uska nazariya abhi bhi tez hai. Usne pehle kaha tha ki talent hi mukabla me aage rehne aur positive taraqqi ki kunji hai, is baat se main bahut ittefaq rakhta hoon.”
 
-Klein ko halki si bhaunhein sikudti dekh kar Dunn ne besaakhta samjhaya, “Tum andaza laga sakte ho ki humein aksar Fourth Epoch ya usse pehle ke documents aur cheezein milte hain. Kayi cults aur heretics ne in cheezon se taaqat haasil karne ki koshish ki hai. Kabhi-kabhi yeh cheezein khud bhi ajeeb aur bhayanak waqiaat ki wajah ban sakti hain.
+Klein ko halki si bhaunhein sikudti dekh kar Dunn ne be-saakhta samjhaya, “Tum andaza laga sakte ho ki humein aksar Fourth Epoch ya usse pehle ke documents aur cheezein milte hain. Kayi cults aur heretics ne in cheezon se taaqat haasil karne ki koshish ki hai. Kabhi-kabhi yeh cheezein khud bhi ajeeb aur bhayanak waqiaat ki wajah ban sakti hain.
 
 “Khaas fields ke Beyonders ke siva, hum me se zyadatar log padai me achhe nahi hain, ya unki umar guzar chuki hai.” Yeh keh kar Dunn Smith ne apne sar ki taraf ishara kiya, aur unke honth ka kona halka sa uncha ho gaya, jaise woh apne aap par tanz kar rahe ho.
 
@@ -764,7 +764,7 @@ Jab ghoda poori taaqat aur chhima-pan se daud raha tha aur horse carriage ke pah
 
 “Kya tum humare saath civilian staff member ke taur par judna chahoge?”
 
-Klein ke dimaag me kayi khayaal ubhre, jisse woh do-rai me pad gaye. Unhone socha aur poocha, “Mujhe sochne ke liye thoda waqt mil sakta hai?”
+Klein ke dimaag me kayi khayaal ubhre, jisse woh do-raah me pad gaye. Unhone socha aur poocha, “Mujhe sochne ke liye thoda waqt mil sakta hai?”
 
 Kyunki is maamle ke gambhir nateeje the, woh jaldbaazi aur laparwahi se faisla nahi kar sakte the.
 

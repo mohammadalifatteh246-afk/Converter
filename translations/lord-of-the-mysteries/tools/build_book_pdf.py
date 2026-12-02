@@ -151,10 +151,24 @@ S = {
     'contents': ParagraphStyle('contents', fontName='Display', fontSize=15,
                                leading=21, textColor=CRIMSON,
                                alignment=TA_CENTER, spaceAfter=14),
+    # Trade-paperback body: first line flush left (the indent belongs to the
+    # paragraphs that *follow* a break), no inter-paragraph gap -- the gap is
+    # what makes a manuscript look like a manuscript instead of a book.
+    # `firstLineIndent` is applied per block in build(), because a paragraph
+    # that opens a chapter or follows a heading must stay flush.
     'body': ParagraphStyle('body', fontName='Body', fontSize=10,
                            leading=15.4,
                            textColor=INK, alignment=TA_JUSTIFY,
-                           spaceAfter=5.5, hyphenationLang=''),
+                           spaceBefore=0, spaceAfter=0, firstLineIndent=0,
+                           hyphenationLang='en_US', embeddedHyphenation=1,
+                           splitLongWords=0),
+    'body-indent': ParagraphStyle('body-indent', fontName='Body', fontSize=10,
+                                  leading=15.4,
+                                  textColor=INK, alignment=TA_JUSTIFY,
+                                  spaceBefore=0, spaceAfter=0,
+                                  firstLineIndent=4.2 * mm,
+                                  hyphenationLang='en_US',
+                                  embeddedHyphenation=1, splitLongWords=0),
     'footnote': ParagraphStyle('footnote', fontName='Body', fontSize=8.2,
                                leading=11.6,
                                textColor=colors.HexColor('#4a453c'),
@@ -202,6 +216,8 @@ class BookDoc(BaseDocTemplate):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.chapter_pages = []
+        self.running_chapter = None
+        self.chapter_opens_on = None
 
     def afterFlowable(self, flowable):
         if isinstance(flowable, Paragraph) and flowable.style.name == 'chapter':
@@ -211,6 +227,10 @@ class BookDoc(BaseDocTemplate):
             if not re.match(r'^(Chapter|CHAPTER)\s+\d+', text):
                 return
             self.chapter_pages.append((text, self.page))
+            self.running_chapter = text          # recto head for the next pages
+            # the heading may have been laid out just BEFORE the page break,
+            # so the page that opens the chapter is this one, not self.page + 1
+            self.chapter_opens_on = self.page
             key = f'ch{len(self.chapter_pages)}'
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(text, key, level=0, closed=False)
@@ -249,23 +269,56 @@ class EndMark(Flowable):
                             'aage ke adhyaay aate rahenge')
 
 
+def short_head(title, limit=34):
+    """Running head: drop the 'Chapter N:' prefix and cap the width."""
+    text = re.sub(r'^Chapter\s+\d+:\s*', '', title).strip()
+    if len(text) > limit:
+        text = text[:limit].rsplit(' ', 1)[0] + '…'
+    return text
+
+
 def build(pdf_path, chapters, toc_pages=None):
     blocks = []
     for path in chapters:
         blocks.extend(md_blocks(path.read_text(encoding='utf-8')))
 
     def deco(canvas, doc):
+        """Top rule. Drawn at page start, because it depends on nothing."""
         canvas.saveState()
-        canvas.setFont('Body', 7.2)
-        canvas.setFillColor(MUTED)
         canvas.setStrokeColor(RULE)
         canvas.setLineWidth(0.5)
         canvas.line(MARGIN, PAGE_H - 15 * mm, PAGE_W - MARGIN,
                     PAGE_H - 15 * mm)
-        if doc.page > 1:
-            canvas.drawCentredString(PAGE_W / 2, PAGE_H - 12 * mm,
-                                     'Lord of the Mysteries · Hinglish')
-            canvas.drawRightString(PAGE_W - MARGIN, 11 * mm, str(doc.page))
+        canvas.restoreState()
+
+    def deco_end(canvas, doc):
+        """Running head + folio, drawn at page END.
+
+        A page that OPENS a chapter carries no running head: its title is
+        already set large in the text block, and printing it twice on the same
+        page is the giveaway of a typeset-once fake. Whether a chapter opens
+        here is only known once the heading has been laid out, which is why
+        this cannot live in onPage.
+        """
+        if doc.page <= 1:
+            return
+        opens = bool(doc.chapter_pages) and doc.chapter_pages[-1][1] == doc.page
+        canvas.saveState()
+        canvas.setFont('Body', 7.2)
+        canvas.setFillColor(MUTED)
+        if not opens:
+            verso = doc.page % 2 == 0
+            title = doc.running_chapter
+            if not verso and title:
+                canvas.setFont('Display', 7.2)
+                label = short_head(title)
+            else:
+                canvas.setFont('Body-Italic', 7.2)
+                label = 'Lord of the Mysteries · Hinglish'
+            canvas.drawCentredString(PAGE_W / 2, PAGE_H - 12 * mm, label)
+        canvas.setFont('Body', 8)
+        canvas.drawString(MARGIN, 11 * mm, 'Hinglish')
+        canvas.drawRightString(PAGE_W - MARGIN, 11 * mm, str(doc.page))
         canvas.restoreState()
 
     # initialFontName: ReportLab opens every page with "BT /F1 <size> Tf" even
@@ -282,7 +335,7 @@ def build(pdf_path, chapters, toc_pages=None):
     frame = Frame(MARGIN, 18 * mm, PAGE_W - 2 * MARGIN, PAGE_H - 40 * mm,
                   id='main')
     doc.addPageTemplates([PageTemplate(id='page', frames=[frame],
-                                       onPage=deco)])
+                                       onPage=deco, onPageEnd=deco_end)])
 
     def plate(path, width, height, caption='', own_page=True):
         """An original artwork page, kept at the source PDF's position."""
@@ -329,15 +382,33 @@ def build(pdf_path, chapters, toc_pages=None):
     # no PageBreak here: every chapter opens with its own, and stacking the two
     # left one blank page between the contents and Chapter 1
 
+    # A book paragraph is either *flush* (first in its chapter, or right after
+    # a heading / a scene break) or *indented* (continuation). Nothing gets a
+    # blank line between paragraphs -- the indent is the only separator, which
+    # is what the source edition does too.
+    # Runs of three or more paragraphs mid-chapter are the scene breaks the
+    # source marks with a blank line ("..."); keep the space, drop the indent
+    # of the line that follows, exactly like a section break in print.
+    flush = True
     for kind, text in blocks:
         if kind == 'chapter':
             story.append(PageBreak())   # every chapter opens on a fresh page
             # display face: plain text only, never inline() markup
             story.append(Paragraph(_esc(text), _chapter_style(text)))
+            flush = True
         elif kind == 'footnote':
             story.append(Paragraph(inline(text), S['footnote']))
+            flush = True
         else:
-            story.append(Paragraph(inline(text), S['body']))
+            story.append(Paragraph(inline(text),
+                                   S['body'] if flush else S['body-indent']))
+            # a standalone sound-effect line (Knock! / Plop!) is a scene break:
+            # the paragraph after it starts flush, like after a heading. Short
+            # dialogue is NOT a break -- in print it takes the indent like any
+            # other paragraph.
+            beat = (len(text.strip()) <= 20
+                    and '“' not in text and '”' not in text)
+            flush = text.strip() in ('.', '...', '…') or beat
     story.append(PageBreak())
 
     # ---- back matter, exactly as in the source PDF (p2043-2061):

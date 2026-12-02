@@ -36,8 +36,8 @@ Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na to
 ```
 book/Lord-of-the-Mysteries-Vol-1-Hinglish.pdf   # ✅ print edition (A5 PDF)
 book/docs-payload.json         # ✅ Doc transfer payload (text + ranges)
-book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (53 + 67 + 188 + 3 requests, 21 plates)
-book/expected.txt              # ✅ Doc ka canonical text (190,315 chars)
+book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (53 + 67 + 188 + 3 + 18 requests, 21 plates)
+book/expected.txt              # ✅ Doc ka canonical text (body 190,101 / tab 190,440)
 book/docs-plan.json            # ✅ per-chapter spans + style plan
 batches/
   batch01.pdf             # ✅ batch 1 ki A5 copy (50 pages)

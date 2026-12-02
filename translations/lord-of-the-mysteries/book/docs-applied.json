@@ -1,7 +1,7 @@
 {
  "document_id": "1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk",
  "tab_id": "t.0",
- "order": "type (48+5) -> paragraph (57+10) -> italics+footnotes (135+56) -> images (21, descending index). Batch 3 inserts no image; its body went in before 'End of Volume' and shifted every back-matter index +58,025.",
+ "order": "type (48+5) -> paragraph (57+10) -> italics+footnotes (135+56) -> images (21, descending index). Batch 3 inserts no image; its body went in before 'End of Volume' and shifted every back-matter index +58,025. Layout pass 2026-12-01: cleared inherited pageBreakBefore on the five chapter bodies, restored NORMAL_TEXT+JUSTIFIED+spacing-0, added a 12pt first-line indent to the 8 continuation runs, re-applied HEADING_1 + pageBreakBefore on the 5 chapter titles, and deleted the stray duplicate 'End of Volume'/'Pathways Guide' + empty paragraphs from the Contents. 18 requests in one batch; every range was re-measured with find_text after the Contents insert shifted the tab by +93.",
  "type_requests": [
   {
    "updateTextStyle": {
@@ -5553,5 +5553,87 @@
   "footnotes": 1,
   "images": 0,
   "verified": "find_text: each chapter title exactly 1 match; 'End of Volume' -> 189999; 'To Be Continued — Faceless' -> 190304; end index 190338"
+ },
+ "layout_pass_20261201": {
+  "headings": [
+   [
+    132067,
+    132100
+   ],
+   [
+    143413,
+    143436
+   ],
+   [
+    153985,
+    154007
+   ],
+   [
+    165084,
+    165107
+   ],
+   [
+    179500,
+    179527
+   ]
+  ],
+  "bodies": [
+   [
+    132100,
+    143413
+   ],
+   [
+    143436,
+    153985
+   ],
+   [
+    154007,
+    165084
+   ],
+   [
+    165107,
+    179500
+   ],
+   [
+    179527,
+    190101
+   ]
+  ],
+  "indent_runs": [
+   [
+    132215,
+    143413
+   ],
+   [
+    143538,
+    144120
+   ],
+   [
+    144205,
+    151231
+   ],
+   [
+    151318,
+    153985
+   ],
+   [
+    154157,
+    165084
+   ],
+   [
+    165229,
+    176571
+   ],
+   [
+    176737,
+    179500
+   ],
+   [
+    179638,
+    190101
+   ]
+  ],
+  "contents_cleanup": "deleted 600-635 (two stray chapter-index lines + 3 empty paragraphs)",
+  "verified": "find_text: ch11 132067, ch12 143413, ch13 153985, ch14 165084, ch15 179500, End of Volume 190101, tab end 190440"
  }
 }
