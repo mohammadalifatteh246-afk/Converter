@@ -117,10 +117,10 @@ Abhi: **10 adhyaay · 108 pages** · PDF bookmarks (Ch 1–10) · A5.
 document_id : 1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk
 tab_id      : t.0
 header_id   : kix.if1cf4o09jvv
-end_index   : 132312
+end_index   : 132313
 ```
 
-Abhi: **10 adhyaay · 950 paragraphs · 132,290 characters · 133 italics · 2 footnotes · 20 plates.**
+Abhi: **10 adhyaay · 950 paragraphs · 132,290 characters · 133 italics · 2 footnotes · 21 plates.**
 Digits ke bawajood ye `docs-state.json`, `docs-applied.json` aur `doc_anchors.py`
 me record hain — live `find_text` hi ground truth hai.
 
@@ -152,7 +152,7 @@ chapter titles par +3…+5, back matter par +4…+19.
   is liye har chunk `"\n"` se shuru karna padta hai — plan me wahi kiya gaya).
 - Style requests index shift nahi karte, is liye: **1)** type (48), **2)** paragraph
   (57: front index / chapter HEADING_1 / plates), **3)** italics + footnotes (135),
-  **4)** images (20, descending index — sabse aakhir me, taaki koi purana index na hile).
+  **4)** images (21 — front cover + 20 plates; descending index me, plate ke baad wale indices shift hote hain).
 
 ### Naya chapter isi Doc me kaise jodein
 

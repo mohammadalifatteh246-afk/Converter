@@ -8,44 +8,44 @@
  "chapters_appended": 10,
  "chapter_spans": {
   "1": [
-   506,
-   525
+   507,
+   526
   ],
   "2": [
-   10931,
-   10952
+   10932,
+   10953
   ],
   "3": [
-   23782,
-   23801
+   23783,
+   23802
   ],
   "4": [
-   36495,
-   36517
+   36496,
+   36518
   ],
   "5": [
-   51322,
-   51340
+   51323,
+   51341
   ],
   "6": [
-   65044,
-   65064
+   65045,
+   65065
   ],
   "7": [
-   78233,
-   78255
+   78234,
+   78256
   ],
   "8": [
-   90971,
-   90991
+   90972,
+   90992
   ],
   "9": [
-   107049,
-   107072
+   107050,
+   107073
   ],
   "10": [
-   120377,
-   120398
+   120378,
+   120399
   ]
  },
  "next_chapter_start_index": 132313,
@@ -59,6 +59,6 @@
   "header": "Lord of the Mysteries · Hinglish, 8pt italic centered"
  },
  "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'",
- "built_by": "tools/docs_build.py plan -> 11 insert_text chunks (11-15 verified ends 24483..132292), 48 Rye type requests, 57 paragraph requests (front index/chapter HEADING_1/plates), 133 inline italics + 2 footnote spans, 20 inline images (descending index inserts)",
+ "built_by": "tools/docs_build.py plan -> 11 insert_text chunks (11-15 verified ends 24483..132292), 48 Rye type requests, 57 paragraph requests (front index/chapter HEADING_1/plates), 133 inline italics + 2 footnote spans, 21 inline images (front cover + 20 plates) (descending index inserts)",
  "indices_note": "Doc indexes drift non-uniformly from the plan (live find_text is ground truth). Images add one char each, so every index after a plate shifts again - never reuse plan offsets."
 }

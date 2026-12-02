@@ -4464,6 +4464,26 @@
     },
     "uri": "https://cdn.statically.io/gh/mohammadalifatteh246-afk/Converter/c048b98/translations/lord-of-the-mysteries/book/assets/full-cover.jpg"
    }
+  },
+  {
+   "insertInlineImage": {
+    "location": {
+     "index": 1,
+     "tabId": "t.0"
+    },
+    "objectSize": {
+     "width": {
+      "magnitude": 311.8,
+      "unit": "PT"
+     },
+     "height": {
+      "magnitude": 402.5,
+      "unit": "PT"
+     }
+    },
+    "uri": "https://cdn.statically.io/gh/mohammadalifatteh246-afk/Converter/c048b98/translations/lord-of-the-mysteries/book/assets/front-cover.jpg"
+   }
   }
- ]
+ ],
+ "note": "Images were inserted in descending index order, but the front cover sits at index 1 and was inserted last, which shifted every later index by +1; text styles and paragraph styles move with the text, so nothing needed re-applying."
 }
