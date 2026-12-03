@@ -1,0 +1,90 @@
+{
+ "document_id": "1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk",
+ "title": "Lord of the Mysteries — Vol. 1: Clown (Hinglish)",
+ "url": "https://docs.google.com/document/d/1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk/edit",
+ "tab_id": "t.0",
+ "header_id": "kix.if1cf4o09jvv",
+ "doc_end_index": 190440,
+ "chapters_appended": 15,
+ "chapter_spans": {
+  "1": [
+   600,
+   619
+  ],
+  "2": [
+   11025,
+   11046
+  ],
+  "3": [
+   23876,
+   23895
+  ],
+  "4": [
+   36589,
+   36611
+  ],
+  "5": [
+   51416,
+   51434
+  ],
+  "6": [
+   65138,
+   65158
+  ],
+  "7": [
+   78327,
+   78349
+  ],
+  "8": [
+   91065,
+   91085
+  ],
+  "9": [
+   107143,
+   107166
+  ],
+  "10": [
+   120471,
+   120492
+  ],
+  "11": [
+   132067,
+   132099
+  ],
+  "12": [
+   143405,
+   143427
+  ],
+  "13": [
+   153974,
+   153992
+  ],
+  "14": [
+   165073,
+   165094
+  ],
+  "15": [
+   179489,
+   179511
+  ]
+ },
+ "next_chapter_start_index": 190440,
+ "formatting": {
+  "page": "A5 420x595pt, margins 45pt",
+  "body": "NORMAL_TEXT style: EB Garamond 400, 10.5pt, #1b1a17, justified; per-paragraph overrides only for title/index/chapter/caption",
+  "chapter": "HEADING_1, EB Garamond 700, 17pt, #8c1f28, centered, pageBreakBefore, keepWithNext",
+  "title": "26pt bold #8c1f28 centered",
+  "subtitle": "12pt italic muted centered",
+  "footnote": "8pt muted left-aligned",
+  "header": "Lord of the Mysteries · Hinglish, 8pt italic centered"
+ },
+ "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'",
+ "built_by": "tools/docs_build.py plan -> 11 insert_text chunks + batch 3: 5 chapter chunks (Ch11 131974, Ch12 143312, Ch13 153881, Ch14 164980, Ch15 179396; total 58,025 chars, end 189999), 48 + 5 Rye type requests, 57 + 5 paragraph requests, 133 + 55 inline italics + 2 + 1 footnote spans, 21 inline images (no new plate in batch 3)",
+ "indices_note": "Doc indexes drift non-uniformly from the plan (live find_text is ground truth). Batch 3 body was inserted before 'End of Volume', which pushed all back matter +58,025: end-of-volume 131974 -> 189999, to-be-continued 132279 -> 190304, DOC_END 132313 -> 190338.",
+ "layout": {
+  "body": "EB Garamond 10pt justified, line spacing 100, space before/after 0",
+  "indent": "first-line indent 12pt on continuation paragraphs only; flush at chapter open, after a heading, after a footnote, and after a scene break (a \".\"/\"...\"/\"…\" line or a one-line sound effect such as Knock!)",
+  "chapter_open": "HEADING_1 + pageBreakBefore, centred",
+  "why": "one paragraph per page was caused by inherited pageBreakBefore:true from the back-matter style; cleared 2026-12-01"
+ }
+}
