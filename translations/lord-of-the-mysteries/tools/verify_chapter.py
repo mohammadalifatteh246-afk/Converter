@@ -16,8 +16,14 @@ import sys
 
 
 # blocks that must stay identical to the source by the glossary's own rules
+# core terms and card names stay in English by the glossary's own rules, so a
+# block that is nothing but one of them is correctly identical to the source
 IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
-                'Pa!'}
+                'Pa!', '“The Hanged Man.”', 'The Hanged Man.', '“Justice!”',
+                # invocations and proper names the glossary keeps in English
+                '“Holy Lord of Storms...”', '“The Pritz!”', '“The Fool!”',
+                # batch 3: a paragraph that is nothing but a name, kept as-is
+                'Dunn Smith!'}
 
 
 def md_blocks(path):
