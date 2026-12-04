@@ -34,7 +34,11 @@ CHAPTERS = ROOT / 'batches' / 'chapters'
 FONT_DIR = REPO / 'assets' / 'fonts'
 OUT_DIR = ROOT / 'book'
 OUT_NAME = 'Lord-of-the-Mysteries-Vol-1-Hinglish.pdf'
-MIN_HEADING_PT = 13.0
+# The display auto-shrink floor must sit *below* CHAPTER_PT: a long chapter
+# title has to be able to shrink until it fits the text frame, and a floor
+# above CHAPTER_PT makes the fit check unsatisfiable (Ch 17 'Special
+# Operations Department' overflowed the frame at 13pt).
+MIN_HEADING_PT = 9.5
 
 TITLE = 'Lord of the Mysteries'
 SUBTITLE = 'Vol. 1: Clown — Hinglish anuvaad'

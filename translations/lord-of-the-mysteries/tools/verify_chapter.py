@@ -23,7 +23,12 @@ IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
                 # invocations and proper names the glossary keeps in English
                 '“Holy Lord of Storms...”', '“The Pritz!”', '“The Fool!”',
                 # batch 3: a paragraph that is nothing but a name, kept as-is
-                'Dunn Smith!'}
+                'Dunn Smith!',
+                # batch 4: punctuated exclamations that are pure English idiom,
+                # plus the company signboard the source repeats across the
+                # Ch 16/17 seam — all stay verbatim on purpose
+                '“Dog-fighting?”', '“Doug, Doug!”',
+                '“Blackthorn Security Company.”'}
 
 
 def md_blocks(path):
