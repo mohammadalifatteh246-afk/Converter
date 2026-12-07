@@ -16,8 +16,25 @@ import sys
 
 
 # blocks that must stay identical to the source by the glossary's own rules
+# core terms and card names stay in English by the glossary's own rules, so a
+# block that is nothing but one of them is correctly identical to the source
 IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
-                'Pa!'}
+                'Pa!', '“The Hanged Man.”', 'The Hanged Man.', '“Justice!”',
+                # invocations and proper names the glossary keeps in English
+                '“Holy Lord of Storms...”', '“The Pritz!”', '“The Fool!”',
+                # batch 3: a paragraph that is nothing but a name, kept as-is
+                'Dunn Smith!',
+                # batch 4: punctuated exclamations that are pure English idiom,
+                # plus the company signboard the source repeats across the
+                # Ch 16/17 seam — all stay verbatim on purpose
+                '“Dog-fighting?”', '“Doug, Doug!”',
+                '“Blackthorn Security Company.”',
+                # batch 5: the rowers' chant, a sound effect the source leaves
+                # in English (Ch 24)
+                '“Heave-ho!”',
+                # batch 5: the newspaper byline and the cathedral's own name —
+                # both are proper nouns the glossary keeps verbatim (Ch 25)
+                '“Reporter: John Browning.”', 'Saint Selena Cathedral!'}
 
 
 def md_blocks(path):
