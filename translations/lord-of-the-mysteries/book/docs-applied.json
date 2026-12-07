@@ -5639,7 +5639,7 @@
  "batch5": {
   "chapters": "21-25",
   "blocks": 358,
-  "payload_chars": 58954,
+  "payload_chars": 58952,
   "italics": 47,
   "footnotes": 1,
   "images": 17,
@@ -5691,12 +5691,28 @@
    "caption_type_requests": 16
   },
   "restyle": {
+   "applied": "2026-12-01",
+   "reason": "batch 5 inserted headings at 17pt bold + body inherited pageBreakBefore from back matter",
    "heading_paragraph_requests": 5,
-   "heading_type_requests": 5,
+   "heading_type_requests": 10,
    "body_paragraph_requests": 5,
-   "italic_requests": 20,
-   "footnote_requests": 1,
-   "requests_per_call_cap": 20
+   "requests_per_call_cap": 20,
+   "final": {
+    "heading_font": "Rye",
+    "heading_pt": 13.0,
+    "heading_bold": false,
+    "heading_color": "crimson 0.549/0.122/0.157",
+    "named_style": "HEADING_1",
+    "alignment": "CENTER",
+    "pageBreakBefore": true,
+    "body": "NORMAL_TEXT JUSTIFIED pageBreakBefore:false"
+   },
+   "typo_fix_doc_side": {
+    "from": "kbseemti",
+    "to": "qeemti",
+    "index": null,
+    "note": "Doc me pehle se theek tha; payload/expected ko Doc ke saath align kiya gaya (2 chars)"
+   }
   },
   "verified": "every insert gated on get_document_end_index (end == previous end + chunk length); final tab end 318872 (318873 exclusive) == expected.txt 318,855 chars + 17 images; find_text live: Contents 97, Ch1 911, Ch16 190422, Ch21 259585, Ch22 271044, Ch23 281553, Ch24 293417, Ch25 306046, End of Volume 318559, To Be Continued — Faceless 318842"
  }

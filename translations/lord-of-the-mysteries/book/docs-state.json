@@ -67,26 +67,11 @@
    179489,
    179511
   ],
-  "21": [
-   259585,
-   259631
-  ],
-  "22": [
-   271046,
-   271076
-  ],
-  "23": [
-   281555,
-   281576
-  ],
-  "24": [
-   293419,
-   293440
-  ],
-  "25": [
-   306046,
-   306067
-  ]
+  "21": 259585,
+  "22": 271044,
+  "23": 281553,
+  "24": 293417,
+  "25": 306046
  },
  "next_chapter_start_index": 318873,
  "formatting": {
@@ -100,11 +85,32 @@
  },
  "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'",
  "built_by": "tools/docs_build.py plan -> 11 insert_text chunks + batch 3 (Ch11-15), batch 4 (Ch16-20), batch 5 (Ch21-25: 16 chunks of the 58,954-char payload at 259,439, end 318,391; 5 HEADING_1 + Rye 17pt headings, 47 italic runs, 1 footnote at 8pt, body NORMAL_TEXT/JUSTIFIED; back matter rebuilt (17 plates + 16 captions), Contents rows Ch21-25 inserted at 765 and the back-matter labels moved below them; tab end 318,872)",
- "indices_note": "Doc indexes drift non-uniformly from every offline plan (live find_text is ground truth). Batch 5 body went in at the live end 259,439 (just past the last Ch 20 paragraph); the Contents insert of 5 chapter rows (146 chars) at 765 then pushed the whole body +146, so live chapter starts are Ch21 259,585 / Ch22 271,046 / Ch23 281,555 / Ch24 293,419 / Ch25 306,046. Every index in book/docs-batch5.json is payload-relative: add base 259,439 for the pre-Contents positions, +146 after the Contents insert.",
+ "indices_note": "live anchors 2026-12-01 (find_text): Ch21 259585 / Ch22 271044 / Ch23 281553 / Ch24 293417 / Ch25 306046 / End of Volume 318537(blank)+318539(heading) / To Be Continued 318842 / tab end 318872. Ch21-25 body span 259585..318537 = 58,952 chars = book/docs-batch5-body.txt exactly. tools/audit_doc.py verify me 13 find_text probes hain jo payload->live delta 0 par gate karte hain.",
  "layout": {
   "body": "EB Garamond 10pt justified, line spacing 100, space before/after 0",
   "indent": "first-line indent 12pt on continuation paragraphs only; flush at chapter open, after a heading, after a footnote, and after a scene break (a \".\"/\"...\"/\"…\" line or a one-line sound effect such as Knock!)",
   "chapter_open": "HEADING_1 + pageBreakBefore, centred",
   "why": "one paragraph per page was caused by inherited pageBreakBefore:true from the back-matter style; cleared 2026-12-01"
+ },
+ "fix_pass_20261201": {
+  "reason": "user report: Ch 21-25 formatting galat + Ch 21 content missing",
+  "content_verdict": "Ch 21-25 body live hai aur payload se byte-identical (58,952 chars, 13 find_text probes delta 0). Content kahin missing nahi tha. Doc me ek typo pehle se fix mila (kbseemti -> qeemti), isliye payload expected se 2 chars chhota hai.",
+  "formatting_fixed": {
+   "headings": {
+    "range": "259585/271044/281553/293417/306046",
+    "before": "17pt bold Rye",
+    "after": "HEADING_1 + CENTER + pageBreakBefore, Rye 13.0pt bold=false crimson (live Ch1-20 body chapters ke barabar)"
+   },
+   "body": {
+    "note": "inserted body ne back matter se pageBreakBefore:true inherit kiya tha (ek paragraph per page bug); saare body paragraphs par false set kiya",
+    "ranges": "Ch21 259632-271044, Ch22 271074-281553, Ch23 281574-293417, Ch24 293439-306046, Ch25 306067-318537"
+   },
+   "kept": {
+    "body": "JUSTIFIED NORMAL_TEXT",
+    "italics": "47 intact",
+    "footnote": "318491 8pt"
+   }
+  },
+  "verified_by": "tools/audit_doc.py verify (13 probes, delta 0)"
  }
 }
