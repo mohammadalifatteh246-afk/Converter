@@ -27,6 +27,8 @@ Source: `Clown - LotM Vol. 1-compressed.pdf` — **2,061 pages, 213 chapters**.
 | 1 | 16–67 (52 pages) | 1–5 (Crimson → Ritual) | ✅ done, verified |
 | 2 | 68–117 (50 pages) | 6–10 (Beyonder → The Norm) | ✅ done, Doc me live |
 | 3 | 123–170 (48 pages) | 11–15 (Real Culinary Skills → The Invitation) | ✅ done, Doc me live |
+| 4 | 171–225 (55 pages) | 16–20 (Rat-Baiting With Dogs → The Forgetful Dunn) | ✅ done, Doc me live |
+| 5 | 226–270 (45 pages) | 21–25 (An Old Friend In A Different World → Cathedral) | ✅ done, Doc me live |
 
 Page 1–15 = blank + Table of Contents (headers, front/full cover, synopsis).
 Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na toote.
@@ -36,8 +38,8 @@ Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na to
 ```
 book/Lord-of-the-Mysteries-Vol-1-Hinglish.pdf   # ✅ print edition (A5 PDF)
 book/docs-payload.json         # ✅ Doc transfer payload (text + ranges)
-book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (53 + 67 + 188 + 3 + 18 requests, 21 plates)
-book/expected.txt              # ✅ Doc ka canonical text (body 190,101 / tab 190,440)
+book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (batches 1-5 + layout pass; 38 plates)
+book/expected.txt              # ✅ Doc ka canonical text (Ch25 tak; tab end 318,873 incl. 17 plates)
 book/docs-plan.json            # ✅ per-chapter spans + style plan
 batches/
   batch01.pdf             # ✅ batch 1 ki A5 copy (50 pages)
@@ -49,6 +51,8 @@ batches/
   batch03.pdf             # ✅ batch 3 ki A5 copy (45 pages)
   batch03.md / .html      # Ch 11–15 reading copy
   batch03-meta.json       # Ch 11–15 ka wahi record
+  batch04.pdf / .md / .html   # Ch 16–20 ka wahi record
+  batch05.pdf (43 pp) / .md / .html   # Ch 21–25 ka wahi record
   batch01-source.json     # extract kiya hua English source (audit ke liye)
   chapters/
     ch01.md … ch15.md     # rendered Hinglish (deliverable)

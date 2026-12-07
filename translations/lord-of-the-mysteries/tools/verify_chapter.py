@@ -28,7 +28,13 @@ IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
                 # plus the company signboard the source repeats across the
                 # Ch 16/17 seam — all stay verbatim on purpose
                 '“Dog-fighting?”', '“Doug, Doug!”',
-                '“Blackthorn Security Company.”'}
+                '“Blackthorn Security Company.”',
+                # batch 5: the rowers' chant, a sound effect the source leaves
+                # in English (Ch 24)
+                '“Heave-ho!”',
+                # batch 5: the newspaper byline and the cathedral's own name —
+                # both are proper nouns the glossary keeps verbatim (Ch 25)
+                '“Reporter: John Browning.”', 'Saint Selena Cathedral!'}
 
 
 def md_blocks(path):

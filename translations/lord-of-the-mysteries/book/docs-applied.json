@@ -5635,5 +5635,69 @@
   ],
   "contents_cleanup": "deleted 600-635 (two stray chapter-index lines + 3 empty paragraphs)",
   "verified": "find_text: ch11 132067, ch12 143413, ch13 153985, ch14 165084, ch15 179500, End of Volume 190101, tab end 190440"
+ },
+ "batch5": {
+  "chapters": "21-25",
+  "blocks": 358,
+  "payload_chars": 58954,
+  "italics": 47,
+  "footnotes": 1,
+  "images": 17,
+  "body_base": 259439,
+  "body_end": 318391,
+  "insert_chunks": [
+   3883,
+   3971,
+   3865,
+   4304,
+   3966,
+   4072,
+   3982,
+   3841,
+   3852,
+   3879,
+   3822,
+   3829,
+   3920,
+   3901,
+   3821,
+   46
+  ],
+  "headings": [
+   259439,
+   270900,
+   281409,
+   293273,
+   305902
+  ],
+  "contents_rows": {
+   "insert_at": 765,
+   "chars": 146,
+   "titles": [
+    "Chapter 21: An Old Friend In A Different World",
+    "Chapter 22: Starting Sequence",
+    "Chapter 23: Side Arm",
+    "Chapter 24: Penny-Pincher",
+    "Chapter 25: Cathedral"
+   ]
+  },
+  "contents_reorder": "deleted 148-265 (the six back-matter labels that sat above the chapters) and re-inserted them at 794, after Chapter 25",
+  "back_matter": {
+   "text_insert_at": 318391,
+   "text_chars": 317,
+   "captions": 15,
+   "plates": 17,
+   "caption_para_requests": 32,
+   "caption_type_requests": 16
+  },
+  "restyle": {
+   "heading_paragraph_requests": 5,
+   "heading_type_requests": 5,
+   "body_paragraph_requests": 5,
+   "italic_requests": 20,
+   "footnote_requests": 1,
+   "requests_per_call_cap": 20
+  },
+  "verified": "every insert gated on get_document_end_index (end == previous end + chunk length); final tab end 318872 (318873 exclusive) == expected.txt 318,855 chars + 17 images; find_text live: Contents 97, Ch1 911, Ch16 190422, Ch21 259585, Ch22 271044, Ch23 281553, Ch24 293417, Ch25 306046, End of Volume 318559, To Be Continued — Faceless 318842"
  }
 }
