@@ -1,0 +1,1154 @@
+{
+  "document_id": "14mlNBH2jJYkkdtOXtCwHDdAM4PNPQLtLEmB3EftnJ_w",
+  "tab_id": "t.56r4bcw7511o",
+  "request_count": 87,
+  "requests": [
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 64635,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 23,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "TITLE",
+          "alignment": "CENTER"
+        },
+        "fields": "namedStyleType,alignment"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 24,
+          "endIndex": 57,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "SUBTITLE",
+          "alignment": "CENTER"
+        },
+        "fields": "namedStyleType,alignment"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 58,
+          "endIndex": 97,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "CENTER"
+        },
+        "fields": "namedStyleType,alignment"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 95,
+          "endIndex": 113,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 10521,
+          "endIndex": 10541,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 23372,
+          "endIndex": 23390,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 36085,
+          "endIndex": 36106,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 50912,
+          "endIndex": 50929,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1"
+        },
+        "fields": "namedStyleType"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 114,
+          "endIndex": 119,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 120,
+          "endIndex": 131,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 132,
+          "endIndex": 171,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 569,
+          "endIndex": 769,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 770,
+          "endIndex": 963,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1379,
+          "endIndex": 1434,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1435,
+          "endIndex": 1472,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1473,
+          "endIndex": 1519,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1520,
+          "endIndex": 1568,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1569,
+          "endIndex": 1592,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1593,
+          "endIndex": 1731,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1732,
+          "endIndex": 1803,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1804,
+          "endIndex": 1966,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1967,
+          "endIndex": 2076,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 3298,
+          "endIndex": 3469,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 3835,
+          "endIndex": 4132,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 4133,
+          "endIndex": 4136,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 5260,
+          "endIndex": 5371,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 5504,
+          "endIndex": 5586,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 5768,
+          "endIndex": 5944,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 6090,
+          "endIndex": 6212,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 7442,
+          "endIndex": 7728,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 7830,
+          "endIndex": 7965,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 8494,
+          "endIndex": 8590,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 8820,
+          "endIndex": 8982,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 9076,
+          "endIndex": 9106,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 9359,
+          "endIndex": 9395,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 10542,
+          "endIndex": 10556,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 10726,
+          "endIndex": 10786,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 14649,
+          "endIndex": 14662,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 16364,
+          "endIndex": 16602,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 19582,
+          "endIndex": 19608,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 19609,
+          "endIndex": 19652,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 19653,
+          "endIndex": 19729,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 19730,
+          "endIndex": 19878,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 20362,
+          "endIndex": 20513,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 20514,
+          "endIndex": 20671,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 20672,
+          "endIndex": 20756,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 24859,
+          "endIndex": 24944,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 24945,
+          "endIndex": 25136,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 25614,
+          "endIndex": 25688,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 28777,
+          "endIndex": 28808,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 28809,
+          "endIndex": 28834,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 28835,
+          "endIndex": 28869,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 31117,
+          "endIndex": 31230,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 31873,
+          "endIndex": 31934,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 31935,
+          "endIndex": 31995,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 32218,
+          "endIndex": 32439,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 32440,
+          "endIndex": 32536,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 32537,
+          "endIndex": 32745,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 33470,
+          "endIndex": 33710,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 34052,
+          "endIndex": 34208,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 36029,
+          "endIndex": 36084,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 38223,
+          "endIndex": 38359,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 38360,
+          "endIndex": 38545,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 39283,
+          "endIndex": 39402,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 40081,
+          "endIndex": 40120,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 43584,
+          "endIndex": 43669,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 46536,
+          "endIndex": 46588,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 47042,
+          "endIndex": 47086,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 47796,
+          "endIndex": 47858,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 48763,
+          "endIndex": 48839,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 50478,
+          "endIndex": 50553,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 50554,
+          "endIndex": 50592,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 50930,
+          "endIndex": 50980,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 51117,
+          "endIndex": 51214,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 52072,
+          "endIndex": 52204,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 52874,
+          "endIndex": 52956,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 53991,
+          "endIndex": 54256,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 55484,
+          "endIndex": 55691,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 56099,
+          "endIndex": 56353,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 57138,
+          "endIndex": 57205,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 57206,
+          "endIndex": 57283,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 59786,
+          "endIndex": 59816,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 59817,
+          "endIndex": 59840,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 59841,
+          "endIndex": 59876,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 60983,
+          "endIndex": 61030,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": true
+        },
+        "fields": "italic"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 9911,
+          "endIndex": 10520,
+          "tabId": "t.56r4bcw7511o"
+        },
+        "textStyle": {
+          "italic": false,
+          "fontSize": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.45,
+                "green": 0.45,
+                "blue": 0.45
+              }
+            }
+          }
+        },
+        "fields": "italic,fontSize,foregroundColor"
+      }
+    }
+  ]
+}

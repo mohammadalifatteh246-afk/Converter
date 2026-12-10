@@ -1,0 +1,8 @@
+# Local CPU narration stack. Model files are fetched separately by setup_local_engine.py.
+kokoro-onnx==0.6.1
+onnxruntime>=1.20,<2
+soundfile>=0.13,<0.15
+numpy>=2,<3
+pytest>=8,<9
+# Supplies ffmpeg and ffprobe binaries in the wheel when system binaries are absent.
+ffmpeg-binaries>=1.1,<2

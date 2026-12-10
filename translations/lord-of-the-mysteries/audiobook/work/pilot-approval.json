@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "pending-user-review",
+  "pilot_ids": [
+    "pilot-01-pain-hm_omega",
+    "pilot-01-pain-hm_psi",
+    "pilot-02-reveal-hm_omega",
+    "pilot-02-reveal-hm_psi",
+    "pilot-03-ritual-hm_omega",
+    "pilot-03-ritual-hm_psi"
+  ],
+  "selected_voice": null,
+  "emotion_approved": false,
+  "pronunciation_approved": false,
+  "full_render_authorized": false,
+  "review_notes": null
+}
