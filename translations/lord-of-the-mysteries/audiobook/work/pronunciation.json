@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "status": "pilot-candidate; every override requires listening approval",
+  "policy": "Canonical source text is immutable. Overrides are source-scoped spoken-text decisions only.",
+  "preserve_phrases": [
+    "Zhou Mingrui",
+    "Klein Moretti",
+    "Benson",
+    "Melissa",
+    "Mr. Franky",
+    "Loen Kingdom",
+    "Tingen",
+    "Awwa County",
+    "Northern Continent",
+    "Southern Continent",
+    "Khoy University",
+    "Hermes",
+    "Feysac",
+    "Evernight",
+    "King George III",
+    "copper penny",
+    "penny",
+    "pence",
+    "gas lamp",
+    "gas meter",
+    "revolver",
+    "cylinder",
+    "cartridge shell",
+    "transmigration",
+    "transmigrated",
+    "luck enhancement ritual",
+    "Quintessential Divination and Arcane Arts of the Qin and Han Dynasty",
+    "The Immortal Lord of Heaven and Earth for Blessings",
+    "The Sky Lord of Heaven and Earth for Blessings",
+    "The Exalted Thearch of Heaven and Earth for Blessings",
+    "The Celestial Worthy of Heaven and Earth for Blessings",
+    "Beyonder",
+    "Nighthawk",
+    "Mr. Fool",
+    "Amon",
+    "Audrey",
+    "Alger",
+    "Azik"
+  ],
+  "overrides": [
+    {
+      "source_text": "Phusphusaahaton se bhari ek chamkeeli, chhabheeli sapno ki duniya pal bhar me choor-choor ho gayi. Gehri neend me soye Zhou Mingrui ko apne sar me ek ajeeb dhadakta dard mehsoos hua",
+      "spoken_text": "फुसफुसाहटों से भरी एक चमकीली, छभीली सपनों की दुनिया पल भर में चूर-चूर हो गई। गहरी नींद में सोए झोउ मिंगरुई को अपने सर में एक अजीब धड़कता दर्द महसूस हुआ",
+      "devanagari_override": "फुसफुसाहटों से भरी एक चमकीली, छभीली सपनों की दुनिया पल भर में चूर-चूर हो गई। गहरी नींद में सोए झोउ मिंगरुई को अपने सर में एक अजीब धड़कता दर्द महसूस हुआ",
+      "block_id": 7,
+      "reason": "Audition the full opening phrase with corrected sandhi, name and common IndicXlit errors; canonical text remains unchanged."
+    },
+    {
+      "source_text": "Zhou Mingrui ke mann me halchal hui.",
+      "spoken_text": "झोउ मिंगरुई के मन में हलचल हुई.",
+      "devanagari_override": "झोउ मिंगरुई के मन में हलचल हुई.",
+      "block_id": 55,
+      "reason": "Correct the full name plus ambiguous mann/me and test the reveal line as one phrase."
+    },
+    {
+      "source_text": "Sab mar jayenge, mujh sahit.",
+      "spoken_text": "सब मर जाएंगे, मुझ सहित.",
+      "devanagari_override": "सब मर जाएंगे, मुझ सहित.",
+      "block_id": 58,
+      "reason": "Prevent mar from being rendered as मार and audition the canonical revelation phrase."
+    },
+    {
+      "source_text": "Zhou Mingrui",
+      "spoken_text": "झोउ मिंगरुई",
+      "devanagari_override": "झोउ मिंगरुई",
+      "block_id": 382,
+      "reason": "Keep the protagonist name consistent in the ritual pilot."
+    }
+  ]
+}

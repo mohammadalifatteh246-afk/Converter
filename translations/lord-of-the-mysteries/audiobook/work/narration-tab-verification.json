@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-09T12:52:46.411472+00:00",
+  "document_id": "14mlNBH2jJYkkdtOXtCwHDdAM4PNPQLtLEmB3EftnJ_w",
+  "source_tab_id": "t.0",
+  "target_tab_id": "t.56r4bcw7511o",
+  "target_tab_title": "Hinglish Narration Source — Verified",
+  "payload": {
+    "path": "translations/lord-of-the-mysteries/book/docs-payload.json",
+    "text_sha256": "2360dde71d31a7583bf65d18cefac979c64adcef36af4ef6cc7251d6df3e7364",
+    "file_sha256": "872b2f96a770bc9696bb3519ac3b95444c9da32caf62b9ef399895eb279257b6",
+    "length": 64633,
+    "chapters": 5,
+    "italic_ranges": 77,
+    "footnote_ranges": 1
+  },
+  "insertion": {
+    "chunk_count": 17,
+    "total_inserted_text_chars": 64633,
+    "all_observed_end_indexes_match_plan": true,
+    "repairs": [
+      {
+        "chunk_id": 2,
+        "issue": "Manual copy omitted one a in daayaan.",
+        "action": "Inserted a at Docs index 8874.",
+        "verified_term": "apna daayaan haath palta"
+      },
+      {
+        "chunk_id": 6,
+        "issue": "One extra trailing newline observed after insertion.",
+        "action": "Deleted range 27177-27178.",
+        "verified_end_index": 27177
+      },
+      {
+        "chunk_id": 9,
+        "issue": "Manual copy omitted an in nireekshanon and i in takiya.",
+        "action": "Inserted i at 37124, then an at 35546 (later position first).",
+        "verified_terms": [
+          "khagoliya nireekshanon ka natija",
+          "ek chaukor takiya uthaya"
+        ]
+      },
+      {
+        "chunk_id": 11,
+        "issue": "Manual copy omitted one a in sharam.",
+        "action": "Inserted a at Docs index 46095.",
+        "verified_term": "ummeedon ke samne sharam aur be-chaini"
+      },
+      {
+        "chunk_id": 16,
+        "issue": "Final structural newline was absent after the no-trailing-newline payload.",
+        "action": "Inserted final newline at Docs index 64634.",
+        "verified_end_index": 64635
+      }
+    ]
+  },
+  "formatting": {
+    "paragraph_style_requests": 9,
+    "italic_requests": 77,
+    "footnote_style_requests": 1,
+    "all_requests_accepted": true
+  },
+  "checks": {
+    "clean_tab_end_index": {
+      "expected": 64635,
+      "observed": 64635,
+      "passed": true
+    },
+    "chapter_headings": [
+      {
+        "expected_start": 95,
+        "expected_end": 113,
+        "observed_start": 95,
+        "observed_end": 113,
+        "match": true
+      },
+      {
+        "expected_start": 10521,
+        "expected_end": 10541,
+        "observed_start": 10521,
+        "observed_end": 10541,
+        "match": true
+      },
+      {
+        "expected_start": 23372,
+        "expected_end": 23390,
+        "observed_start": 23372,
+        "observed_end": 23390,
+        "match": true
+      },
+      {
+        "expected_start": 36085,
+        "expected_end": 36106,
+        "observed_start": 36085,
+        "observed_end": 36106,
+        "match": true
+      },
+      {
+        "expected_start": 50912,
+        "expected_end": 50929,
+        "observed_start": 50912,
+        "observed_end": 50929,
+        "match": true
+      }
+    ],
+    "ouch_phrase_count": {
+      "expected": 1,
+      "observed": 1,
+      "passed": true
+    },
+    "corrupted_phrase_count": {
+      "expected": 0,
+      "observed": 0,
+      "passed": true,
+      "phrase": "ghuma di gayi hOuch"
+    },
+    "title": {
+      "expected_start": 1,
+      "expected_end": 22,
+      "observed_start": 1,
+      "observed_end": 22,
+      "passed": true
+    },
+    "final_paragraph": {
+      "expected_start": 64596,
+      "expected_end": 64634,
+      "observed_start": 64596,
+      "observed_end": 64634,
+      "passed": true
+    },
+    "repaired_terms_present": true,
+    "original_tab_end_index": {
+      "expected": 65989,
+      "observed": 65989,
+      "passed": true
+    }
+  },
+  "verification_method": "Canonical chunk plan plus observed Docs end index after every insertion, targeted repair checks, canonical heading positions, literal phrase counts, title/final-paragraph positions, and original-tab end-index preservation.",
+  "limitations": "The Google Docs connector truncates full-document text/JSON responses, so a live full-text SHA-256 comparison was not available. No claim of exhaustive live-text diff is made.",
+  "verified": true
+}

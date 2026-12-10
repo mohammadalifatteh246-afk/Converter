@@ -1,0 +1,212 @@
+{
+  "schema_version": 2,
+  "checked_at": "2026-12-10T12:07:40.292183+00:00",
+  "status": "pilot-ready-awaiting-user-approval",
+  "python": {
+    "version": "3.11.2",
+    "executable": "/home/user/Converter/.venv/bin/python"
+  },
+  "packages": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.32.0",
+    "soundfile": "0.14.0",
+    "numpy": "2.4.6",
+    "pytest": "8.4.2",
+    "ffmpeg-binaries": "1.1.0",
+    "misaki-fork": "0.9.6",
+    "phonemizer": "3.6.0",
+    "segments": "2.4.0",
+    "torch": "2.15.0"
+  },
+  "pip_check": {
+    "passed": true,
+    "output": "No broken requirements found."
+  },
+  "ffmpeg": {
+    "path": "/home/user/Converter/.venv/lib/python3.11/site-packages/ffmpeg/binaries/ffmpeg",
+    "returncode": 0,
+    "first_line": "ffmpeg version 6.0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2023 the FFmpeg developers",
+    "source": "ffmpeg-binaries 1.1.0 wheel",
+    "license": "GPL-3.0; binary build license bundled in installed package"
+  },
+  "ffprobe": {
+    "path": "/home/user/Converter/.venv/lib/python3.11/site-packages/ffmpeg/binaries/ffprobe",
+    "returncode": 0,
+    "first_line": "ffprobe version 6.0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers"
+  },
+  "local_engine": {
+    "decision": "User explicitly authorized a free/open-source local engine after Edge reachability failed.",
+    "synthesis": "Kokoro-82M v1.0 INT8 ONNX",
+    "synthesis_license": "Apache-2.0 model; MIT kokoro-onnx runtime",
+    "preprocessor": "AI4Bharat IndicXlit Hindi INT8 ONNX",
+    "preprocessor_license": "MIT",
+    "voices": [
+      "hm_omega",
+      "hm_psi"
+    ],
+    "voice_availability": {
+      "hm_omega": true,
+      "hm_psi": true,
+      "hf_alpha": true,
+      "hf_beta": true
+    },
+    "supported_controls": [
+      "text",
+      "voice",
+      "speed",
+      "language"
+    ],
+    "unsupported_controls": [
+      "custom SSML",
+      "emotion tags",
+      "direct pitch",
+      "direct volume",
+      "word-boundary timestamps"
+    ],
+    "setup_command": ".venv/bin/python translations/lord-of-the-mysteries/audiobook/setup_local_engine.py",
+    "setup_verified_files": 7
+  },
+  "models": [
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/kokoro-v1.0.int8.onnx",
+      "bytes": 92361271,
+      "sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+      "expected_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+      "verified": true,
+      "source_repo": "https://github.com/Ismaelbarrosbr/Ismael-kokoro-tts.git",
+      "source_commit": "c6a92c48119c554e94d269c6f578e111fcd8aba2",
+      "source_path": "kokoro/kokoro-v1.0.int8.onnx"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/voices-v1.0.bin",
+      "bytes": 28214398,
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "expected_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "verified": true,
+      "source_repo": "https://github.com/Ismaelbarrosbr/Ismael-kokoro-tts.git",
+      "source_commit": "c6a92c48119c554e94d269c6f578e111fcd8aba2",
+      "source_path": "kokoro/voices-v1.0.bin"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/indicxlit-hi/decoder.int8.onnx",
+      "bytes": 8299625,
+      "sha256": "4569aae6a8eeee5a7c4e725b190492bbb4f1642f412d774e2bfaef37f04e03f8",
+      "expected_sha256": "4569aae6a8eeee5a7c4e725b190492bbb4f1642f412d774e2bfaef37f04e03f8",
+      "verified": true,
+      "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
+      "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
+      "source_path": "onnx_models/hi/decoder.int8.onnx"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/indicxlit-hi/encoder.int8.onnx",
+      "bytes": 6104410,
+      "sha256": "9fbde82e1c6269fdf5aa49e109aee2181ab15ca1d2742f4c85bed5155e335cdf",
+      "expected_sha256": "9fbde82e1c6269fdf5aa49e109aee2181ab15ca1d2742f4c85bed5155e335cdf",
+      "verified": true,
+      "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
+      "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
+      "source_path": "onnx_models/hi/encoder.int8.onnx"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/indicxlit-hi/model_config.json",
+      "bytes": 273,
+      "sha256": "10f4e8b7ceea38c773c5e2cfefedbfce3f321d388c2d1c25dcc266ed4c3bbbde",
+      "expected_sha256": "10f4e8b7ceea38c773c5e2cfefedbfce3f321d388c2d1c25dcc266ed4c3bbbde",
+      "verified": true,
+      "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
+      "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
+      "source_path": "onnx_models/hi/model_config.json"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/indicxlit-hi/src_vocab.json",
+      "bytes": 423,
+      "sha256": "77a8b1679f5b997c9e4582281918f1ab8b86607e5627951f7d7c9de037565660",
+      "expected_sha256": "77a8b1679f5b997c9e4582281918f1ab8b86607e5627951f7d7c9de037565660",
+      "verified": true,
+      "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
+      "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
+      "source_path": "onnx_models/hi/src_vocab.json"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/indicxlit-hi/tgt_vocab.json",
+      "bytes": 5680,
+      "sha256": "8e966333b4891626f8f0d896fb4a2eca54a26d2c8db761add038c64b20efeae8",
+      "expected_sha256": "8e966333b4891626f8f0d896fb4a2eca54a26d2c8db761add038c64b20efeae8",
+      "verified": true,
+      "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
+      "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
+      "source_path": "onnx_models/hi/tgt_vocab.json"
+    }
+  ],
+  "synthesis_smoke": {
+    "pilot_files": 6,
+    "all_automated_gates_pass": true,
+    "durations_seconds": [
+      17.088,
+      17.408,
+      31.567333,
+      31.631333,
+      25.493333,
+      25.130667
+    ],
+    "sample_rate": 24000,
+    "raw_peak_range": [
+      0.858954668045044,
+      1.0260556936264038
+    ],
+    "render_wall_seconds": 123.03,
+    "max_rss_kib": 1372780,
+    "max_rss_gib": 1.309,
+    "long_silence_pass": true
+  },
+  "resources": {
+    "cpu_threads": 2,
+    "ram_total_mib": 3939,
+    "swap_mib": 0,
+    "venv_size": "6.1G",
+    "output_size": "164M",
+    "disk_free": "9.8G"
+  },
+  "edge_service_history": {
+    "superseded": true,
+    "reachable": false,
+    "host": "speech.platform.bing.com",
+    "error": "ClientConnectorError; historical evidence only, not an active gate."
+  },
+  "gates": {
+    "canonical_payload_sha256": "2360dde71d31a7583bf65d18cefac979c64adcef36af4ef6cc7251d6df3e7364",
+    "canonical_payload_length": 64633,
+    "clean_docs_tab": "t.56r4bcw7511o",
+    "clean_docs_end_index": 64635,
+    "original_tab_end_index": 65989,
+    "pilot_approval": "pending",
+    "full_render_authorized": false
+  },
+  "decision": "Do not start full-chapter rendering until the user approves a pilot voice and emotional delivery.",
+  "transliteration_smoke_raw": {
+    "kya kaise hai": "क्या कैसे है",
+    "main hoon": "मैं हूँ",
+    "Zhou Mingrui ke mann me halchal hui.": "ज़ोउ मिंगरूई के मन में हलचल हुई.",
+    "Sab mar jayenge, mujh sahit.": "सब मार जाएंगे, मुझ सहित."
+  },
+  "pronunciation_override_smoke": [
+    {
+      "block_id": 7,
+      "source_text": "Phusphusaahaton se bhari ek chamkeeli, chhabheeli sapno ki duniya pal bhar me choor-choor ho gayi. Gehri neend me soye Zhou Mingrui ko apne sar me ek ajeeb dhadakta dard mehsoos hua",
+      "adjusted_text": "फुसफुसाहटों से भरी एक चमकीली, छभीली सपनों की दुनिया पल भर में चूर-चूर हो गई। गहरी नींद में सोए झोउ मिंगरुई को अपने सर में एक अजीब धड़कता दर्द महसूस हुआ",
+      "spoken_text": "फुसफुसाहटों से भरी एक चमकीली, छभीली सपनों की दुनिया पल भर में चूर-चूर हो गई। गहरी नींद में सोए झोउ मिंगरुई को अपने सर में एक अजीब धड़कता दर्द महसूस हुआ"
+    },
+    {
+      "block_id": 55,
+      "source_text": "Hermes bhasha? Zhou Mingrui ke mann me halchal hui.",
+      "adjusted_text": "Hermes bhasha? झोउ मिंगरुई के मन में हलचल हुई.",
+      "spoken_text": "Hermes भाषा? झोउ मिंगरुई के मन में हलचल हुई."
+    },
+    {
+      "block_id": 58,
+      "source_text": "“Sab mar jayenge, mujh sahit.”",
+      "adjusted_text": "“सब मर जाएंगे, मुझ सहित.”",
+      "spoken_text": "“सब मर जाएंगे, मुझ सहित.”"
+    }
+  ]
+}
