@@ -1,6 +1,8 @@
 # Notices
 
-This skill documents the repository's local Kokoro/IndicXlit narration workflow.
+> **Historical only:** all six Kokoro pilot clips were rejected by the user. Do not reuse these voices for production without an explicit user reversal. See `../supertonic-narration/NOTICE.md` for the active candidate.
+
+This skill documents the repository's rejected local Kokoro/IndicXlit narration workflow.
 
 - Kokoro-82M model: Apache-2.0. Upstream model information: <https://huggingface.co/hexgrad/Kokoro-82M>.
 - `kokoro-onnx`: MIT. Upstream: <https://github.com/thewh1teagle/kokoro-onnx>.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "pilot-candidate; every override requires listening approval",
+  "status": "Supertonic pilot candidate; every override requires listening approval",
   "policy": "Canonical source text is immutable. Overrides are source-scoped spoken-text decisions only.",
   "preserve_phrases": [
     "Zhou Mingrui",

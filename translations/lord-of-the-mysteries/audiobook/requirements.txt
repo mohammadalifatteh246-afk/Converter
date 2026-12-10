@@ -1,5 +1,7 @@
-# Local CPU narration stack. Model files are fetched separately by setup_local_engine.py.
+# Local CPU narration stacks. Model files are fetched separately by the setup scripts.
+# Kokoro remains only as rejected-pilot history; the active candidate is Supertonic 3.
 kokoro-onnx==0.6.1
+supertonic==1.3.1
 onnxruntime>=1.20,<2
 soundfile>=0.13,<0.15
 numpy>=2,<3

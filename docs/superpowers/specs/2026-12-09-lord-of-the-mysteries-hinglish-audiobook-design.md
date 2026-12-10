@@ -1,8 +1,9 @@
 # Lord of the Mysteries — Hinglish Audiobook Design
 
 - **Date:** 2026-12-09
-- **Status:** Approved — 2026-12-09; local-engine amendment approved; six-file pilot generated and awaiting user listening approval
-- **Selected approach:** Local Kokoro-82M ONNX Indian-male pilot with AI4Bharat IndicXlit Roman-Hinglish preprocessing, then calibrated full production
+- **Status:** Approved source/design; active Supertonic 3 five-voice pilot generated and awaiting user listening review
+- **Selected approach:** Local Supertonic 3 INT8 ONNX Indian-male pilot with native Devanagari Hindi candidate text, then calibrated full production only after explicit approval
+- **Rejected approach:** Kokoro-82M ONNX + AI4Bharat IndicXlit; the user rejected all six pilot clips and requested proper Hindi, Indian pronunciation, humanized delivery, and emotions
 - **Superseded approach:** Edge-TTS Indian-male pilot; blocked because `speech.platform.bing.com:443` is unreachable from the sandbox
 - **Implementation plan:** `docs/superpowers/plans/2026-12-09-lord-of-the-mysteries-hinglish-audiobook.md`
 - **Scope:** Translated Chapters 1–5 only
@@ -49,9 +50,10 @@ Therefore `t.0` is **not safe as the narration source**.
 - FFmpeg/ffprobe 6.0-static are available through the `ffmpeg-binaries` wheel
 - Edge-TTS 7.4.2 installed, but its mandatory service gate failed: `speech.platform.bing.com:443` is unreachable
 - The user explicitly approved selecting a free open-source local engine after that failure
-- Selected local stack: Kokoro-82M v1.0 INT8 ONNX (82M parameters, Apache-2.0 model; MIT `kokoro-onnx` runtime) plus an AI4Bharat IndicXlit Hindi INT8 ONNX transliterator (MIT model)
-- Kokoro Hindi voices verified in the local voice bank: `hm_omega`, `hm_psi`, `hf_alpha`, `hf_beta`; male pilot voices are `hm_omega` and `hm_psi`
-- A short local synthesis smoke test succeeded on CPU for both male voices
+- Active local candidate: Supertonic 3 INT8 ONNX (OpenRAIL-M model; MIT `supertonic 1.3.1` SDK), cloned from the verified GitHub mirror at commit `65c49575c7d84432472af35de0951811d6bd475f`
+- Supertonic male presets verified locally: `M1`–`M5`; Hindi uses `lang="hi"` and the canonical English mantra uses a separate `lang="en"` segment
+- A five-voice, three-excerpt Supertonic pilot rendered successfully on CPU and passed encoded-MP3 loudness/true-peak QA
+- Rejected local stack retained as history: Kokoro-82M v1.0 INT8 ONNX plus AI4Bharat IndicXlit; voices `hm_omega` and `hm_psi` must not be reused for production without an explicit user reversal
 - Chatterbox Hindi remains a possible later premium route but needs substantially more RAM/GPU and an authorized reference voice
 - Fish-Speech S2-Pro is not feasible here; its documented inference requirement is approximately 24 GB VRAM and its license needs separate review
 - AI4Bharat Indic Parler-TTS is not practical here: roughly 0.9B parameters, multi-GB gated weights, and very slow CPU inference
@@ -74,14 +76,23 @@ Therefore `t.0` is **not safe as the narration source**.
 - Limits: custom SSML and discrete emotion tags are not supported by current `edge-tts`; the service is unreachable from this sandbox
 - Decision: retain as a documented alternative, but do not use it for this production unless the network gate is fixed and the user asks to switch back
 
-### B. Kokoro-82M ONNX with IndicXlit — selected local route
+### B. Kokoro-82M ONNX with IndicXlit — rejected local route
 
 - Model: Kokoro-82M v1.0 INT8 ONNX, Apache-2.0; runtime: `kokoro-onnx`, MIT
 - Hindi voices: `hm_omega` and `hm_psi` for the pilot; female voices exist but are out of scope
 - Roman-Hinglish preprocessing: AI4Bharat IndicXlit Hindi INT8 ONNX, MIT, with source-scoped overrides for known transliteration errors and preserved English mantra phrases
 - Strengths: fully local after setup, no API key or cloud synthesis, small model, CPU-feasible, permissive model/runtime licenses, verified short synthesis
 - Limits: the current ONNX graph exposes speed but not direct pitch/volume or word-boundary timestamps; emotional range is weaker than the original Edge brief and must be accepted or rejected through the pilot
-- Decision: use for the pilot; no full production before explicit user approval of voice and delivery
+- Decision: rejected after the user found all six clips unacceptable; retain only as failure evidence
+
+### B2. Supertonic 3 INT8 ONNX — active local candidate
+
+- Model: Supertonic 3 INT8 ONNX, OpenRAIL-M; SDK: `supertonic 1.3.1`, MIT
+- Voices: `M1`–`M5` for the comparison pilot
+- Language handling: native Devanagari candidate text with `lang="hi"`; verbatim English mantra with `lang="en"`
+- Strengths: fully local after setup, CPU-feasible, native Hindi support, ten preset voices, documented `<laugh>`, `<breath>`, and `<sigh>` expression tags
+- Limits: no direct emotion, pitch, volume, arbitrary SSML, custom cloning, or word-boundary timestamp controls in this pipeline; naturalness and emotion require listening approval
+- Decision: active pilot candidate only; no full production before explicit approval of one voice, pronunciation, and emotional delivery
 
 ### C. Chatterbox Multilingual Hindi
 
@@ -95,7 +106,7 @@ Therefore `t.0` is **not safe as the narration source**.
 - Limits: approximately 24 GB VRAM, large model stack, restrictive community license and separate model-weight licensing
 - Decision: not viable in this sandbox; reconsider only if suitable hardware and license approval are provided
 
-Kokoro was originally not selected because its Hindi delivery and dramatic range may be weaker for this brief. It became the selected route only after the Edge service failed and the user explicitly approved a free open-source local engine. The pilot remains a hard quality gate. XTTS-v2 remains removed because Hindi is not in its official supported-language list.
+Kokoro became the first local route after Edge failed, but the user rejected all six clips. Supertonic 3 is now the active candidate because it synthesizes native-script Hindi directly and fits the CPU/RAM budget. The pilot remains a hard quality gate. XTTS-v2 remains removed because Hindi is not in its official supported-language list.
 
 ## 4. Google Docs source strategy
 
@@ -163,34 +174,34 @@ Scenes will follow meaningful changes in POV, location, tension or emotional tur
 - One consistent Indian male narrator
 - Deep, warm baritone; educated, intimate audiobook delivery
 - No cartoonish character voices
-- Dialogue and inner monologue differ through pace, pitch and emphasis, not through separate speakers
+- Dialogue and inner monologue differ through pace and emphasis, not through separate speakers; direct pitch control is not claimed for Supertonic
 
 ### 6.2 Starting prosody ranges
 
 These are starting points for the pilot, not final values:
 
-| Emotion | Relative rate | Pitch | Pause/emphasis approach |
-|---|---:|---:|---|
-| Baseline narration | -5% | -2 Hz | Natural sentence cadence |
-| Suspense | -12% | -4 Hz | Longer clause and reveal pauses |
-| Pain/panic | -8% | -2 Hz | Short, controlled breaths; avoid shouting |
-| Anger | +0% | -6 Hz | Hard consonants, firm emphasis |
-| Sadness | -15% | -3 Hz | Slower endings, softer transitions |
-| Excitement | +8% | +2 Hz | Brighter, slightly quicker |
-| Dramatic reveal | -18% | -8 Hz | Slow down, drop pitch, leave space after the line |
-| Whisper-like tension | -20% | -4 Hz | Lower volume and close delivery; not a true whisper if the engine cannot produce one |
+| Emotion | Relative rate | Pause/emphasis approach |
+|---|---:|---|
+| Baseline narration | -5% | Natural sentence cadence |
+| Suspense | -12% | Longer clause and reveal pauses |
+| Pain/panic | -8% | Short, controlled breaths; avoid shouting |
+| Anger | +0% | Hard consonants, firm emphasis |
+| Sadness | -15% | Slower endings, softer transitions |
+| Excitement | +8% | Brighter, slightly quicker |
+| Dramatic reveal | -18% | Slow down and leave space after the line |
+| Whisper-like tension | -20% | Close, restrained delivery; not a true whisper if the engine cannot produce one |
 
-Kokoro ONNX does not support custom SSML, discrete emotion tags, direct pitch/volume controls, or reliable word-boundary timestamps in the selected graph. The pipeline will therefore use scene-level speed, punctuation, coherent segmentation, and silence added only at reviewed assembly boundaries. It will not inject unsupported `[emotion]` tags or claim unavailable boundary metadata.
+Supertonic documents `<laugh>`, `<breath>`, and `<sigh>` expression tags; the pilot uses only `<breath>`. It does not expose direct emotion, pitch, volume, arbitrary SSML, or word-boundary timestamps in this pipeline. The renderer therefore uses scene-level speed, punctuation, documented tags, coherent segmentation, and silence added only at reviewed assembly boundaries. It will not inject unsupported `[emotion]` tags or claim unavailable boundary metadata.
 
 ## 7. Pilot
 
-Generate three emotional excerpts with both candidate voices, for six pilot files total:
+Generate three emotional excerpts with all five Supertonic male presets, for five voice-comparison clips plus one labeled combined comparison:
 
 1. **Pain/panic:** Chapter 1 opening through the first attempt to wake
 2. **Supernatural reveal:** Chapter 1 Hermes/notebook revelation
 3. **Ritual tension:** Chapter 5 chant and waiting sequence
 
-Each excerpt will be approximately 20–35 seconds. Deliver MP3 listening copies and WAV QA masters.
+Each excerpt is approximately 20–40 seconds. Deliver individual MP3 listening clips, a labeled combined MP3, WAV QA masters, an HTML player, and a ZIP listening pack.
 
 The user will select:
 
@@ -215,8 +226,12 @@ After design approval, adapt and attribute the following open-source workflows u
 3. `skills/edge-tts-narration/references/quality-review.md`
    - text coverage, pronunciation, glitch, pacing, clipping and loudness checks
 
-4. `skills/kokoro-narration/`
-   - local CPU setup, pinned model provenance and hashes, Hindi voice handling, IndicXlit preprocessing, supported speed-only prosody, atomic rendering and honest metadata limits
+4. `skills/supertonic-narration/`
+   - local CPU setup, pinned model provenance and hashes, native Hindi voice handling, documented expression tags, atomic rendering and honest metadata limits
+   - Supertonic model OpenRAIL-M; `supertonic` SDK MIT
+
+5. `skills/kokoro-narration/`
+   - rejected-pilot history only: local CPU setup, pinned provenance, IndicXlit preprocessing, failure evidence and honest metadata limits
    - Kokoro model Apache-2.0; `kokoro-onnx` MIT; AI4Bharat IndicXlit model MIT
 
 Third-party license and attribution notices will be preserved. No model weights or large generated audio will be committed to Git.
@@ -227,9 +242,9 @@ Third-party license and attribution notices will be preserved. No model weights 
 2. Extract an ordered block ledger from the canonical payload.
 3. Apply glossary and pronunciation rules.
 4. Split blocks into coherent scenes.
-5. Assign each scene an emotion profile and starting Kokoro speed/pause parameters.
-6. Render the six pilot files with `hm_omega` and `hm_psi`.
-7. Collect user voice/emotion approval.
+5. Assign each scene an emotion profile and starting Supertonic speed/pause parameters.
+6. Render the five-voice Supertonic pilot with `M1`–`M5`.
+7. Collect explicit user voice, pronunciation, and emotion approval.
 8. Render all remaining scenes with the approved voice.
 9. Assemble chapters in source order.
 10. Master and encode WAV/MP3 deliverables.
@@ -276,7 +291,7 @@ Mastering targets:
 - Every canonical block ID appears exactly once in the scene ledger
 - Scene order matches source order
 - Chapter headings and final lines are present
-- Kokoro timing metadata is checked where the selected graph exposes it; the current v1.0 INT8 graph does not, so the renderer records that limitation instead of fabricating boundaries
+- Supertonic timing metadata is checked where the selected pipeline exposes it; this pipeline does not provide word boundaries, so the renderer records that limitation instead of fabricating them
 - Known duplicate/corruption strings are absent
 
 ### Pronunciation
@@ -309,7 +324,7 @@ Mastering targets:
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| Kokoro emotion ceiling | Voice may sound flat despite correct text | Pilot first; keep Chatterbox or a future approved engine as upgrade path |
+| Supertonic emotion ceiling | Voice may sound flat despite correct text | Pilot first; keep Chatterbox or a future approved engine as upgrade path |
 | Roman-Hinglish mispronunciation | Names/terms sound wrong | Glossary, full-phrase auditions, word-boundary/ASR spot checks |
 | Corrupted live Doc | Missing or duplicated narration | Do not use `t.0`; create and verify a clean tab |
 | Connector read truncation | Cannot perform a naive full-JSON diff | Deterministic insertion ledger + end-index and targeted search verification |
@@ -343,9 +358,9 @@ The task is complete only when:
 
 ## 15. Decisions intentionally left to the production stage
 
-- Final choice between Kokoro `hm_omega` and `hm_psi` after the pilot
+- Final choice among Supertonic `M1`–`M5`, or rejection of all five, after the pilot
 - Exact scene boundaries within the approved chapter arcs
-- Final numerical rate/pitch values after audition
+- Final numerical rate values after audition; direct pitch remains unavailable unless a different approved engine is selected
 - Whether any specific name needs a source-scoped pronunciation respelling
 - Exact silence lengths at scene and chapter joins after listening
 

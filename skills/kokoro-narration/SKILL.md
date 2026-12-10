@@ -3,9 +3,11 @@ name: kokoro-narration
 description: Render Hindi-first Hinglish narration locally with pinned Kokoro ONNX and IndicXlit assets, atomic scene output, honest capability metadata, and pilot approval gates.
 ---
 
-# Kokoro Hinglish Narration
+# Kokoro Hinglish Narration — rejected pilot history
 
-Use this skill for CPU-local Hindi/Hinglish audiobook rendering. It is based on the repository's verified Kokoro-82M v1.0 INT8 + AI4Bharat IndicXlit Hindi INT8 pipeline.
+> **Do not use for production.** The user explicitly rejected all six Kokoro pilot clips and requested proper Hindi, Indian pronunciation, humanized delivery, and emotions. The active candidate is [Supertonic Hindi Narration](../supertonic-narration/SKILL.md). This file remains only as reproducible failure evidence.
+
+The repository's verified Kokoro-82M v1.0 INT8 + AI4Bharat IndicXlit Hindi INT8 pipeline is documented below for historical comparison.
 
 ## Required gates
 

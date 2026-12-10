@@ -1,14 +1,29 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "pending-user-review",
-  "pilot_ids": [
-    "pilot-01-pain-hm_omega",
-    "pilot-01-pain-hm_psi",
-    "pilot-02-reveal-hm_omega",
-    "pilot-02-reveal-hm_psi",
-    "pilot-03-ritual-hm_omega",
-    "pilot-03-ritual-hm_psi"
-  ],
+  "rejected_pilot": {
+    "engine": "Kokoro-82M v1.0 INT8 ONNX + AI4Bharat IndicXlit",
+    "pilot_ids": [
+      "pilot-01-pain-hm_omega",
+      "pilot-01-pain-hm_psi",
+      "pilot-02-reveal-hm_omega",
+      "pilot-02-reveal-hm_psi",
+      "pilot-03-ritual-hm_omega",
+      "pilot-03-ritual-hm_psi"
+    ],
+    "user_decision": "rejected-all-six",
+    "reason": "User requested proper Hindi, Indian pronunciation, humanized delivery, and emotions."
+  },
+  "current_candidate": {
+    "engine": "Supertonic 3 INT8 ONNX",
+    "pilot_ids": [
+      "supertonic-01-pain",
+      "supertonic-02-reveal",
+      "supertonic-03-ritual"
+    ],
+    "voices": ["M1", "M2", "M3", "M4", "M5"],
+    "listening_pack": "output/pilot-supertonic/supertonic-audition-pack.zip"
+  },
   "selected_voice": null,
   "emotion_approved": false,
   "pronunciation_approved": false,

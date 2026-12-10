@@ -4,11 +4,11 @@
 
 **Goal:** Build a verified Hinglish narration source, integrate open-source local TTS/audiobook workflows, and produce an approved Indian-male pilot before rendering Chapters 1–5.
 
-**Architecture:** A small Python pipeline under `translations/lord-of-the-mysteries/audiobook/` converts the canonical Docs payload into an ordered block/scene ledger, renders scenes locally with Kokoro-82M ONNX after AI4Bharat IndicXlit Roman-Hinglish preprocessing, and verifies/masters output with FFmpeg. A clean tab in the existing Google Doc is populated deterministically from the same payload; the corrupted `t.0` tab is never overwritten.
+**Architecture:** A small Python pipeline under `translations/lord-of-the-mysteries/audiobook/` converts the canonical Docs payload into an ordered block/scene ledger, renders candidate scenes locally with Supertonic 3 INT8 ONNX using native Devanagari Hindi audition text, and verifies/masters output with FFmpeg. A clean tab in the existing Google Doc is populated deterministically from the same payload; the corrupted `t.0` tab is never overwritten.
 
-**Tech Stack:** Python 3.11, `kokoro-onnx`, ONNX Runtime, AI4Bharat IndicXlit Hindi ONNX, FFmpeg/ffprobe, Google Docs connector, pytest, JSON ledgers.
+**Tech Stack:** Python 3.11, `supertonic 1.3.1`, ONNX Runtime, FFmpeg/ffprobe, Google Docs connector, pytest, JSON ledgers.
 
-> **Amendment 2026-12-09:** Edge-TTS was blocked by the sandbox network (`speech.platform.bing.com:443`). The user explicitly approved selecting a free open-source local engine. Tasks 4 and 6–8 therefore use Kokoro-82M with Hindi voices `hm_omega` and `hm_psi`; the original Edge route remains documented but superseded.
+> **Amendment 2026-12-09:** Edge-TTS was blocked by the sandbox network (`speech.platform.bing.com:443`), and the user authorized a free open-source local engine. The first local route, Kokoro-82M with `hm_omega`/`hm_psi`, produced six clips that the user explicitly rejected. The active replacement is Supertonic 3 with male presets `M1`–`M5`; no production voice is approved yet.
 
 **Spec:** `docs/superpowers/specs/2026-12-09-lord-of-the-mysteries-hinglish-audiobook-design.md`
 
@@ -20,17 +20,17 @@
 - Clean narration tab end index must be exactly `64635`.
 - Existing corrupted tab `t.0` must not be overwritten.
 - Language is Hindi-first Roman-script Hinglish; glossary names/core terms/mantras remain exact.
-- No full-chapter rendering before the user approves the pilot voice and emotion.
+- No full-chapter rendering before the user approves the pilot voice, pronunciation, and emotion.
 - Final WAV and MP3 targets are `-14.0 LUFS ±1.0` and True Peak `<= -1.0 dBTP`.
 - Generated audio and model files stay under `translations/lord-of-the-mysteries/audiobook/output/` and are ignored by Git.
 - No model weights or large audio files are committed.
-- The selected local engine must pass model-hash, Hindi-voice, transliteration and short-synthesis gates before rendering. Edge-TTS remains blocked and is not substituted silently.
+- The active local engine must pass model-hash, Hindi-voice, native-script synthesis and short-render gates before rendering. Edge-TTS remains blocked; rejected Kokoro voices are not substituted silently.
 
 ## Review Focus
 
 - **Connector truncation:** full-document reads are truncated, so verification must use deterministic insertion records, end-index checks and targeted searches.
 - **Roman-Hinglish pronunciation:** names, core terms and mantras must be piloted in full phrases and recorded in a pronunciation ledger.
-- **Unsupported local controls:** the renderer must never inject custom SSML or emotion tags; the selected Kokoro graph supports text, voice and speed only, so pitch/volume/boundary claims must be omitted when unavailable.
+- **Unsupported local controls:** the renderer may use only Supertonic's documented `<laugh>`, `<breath>`, and `<sigh>` tags; it must not claim direct emotion, pitch, volume, arbitrary SSML, or word-boundary timestamps.
 - **Text coverage:** every canonical block must map to exactly one scene with no omission, duplication or reordering.
 - **Encoded-audio loudness:** MP3 must be measured after encoding because lossy encoding can raise true peak.
 
@@ -295,29 +295,36 @@
   - Run: `python3 -m pytest translations/lord-of-the-mysteries/audiobook/tests/test_qa.py -v`
   - Expected: PASS.
 
-### Task 8: Render and review the six-file pilot
+### Task 8: Render and review the local pilot
 
-**Files:**
-- Create: `translations/lord-of-the-mysteries/audiobook/output/pilot/`
-- Create: `translations/lord-of-the-mysteries/audiobook/work/pilot-render.json`
-- Create: `translations/lord-of-the-mysteries/audiobook/work/pilot-qa.json`
+**Historical Kokoro result:**
+- Six files were rendered and automated QA passed.
+- The user explicitly rejected all six clips for Hindi pronunciation, Indian naturalness, humanization, and emotion.
+- Preserve those files and records as rejected history only.
+
+**Active Supertonic files:**
+- Create: `translations/lord-of-the-mysteries/audiobook/output/pilot-supertonic/`
+- Create: `translations/lord-of-the-mysteries/audiobook/render_supertonic.py`
+- Create: `translations/lord-of-the-mysteries/audiobook/setup_supertonic.py`
+- Create: `translations/lord-of-the-mysteries/audiobook/work/pilot-approval.json`
 
 **Interfaces:**
-- Consumes: Tasks 5–7 outputs
-- Produces: six pilot MP3 listening files, six WAV QA masters and a pilot report
+- Consumes: canonical payload, scene ledger, verified Supertonic model
+- Produces: five voice-comparison MP3s, one labeled combined MP3, WAV QA masters, HTML player, ZIP pack, render/QA records
 
-- [x] **Step 1: Render all six pilot files**
-  - Run the renderer for three excerpts × two voices.
-  - Save stable filenames such as `pilot-01-pain-hm_omega.mp3` and `.wav`.
+- [x] **Step 1: Verify and render the Supertonic pilot**
+  - Verify the pinned mirror and all model/config/style hashes.
+  - Render three canonical excerpts × five voices (`M1`–`M5`).
+  - Keep canonical Roman source and candidate Devanagari spoken text separately hashed.
 
 - [x] **Step 2: Run automated pilot QA**
-  - Decode every file.
-  - Check duration, non-empty audio, word-boundary coverage, integrated LUFS and true peak.
-  - Save `pilot-qa.json`.
+  - Decode every delivered MP3.
+  - Check duration, non-empty audio, integrated LUFS and true peak.
+  - Confirm no unexpected long silence in voice clips.
 
 - [ ] **Step 3: Present pilot for user review**
-  - Provide all six listening files.
-  - Ask the user to select the preferred voice and approve or reject the emotional delivery.
+  - Provide the combined audio and each voice clip directly.
+  - Ask the user to select one voice or reject all, and approve or correct pronunciation and emotion.
   - Do not start full-chapter rendering until approval is recorded.
 
 ### Task 9: Full Chapters 1–5 production after pilot approval

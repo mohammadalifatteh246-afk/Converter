@@ -1,5 +1,7 @@
 # Local engine provenance and limits
 
+> **Rejected pilot history:** the user rejected all six outputs. These notes preserve provenance only; the active candidate is Supertonic 3.
+
 ## Synthesis
 
 - Model: Kokoro-82M v1.0 INT8 ONNX

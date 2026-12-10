@@ -1,4 +1,6 @@
-# Kokoro narration quality review
+# Kokoro narration quality review — rejected pilot history
+
+> The user rejected all six Kokoro clips. Retain this checklist as failure evidence only; use the Supertonic quality-review reference for the active candidate.
 
 ## Automated checks
 

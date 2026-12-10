@@ -8,10 +8,10 @@ Keep machine-readable evidence under `translations/lord-of-the-mysteries/audiobo
 | --- | --- |
 | Source receipt | Payload path, text SHA-256, length, chapter/style counts, verification timestamp |
 | Docs tab receipt | Document/tab IDs, insertion chunks, observed end indexes, canonical heading positions, corruption-pattern checks |
-| Environment receipt | Python, Kokoro/IndicXlit/ONNX Runtime/FFmpeg versions, pinned model hashes, local voice availability, synthesis and resource measurements |
+| Environment receipt | Python, active Supertonic/ONNX Runtime/FFmpeg versions, pinned model hashes, local voice availability, synthesis and resource measurements; rejected Kokoro evidence retained separately |
 | Scene manifest | Stable scene ID, ordered source block IDs, source span, text hash, chapter, emotion profile, supported speed control, coherence exception if any |
 | Pronunciation ledger | `source_text`, `spoken_text`, `block_id`, `reason`, review status; canonical source remains unchanged |
-| Pilot manifest | Three excerpts × two voices, stable IDs, output paths, render status |
+| Pilot manifest | Three canonical excerpts × five Supertonic voices, stable IDs, source/spoken hashes, output paths, render status; six rejected Kokoro IDs preserved as history |
 | Render record | Scene/request identity, voice/speed/language, engine/model hashes, attempt, source/spoken/audio hashes, retry reason, status, explicit boundary-metadata limitation |
 | QA record | Decode result, codec/rate/channels/duration, loudness, true peak, coverage result, reviewed intervals and findings |
 | Final manifest | Chapter and combined WAV/MP3 paths, hashes, durations, source coverage, approval record, unresolved limitations |

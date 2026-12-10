@@ -11,7 +11,7 @@ Adapted material includes the source-exact adaptation and rendering workflow, so
 
 ## Adaptations
 
-This repository replaced the upstream English Chatterbox runtime with the user-approved local Kokoro + IndicXlit Hinglish route after Edge-TTS proved unreachable. It added the canonical Docs payload/tab gate, Roman-Hinglish glossary and mantra constraints, six-file two-voice pilot, explicit user approval before full production, project loudness/output targets, and chapter-plus-combined WAV/MP3 delivery. Upstream model-specific controls and M4B-only assumptions are not carried into this workflow.
+This repository replaced the upstream English Chatterbox runtime with a user-authorized local route after Edge-TTS proved unreachable. The first local route, Kokoro + IndicXlit, produced six pilot clips that the user explicitly rejected. The active candidate is now Supertonic 3 with native Devanagari Hindi audition text and a separately tagged English mantra segment. The workflow retains the canonical Docs payload/tab gate, source-scoped pronunciation review, explicit user approval before full production, project loudness/output targets, and chapter-plus-combined WAV/MP3 delivery. Upstream model-specific controls and M4B-only assumptions are not carried into this workflow.
 
 ## MIT License
 

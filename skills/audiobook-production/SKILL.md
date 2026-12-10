@@ -5,7 +5,7 @@ description: Govern source-faithful Lord of the Mysteries Hinglish audiobook pro
 
 # Audiobook production
 
-This repository-local workflow adapts the pinned MIT-licensed project in [NOTICE.md](NOTICE.md). It replaces upstream Chatterbox/English assumptions with the approved local Kokoro + IndicXlit Hinglish design. The earlier Edge-TTS route is historical and blocked by service reachability.
+This repository-local workflow adapts the pinned MIT-licensed project in [NOTICE.md](NOTICE.md). The active local candidate is Supertonic 3 with native Devanagari Hindi audition text. The earlier Edge-TTS route is historical and blocked; all six Kokoro + IndicXlit pilot clips were explicitly rejected and must not be reused for production without a user reversal.
 
 ## Source and lineage
 
@@ -19,13 +19,13 @@ This repository-local workflow adapts the pinned MIT-licensed project in [NOTICE
 
 - Build coherent scenes only at paragraph or sentence boundaries. Every source block must appear exactly once in source order.
 - Keep canonical text unchanged. Store each pronunciation override with `source_text`, `spoken_text`, `block_id`, and `reason`; never apply a global replacement silently.
-- Preserve Hindi-first Roman-script Hinglish and glossary spellings. Mantras remain verbatim in the canonical and spoken text unless a separately reviewed pronunciation override is approved.
-- Record chapter emotion arcs and prosody as production metadata. The selected Kokoro graph supports text, voice, speed, and language selection only; do not inject SSML, emotion tags, direct pitch/volume, or invented performance/boundary metadata.
+- Preserve Hindi-first Roman-script canonical text and glossary spellings. Mantras remain verbatim in the canonical source; the English mantra is synthesized as a separate `en` segment. Any Devanagari candidate rendering remains unapproved until listening review.
+- Record chapter emotion arcs and prosody as production metadata. Supertonic supports text, voice style, language, speed, sampling steps, and documented `<laugh>`/`<breath>`/`<sigh>` tags. Do not claim direct emotion, pitch, volume, arbitrary SSML, or invented boundary metadata.
 
 ## Audition and render gates
 
 1. Verify environment, payload hash, clean-tab verification, scene coverage, and pronunciation ledger.
-2. Render the three-excerpt, two-voice pilot and obtain explicit user approval of voice and emotional delivery.
+2. Render the three-excerpt, five-voice Supertonic pilot and obtain explicit user approval of one voice, pronunciation, and emotional delivery. All six earlier Kokoro clips are rejected history.
 3. Freeze the approved voice/prosody and revalidate source identity.
 4. Render in source order, preserving failed takes and retrying only diagnosed failures.
 5. Review early output and rolling samples while rendering; do not defer all listening to the end.
@@ -38,4 +38,4 @@ This repository-local workflow adapts the pinned MIT-licensed project in [NOTICE
 - Master to `-14.0 LUFS ±1.0` and true peak `<= -1.0 dBTP`; remeasure the encoded MP3s.
 - Require exact source coverage, decode checks, loudness/peak checks, seam review, and representative samples from every chapter and emotion profile.
 
-Read [references/production-ledger.md](references/production-ledger.md) for required records and [kokoro-narration/references/quality-review.md](../kokoro-narration/references/quality-review.md) for listening review.
+Read [references/production-ledger.md](references/production-ledger.md) for required records and [supertonic-narration/references/quality-review.md](../supertonic-narration/references/quality-review.md) for active listening review.

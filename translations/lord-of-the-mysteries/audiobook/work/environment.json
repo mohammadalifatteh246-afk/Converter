@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-10T12:07:40.292183+00:00",
-  "status": "pilot-ready-awaiting-user-approval",
+  "checked_at": "2026-12-09",
+  "status": "supertonic-pilot-ready-awaiting-user-review",
   "python": {
     "version": "3.11.2",
     "executable": "/home/user/Converter/.venv/bin/python"
@@ -16,7 +16,8 @@
     "misaki-fork": "0.9.6",
     "phonemizer": "3.6.0",
     "segments": "2.4.0",
-    "torch": "2.15.0"
+    "torch": "2.15.0",
+    "supertonic": "1.3.1"
   },
   "pip_check": {
     "passed": true,
@@ -35,36 +36,45 @@
     "first_line": "ffprobe version 6.0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers"
   },
   "local_engine": {
-    "decision": "User explicitly authorized a free/open-source local engine after Edge reachability failed.",
-    "synthesis": "Kokoro-82M v1.0 INT8 ONNX",
-    "synthesis_license": "Apache-2.0 model; MIT kokoro-onnx runtime",
-    "preprocessor": "AI4Bharat IndicXlit Hindi INT8 ONNX",
-    "preprocessor_license": "MIT",
+    "decision": "User rejected all six Kokoro clips and requested proper Hindi, Indian pronunciation, humanized delivery, and emotions. Supertonic 3 is the active local candidate, not yet approved.",
+    "synthesis": "Supertonic 3 INT8 ONNX",
+    "synthesis_license": "OpenRAIL-M model; MIT SDK",
+    "sdk": "supertonic 1.3.1",
+    "preprocessor": "None for active candidate; pilot uses reviewed Devanagari candidate text",
     "voices": [
-      "hm_omega",
-      "hm_psi"
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
     ],
     "voice_availability": {
-      "hm_omega": true,
-      "hm_psi": true,
-      "hf_alpha": true,
-      "hf_beta": true
+      "M1": true,
+      "M2": true,
+      "M3": true,
+      "M4": true,
+      "M5": true
     },
     "supported_controls": [
       "text",
-      "voice",
+      "voice style",
+      "language",
       "speed",
-      "language"
+      "sampling steps",
+      "documented <laugh>/<breath>/<sigh> tags"
     ],
     "unsupported_controls": [
-      "custom SSML",
-      "emotion tags",
+      "arbitrary SSML",
+      "direct emotion",
       "direct pitch",
       "direct volume",
       "word-boundary timestamps"
     ],
-    "setup_command": ".venv/bin/python translations/lord-of-the-mysteries/audiobook/setup_local_engine.py",
-    "setup_verified_files": 7
+    "setup_command": ".venv/bin/python translations/lord-of-the-mysteries/audiobook/setup_supertonic.py",
+    "setup_verified_files": 17,
+    "source_repo": "https://github.com/matesola/bookitca-voice.git",
+    "source_commit": "65c49575c7d84432472af35de0951811d6bd475f",
+    "filename_adaptation": "*.int8.onnx renamed to *.onnx for SDK compatibility"
   },
   "models": [
     {
@@ -136,29 +146,161 @@
       "source_repo": "https://github.com/parikshitpanchal/language_transliteration.git",
       "source_commit": "34972985155e0b2028da0dc431abaa7d030bf572",
       "source_path": "onnx_models/hi/tgt_vocab.json"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/OPENRAIL-M-LICENSE.txt",
+      "bytes": 15007,
+      "sha256": "0d944a9110fed9a9602d60e0423a272903e7bd21ab060490774efc77c2275e9f",
+      "expected_sha256": "0d944a9110fed9a9602d60e0423a272903e7bd21ab060490774efc77c2275e9f",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/duration_predictor.onnx",
+      "bytes": 3700147,
+      "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db",
+      "expected_sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/text_encoder.onnx",
+      "bytes": 36416150,
+      "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff",
+      "expected_sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/tts.json",
+      "bytes": 8253,
+      "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09",
+      "expected_sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/unicode_indexer.json",
+      "bytes": 277676,
+      "sha256": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f",
+      "expected_sha256": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/vector_estimator.onnx",
+      "bytes": 78400833,
+      "sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd",
+      "expected_sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/onnx/vocoder.onnx",
+      "bytes": 25991073,
+      "sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152",
+      "expected_sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/F1.json",
+      "bytes": 292046,
+      "sha256": "bbdec6ee00231c2c742ad05483df5334cab3b52fda3ba38e6a07059c4563dbc2",
+      "expected_sha256": "bbdec6ee00231c2c742ad05483df5334cab3b52fda3ba38e6a07059c4563dbc2",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/F2.json",
+      "bytes": 292423,
+      "sha256": "7c722c6a72707b1a77f035d67f0d1351ba187738e06f7683e8c72b1df3477fc6",
+      "expected_sha256": "7c722c6a72707b1a77f035d67f0d1351ba187738e06f7683e8c72b1df3477fc6",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/F3.json",
+      "bytes": 290794,
+      "sha256": "12f6ef2573baa2defa1128069cb59f203e3ab67c92af77b42df8a0e3a2f7c6ab",
+      "expected_sha256": "12f6ef2573baa2defa1128069cb59f203e3ab67c92af77b42df8a0e3a2f7c6ab",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/F4.json",
+      "bytes": 291808,
+      "sha256": "c2fa764c1225a76dfc3e2c73e8aa4f70d9ee48793860eb34c295fff01c2e032b",
+      "expected_sha256": "c2fa764c1225a76dfc3e2c73e8aa4f70d9ee48793860eb34c295fff01c2e032b",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/F5.json",
+      "bytes": 291479,
+      "sha256": "45966e73316415626cf41a7d1c6f3b4c70dbc1ba2bee5c1978ef0ce33244fc8d",
+      "expected_sha256": "45966e73316415626cf41a7d1c6f3b4c70dbc1ba2bee5c1978ef0ce33244fc8d",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/M1.json",
+      "bytes": 291748,
+      "sha256": "e35604687f5d23694b8e91593a93eec0e4eca6c0b02bb8ed69139ab2ea6b0a5b",
+      "expected_sha256": "e35604687f5d23694b8e91593a93eec0e4eca6c0b02bb8ed69139ab2ea6b0a5b",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/M2.json",
+      "bytes": 292055,
+      "sha256": "b76cbf62bac707c710cf0ae5aba5e31eea1a6339a9734bfae33ab98499534a50",
+      "expected_sha256": "b76cbf62bac707c710cf0ae5aba5e31eea1a6339a9734bfae33ab98499534a50",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/M3.json",
+      "bytes": 290198,
+      "sha256": "ea1ac35ccb91b0d7ecad533a2fbd0eec10c91513d8951e3b25fbba99954e159b",
+      "expected_sha256": "ea1ac35ccb91b0d7ecad533a2fbd0eec10c91513d8951e3b25fbba99954e159b",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/M4.json",
+      "bytes": 291522,
+      "sha256": "ca8eefad4fcd989c9379032ff3e50738adc547eeb5e221b82593a6d7b3bac303",
+      "expected_sha256": "ca8eefad4fcd989c9379032ff3e50738adc547eeb5e221b82593a6d7b3bac303",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
+    },
+    {
+      "file": "translations/lord-of-the-mysteries/audiobook/output/models/supertonic-3/voice_styles/M5.json",
+      "bytes": 291469,
+      "sha256": "dd22b92740314321f8ae11c5e87f8dd60d060f15dd3a632b5adf77f471f77af2",
+      "expected_sha256": "dd22b92740314321f8ae11c5e87f8dd60d060f15dd3a632b5adf77f471f77af2",
+      "verified": true,
+      "source_repo": "https://github.com/matesola/bookitca-voice.git",
+      "source_commit": "65c49575c7d84432472af35de0951811d6bd475f"
     }
   ],
-  "synthesis_smoke": {
-    "pilot_files": 6,
-    "all_automated_gates_pass": true,
-    "durations_seconds": [
-      17.088,
-      17.408,
-      31.567333,
-      31.631333,
-      25.493333,
-      25.130667
-    ],
-    "sample_rate": 24000,
-    "raw_peak_range": [
-      0.858954668045044,
-      1.0260556936264038
-    ],
-    "render_wall_seconds": 123.03,
-    "max_rss_kib": 1372780,
-    "max_rss_gib": 1.309,
-    "long_silence_pass": true
-  },
   "resources": {
     "cpu_threads": 2,
     "ram_total_mib": 3939,
@@ -179,17 +321,100 @@
     "clean_docs_tab": "t.56r4bcw7511o",
     "clean_docs_end_index": 64635,
     "original_tab_end_index": 65989,
-    "pilot_approval": "pending",
+    "pilot_approval": "pending-supertonic-user-review",
     "full_render_authorized": false
   },
-  "decision": "Do not start full-chapter rendering until the user approves a pilot voice and emotional delivery.",
-  "transliteration_smoke_raw": {
+  "decision": "Do not start full-chapter rendering until the user approves a Supertonic pilot voice, pronunciation, and emotional delivery.",
+  "rejected_local_engine": {
+    "decision": "User explicitly authorized a free/open-source local engine after Edge reachability failed.",
+    "synthesis": "Kokoro-82M v1.0 INT8 ONNX",
+    "synthesis_license": "Apache-2.0 model; MIT kokoro-onnx runtime",
+    "preprocessor": "AI4Bharat IndicXlit Hindi INT8 ONNX",
+    "preprocessor_license": "MIT",
+    "voices": [
+      "hm_omega",
+      "hm_psi"
+    ],
+    "voice_availability": {
+      "hm_omega": true,
+      "hm_psi": true,
+      "hf_alpha": true,
+      "hf_beta": true
+    },
+    "supported_controls": [
+      "text",
+      "voice",
+      "speed",
+      "language"
+    ],
+    "unsupported_controls": [
+      "custom SSML",
+      "emotion tags",
+      "direct pitch",
+      "direct volume",
+      "word-boundary timestamps"
+    ],
+    "setup_command": ".venv/bin/python translations/lord-of-the-mysteries/audiobook/setup_local_engine.py",
+    "setup_verified_files": 7,
+    "user_decision": "rejected-all-six-pilot-clips"
+  },
+  "supertonic_pilot": {
+    "voice_clips": 5,
+    "excerpts_per_voice": 3,
+    "all_automated_gates_pass": true,
+    "durations_seconds": [
+      106.069637,
+      104.67644,
+      92.834263,
+      101.541746,
+      106.069637
+    ],
+    "comparison_duration_seconds": 527.202608,
+    "sample_rate": 44100,
+    "raw_peak_range": [
+      0.2578956186771393,
+      0.7842997908592224
+    ],
+    "render_wall_seconds": 170.26,
+    "long_silence_pass": true,
+    "encoded_mp3_lufs_range": [
+      -14.86,
+      -14.06
+    ],
+    "encoded_mp3_true_peak_range": [
+      -1.5,
+      -1.31
+    ],
+    "listening_review": "pending; automated metrics do not approve pronunciation, naturalness, or emotion"
+  },
+  "rejected_kokoro_pilot": {
+    "pilot_files": 6,
+    "all_automated_gates_pass": true,
+    "durations_seconds": [
+      17.088,
+      17.408,
+      31.567333,
+      31.631333,
+      25.493333,
+      25.130667
+    ],
+    "sample_rate": 24000,
+    "raw_peak_range": [
+      0.858954668045044,
+      1.0260556936264038
+    ],
+    "render_wall_seconds": 123.03,
+    "max_rss_kib": 1372780,
+    "max_rss_gib": 1.309,
+    "long_silence_pass": true
+  },
+  "rejected_kokoro_transliteration_smoke": {
     "kya kaise hai": "क्या कैसे है",
     "main hoon": "मैं हूँ",
     "Zhou Mingrui ke mann me halchal hui.": "ज़ोउ मिंगरूई के मन में हलचल हुई.",
     "Sab mar jayenge, mujh sahit.": "सब मार जाएंगे, मुझ सहित."
   },
-  "pronunciation_override_smoke": [
+  "rejected_kokoro_pronunciation_override_smoke": [
     {
       "block_id": 7,
       "source_text": "Phusphusaahaton se bhari ek chamkeeli, chhabheeli sapno ki duniya pal bhar me choor-choor ho gayi. Gehri neend me soye Zhou Mingrui ko apne sar me ek ajeeb dhadakta dard mehsoos hua",
