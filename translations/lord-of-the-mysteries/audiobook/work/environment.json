@@ -462,5 +462,18 @@
       "test-M2-1.wav",
       "test-M2-2.wav"
     ]
+  },
+  "humanized_candidate": {
+    "engine": "hosted neural speech via the session speech tool",
+    "reason": "Supertonic 3 Hindi pronunciation and naturalness were rejected by the user",
+    "voices": [
+      "voice-00 narrator",
+      "voice-01 Zhou Mingrui",
+      "voice-02 Fortune-teller"
+    ],
+    "clip_sample_rate": 44100,
+    "assembly": "assemble.py — directed silence and inner-thought level only, no pitch shifting",
+    "mastering": "acompressor, loudnorm I=-14 TP=-1.5, +1.1 dB trim, alimiter limit=0.82 level=false",
+    "supertonic_status": "retained as local fallback and as rejected-quality evidence"
   }
 }

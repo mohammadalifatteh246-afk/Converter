@@ -83,5 +83,29 @@
     "direct_emotion_control": false,
     "status": "pending-user-review",
     "approved": false
+  },
+  "humanized_read": {
+    "scene_id": "ch05-s02",
+    "excerpt": "canonical blocks 337-343 (first half of the scene)",
+    "engine": "hosted neural speech, user-selected voices",
+    "cast": {
+      "narrator": "voice-00",
+      "zhou-mingrui": "voice-01",
+      "fortune-teller": "voice-02"
+    },
+    "manifest": "work/humanized-ch05-s02.json",
+    "file": "output/pilot-supertonic/humanized/humanized-ch05-s02.mp3",
+    "qa": {
+      "duration_seconds": 62.4,
+      "integrated_lufs": -14.45,
+      "true_peak_dbtp": -1.94,
+      "pass": true
+    },
+    "reason": "User rejected Supertonic for weak Hindi pronunciation and robotic delivery.",
+    "direction_method": "situation analysis per line, voice casting, punctuation-driven prosody, directed silence",
+    "spoken_tags_used": false,
+    "remaining_lines_in_scene": "canonical blocks 344-347 still to render",
+    "status": "pending-user-review",
+    "approved": false
   }
 }

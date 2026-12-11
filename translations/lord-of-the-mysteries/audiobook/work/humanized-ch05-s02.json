@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "scene_id": "ch05-s02",
+  "chapter": 5,
+  "excerpt": "canonical blocks 337-343 (first half of the scene)",
+  "canonical_source_sha256": "a67ad706d8961d6e0abcbe43ba06107ca319915c18b9c67336150c27bdaea75c",
+  "engine": "hosted neural speech, user-selected voices",
+  "cast": {
+    "narrator": "voice-00",
+    "zhou-mingrui": "voice-01",
+    "fortune-teller": "voice-02"
+  },
+  "note": "Emotion is carried by voice casting, situational phrasing and punctuation-driven prosody. No direction tag is ever spoken. Canonical Roman source is unchanged; this file records the candidate spoken Devanagari.",
+  "status": "candidate; requires user listening approval",
+  "lines": [
+    {"index": 1, "speaker_id": "narrator", "character": null, "emotion": "Calm, Observational", "situation": "Cold open. The reader is watching a practised hustle begin.", "audio_file": "h01-narrator.wav", "source_block_ids": [337], "spoken_text": "मेज़ पर खुले कार्ड्स देखे बिना ही... सही डिविनेशन करने का दावा करने वाली औरत ने दोनों हाथ आगे बढ़ाकर, सारे कार्ड्स समेट लिए। उन्होंने उन्हें एक गड्डी में तरतीब से लगाया, और उनके सामने सरका दिया।"},
+    {"index": 2, "speaker_id": "fortune-teller", "character": "Fortune-teller", "emotion": "Hushed, Inviting", "situation": "She hands the ritual back to him so the result can never be blamed on her.", "audio_file": "h02-fortune-teller.wav", "source_block_ids": [338], "spoken_text": "पहले कार्ड्स शफ़ल करो... और गड्डी कट करो।"},
+    {"index": 3, "speaker_id": "narrator", "character": null, "emotion": "Calm", "situation": "Plain attribution line; must not steal the moment.", "audio_file": "h03-narrator.wav", "source_block_ids": [338], "spoken_text": "सर्कस वाली फ़ॉर्चून टेलर ने धीमी आवाज़ में कहा।"},
+    {"index": 4, "speaker_id": "zhou-mingrui", "character": "Zhou Mingrui", "emotion": "Surprised, Guarded", "situation": "He expected to be read, not to work. Genuine small surprise.", "audio_file": "h04-zhou.wav", "source_block_ids": [339], "spoken_text": "मैं?... शफ़ल करूँ?"},
+    {"index": 5, "speaker_id": "narrator", "character": null, "emotion": "Tense, Watchful", "situation": "Attribution, then the painted face shifts. Suspense tightens here.", "audio_file": "h05-narrator.wav", "source_block_ids": [339, 340], "spoken_text": "झोउ मिंगरुई ने बे-इख़्तियार पूछा। फ़ॉर्चून टेलर के चेहरे पर लिपा पीला और लाल रंग एक साथ सरक गया, और उसने हल्की मुस्कुराहट दिखाई —"},
+    {"index": 6, "speaker_id": "fortune-teller", "character": "Fortune-teller", "emotion": "Amused, Knowing", "situation": "Practised mystical patter that also shifts responsibility onto him.", "audio_file": "h06-fortune-teller.wav", "source_block_ids": [340], "spoken_text": "बिलकुल। हर किसी की तक़दीर बस वो ख़ुद ही खोल सकता है... मैं तो सिर्फ़ पढ़ने का काम करती हूँ।"},
+    {"index": 7, "speaker_id": "narrator", "character": null, "emotion": "Calm", "situation": "Short run-in; sets up the comic turn.", "audio_file": "h07-narrator.wav", "source_block_ids": [341], "spoken_text": "झोउ मिंगरुई ने तुरंत, एहतियात से सवाल किया —"},
+    {"index": 8, "speaker_id": "zhou-mingrui", "character": "Zhou Mingrui", "emotion": "Guarded, Suspicious, then Smug", "situation": "Polite on the surface, cheap and suspicious underneath; then an interior boast.", "inner_thought_tail": true, "audio_file": "h08-zhou.wav", "source_block_ids": [341, 342], "spoken_text": "इस रीडिंग में कोई एक्स्ट्रा फ़ीस नहीं है... है ना? एक कीबोर्ड फ़ोकलोरिस्ट होने के नाते, मैं ऐसी चालाकियाँ बहुत देख चुका हूँ!"},
+    {"index": 9, "speaker_id": "narrator", "character": null, "emotion": "Comedic, Deadpan", "situation": "The hustler is the one caught off guard. Played dry, not jokey.", "audio_file": "h09-narrator.wav", "source_block_ids": [343], "spoken_text": "फ़ॉर्चून टेलर साफ़-साफ़ हक्का-बक्का रह गई। फिर आख़िर में, दबी आवाज़ में बोली —"},
+    {"index": 10, "speaker_id": "fortune-teller", "character": "Fortune-teller", "emotion": "Hushed, Reluctant", "situation": "Deflated punchline. Two words, all the air gone out of her act.", "audio_file": "h10-fortune-teller.wav", "source_block_ids": [343], "spoken_text": "मुफ़्त है।"}
+  ]
+}
