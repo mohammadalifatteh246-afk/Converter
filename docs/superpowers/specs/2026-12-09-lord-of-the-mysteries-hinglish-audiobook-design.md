@@ -191,6 +191,8 @@ These are starting points for the pilot, not final values:
 | Dramatic reveal | -18% | Slow down and leave space after the line |
 | Whisper-like tension | -20% | Close, restrained delivery; not a true whisper if the engine cannot produce one |
 
+Emotion is produced through a director-script layer (`director.py`, skill `skills/tts-script-direction`): each 2-3 sentence block carries a speaker tag and an `[Emotion | Pitch | Pace]` direction, which compiles to a cast voice style, the native engine speed, a post-synthesis semitone shift, a level offset and directed silence. A zero-omission gate re-checks the script against the canonical scene word by word before any render.
+
 Supertonic documents `<laugh>`, `<breath>`, and `<sigh>` expression tags; the pilot uses only `<breath>`. It does not expose direct emotion, pitch, volume, arbitrary SSML, or word-boundary timestamps in this pipeline. The renderer therefore uses scene-level speed, punctuation, documented tags, coherent segmentation, and silence added only at reviewed assembly boundaries. It will not inject unsupported `[emotion]` tags or claim unavailable boundary metadata.
 
 ## 7. Pilot

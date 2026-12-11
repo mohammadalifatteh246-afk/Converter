@@ -32,6 +32,7 @@
 - **Roman-Hinglish pronunciation:** names, core terms and mantras must be piloted in full phrases and recorded in a pronunciation ledger.
 - **Unsupported local controls:** the renderer may use only Supertonic's documented `<laugh>`, `<breath>`, and `<sigh>` tags; it must not claim direct emotion, pitch, volume, arbitrary SSML, or word-boundary timestamps.
 - **Text coverage:** every canonical block must map to exactly one scene with no omission, duplication or reordering.
+- **Direction fidelity:** director scripts must pass the zero-omission word gate, and every direction must compile to a real control (cast voice, engine speed, semitone shift, level, silence) rather than being sent to the model as text.
 - **Encoded-audio loudness:** MP3 must be measured after encoding because lossy encoding can raise true peak.
 
 ---

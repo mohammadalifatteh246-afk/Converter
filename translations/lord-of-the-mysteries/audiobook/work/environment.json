@@ -433,5 +433,34 @@
       "adjusted_text": "“सब मर जाएंगे, मुझ सहित.”",
       "spoken_text": "“सब मर जाएंगे, मुझ सहित.”"
     }
-  ]
+  ],
+  "direction_layer": {
+    "module": "director.py",
+    "renderer": "render_directed.py",
+    "skill": "skills/tts-script-direction",
+    "controls": {
+      "speaker_tag": "cast voice style",
+      "pace": "native engine speed",
+      "pitch": "post-synthesis semitone shift via FFmpeg asetrate/aresample/atempo",
+      "emotion": "speed, semitone and lead-silence offsets only",
+      "inner_thought": "level -2.5 dB, pitch -0.5 st, low-pass 7200 Hz"
+    },
+    "direct_emotion_control": false,
+    "zero_omission_gate": "script word sequence must equal the canonical scene word sequence"
+  },
+  "resolved_diagnostics": {
+    "m1_m5_duplication_check": {
+      "identical_samples": false,
+      "waveform_correlation": -0.0004,
+      "conclusion": "M1 and M5 are distinct renders that coincidentally share a sample count"
+    },
+    "diagnostic_masters_removed": [
+      "test-M1-0.wav",
+      "test-M1-1.wav",
+      "test-M1-2.wav",
+      "test-M2-0.wav",
+      "test-M2-1.wav",
+      "test-M2-2.wav"
+    ]
+  }
 }

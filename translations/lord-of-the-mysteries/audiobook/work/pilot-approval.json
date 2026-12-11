@@ -21,12 +21,67 @@
       "supertonic-02-reveal",
       "supertonic-03-ritual"
     ],
-    "voices": ["M1", "M2", "M3", "M4", "M5"],
+    "voices": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
     "listening_pack": "output/pilot-supertonic/supertonic-audition-pack.zip"
   },
   "selected_voice": null,
   "emotion_approved": false,
   "pronunciation_approved": false,
   "full_render_authorized": false,
-  "review_notes": null
+  "review_notes": null,
+  "directed_demo": {
+    "scene_id": "ch05-s02",
+    "chapter": 5,
+    "block_ids": [
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347
+    ],
+    "script": "work/director-script-ch05-s02.md",
+    "spoken_sidecar": "work/director-spoken-ch05-s02.json",
+    "canonical_source_sha256": "a67ad706d8961d6e0abcbe43ba06107ca319915c18b9c67336150c27bdaea75c",
+    "zero_omission_verified": true,
+    "canonical_word_count": 256,
+    "script_word_count": 256,
+    "cast": {
+      "narrator": "M1",
+      "fortune-teller": "F1",
+      "zhou-mingrui": "M2"
+    },
+    "files": {
+      "directed": "output/pilot-supertonic/directed/supertonic-directed-ch05-s02.mp3",
+      "undirected_baseline": "output/pilot-supertonic/directed/supertonic-flat-ch05-s02.mp3"
+    },
+    "qa": {
+      "directed": {
+        "duration_seconds": 130.08,
+        "integrated_lufs": -14.48,
+        "true_peak_dbtp": -1.32,
+        "pass": true
+      },
+      "undirected_baseline": {
+        "duration_seconds": 122.016,
+        "integrated_lufs": -14.66,
+        "true_peak_dbtp": -1.43,
+        "pass": true
+      }
+    },
+    "direct_emotion_control": false,
+    "status": "pending-user-review",
+    "approved": false
+  }
 }

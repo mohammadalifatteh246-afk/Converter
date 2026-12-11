@@ -21,6 +21,7 @@ Use this skill for the active Supertonic 3 candidate pipeline. The earlier Kokor
 - Use `TTS(model="supertonic-3", model_dir=..., auto_download=False)` and `synthesize(...)` only.
 - Supported controls are text, voice style, language, speed, sampling steps, silence duration, and documented `<laugh>`, `<breath>`, `<sigh>` tags.
 - Do not claim direct emotion, pitch, volume, arbitrary SSML, or word-boundary timestamp controls.
+- Emotion comes from direction compiled into real controls: cast voice per speaker, engine speed, a post-synthesis semitone shift, level, and directed silence. See `skills/tts-script-direction`.
 - Use `lang="hi"` for Devanagari Hindi and `lang="en"` for the verbatim English mantra segment.
 - Write WAV and JSON records atomically; preserve source and spoken-text hashes.
 - Scale raw samples when needed to retain sample-peak headroom.

@@ -20,6 +20,7 @@ This repository-local workflow adapts the pinned MIT-licensed project in [NOTICE
 - Build coherent scenes only at paragraph or sentence boundaries. Every source block must appear exactly once in source order.
 - Keep canonical text unchanged. Store each pronunciation override with `source_text`, `spoken_text`, `block_id`, and `reason`; never apply a global replacement silently.
 - Preserve Hindi-first Roman-script canonical text and glossary spellings. Mantras remain verbatim in the canonical source; the English mantra is synthesized as a separate `en` segment. Any Devanagari candidate rendering remains unapproved until listening review.
+- Direct every scene with `skills/tts-script-direction`: speaker tags, per-line emotion/pitch/pace, inner-thought treatment, and the zero-omission gate. Compile direction into real controls; never pass direction text to the model.
 - Record chapter emotion arcs and prosody as production metadata. Supertonic supports text, voice style, language, speed, sampling steps, and documented `<laugh>`/`<breath>`/`<sigh>` tags. Do not claim direct emotion, pitch, volume, arbitrary SSML, or invented boundary metadata.
 
 ## Audition and render gates
