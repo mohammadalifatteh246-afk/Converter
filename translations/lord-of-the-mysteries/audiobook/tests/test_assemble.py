@@ -83,3 +83,23 @@ def test_master_chain_keeps_the_peak_ceiling_last() -> None:
     assert assemble.master_chain(0.0) == (
         f"{assemble.MASTER_PREFILTER},{assemble.MASTER_LOUDNESS},{assemble.MASTER_CEILING}"
     )
+
+
+def test_scene_joins_can_override_the_default_gap() -> None:
+    lines = [
+        {"index": 1, "speaker_id": "narrator", "emotion": "", "duration_seconds": 1.0,
+         "audio_file": "a.wav"},
+        {"index": 2, "speaker_id": "narrator", "emotion": "Calm", "duration_seconds": 1.0,
+         "audio_file": "b.wav", "lead_gap_override_seconds": 0.9},
+    ]
+    planned = assemble.plan_timeline(lines)
+    assert planned[1]["lead_gap_seconds"] == 0.9
+    assert planned[1]["start_seconds"] == pytest.approx(1.9)
+
+
+def test_an_override_never_adds_silence_before_the_first_line() -> None:
+    planned = assemble.plan_timeline(
+        [{"index": 1, "speaker_id": "narrator", "emotion": "", "duration_seconds": 1.0,
+          "audio_file": "a.wav", "lead_gap_override_seconds": 2.0}]
+    )
+    assert planned[0]["lead_gap_seconds"] == 0.0

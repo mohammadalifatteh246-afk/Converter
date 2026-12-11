@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "chapter": 1,
+  "title": "Crimson",
+  "engine": "hosted neural speech, user-selected voice",
+  "cast": { "narrator": "voice-00" },
+  "status": "candidate; requires user listening approval",
+  "coverage_note": "Scene ch01-s08 (canonical blocks 74-75) is MISSING: the graphic wound description was refused by speech content moderation twice. Chapter 1 is otherwise complete and in source order.",
+  "pronunciation_overrides": [
+    { "source": "kanpe", "spoken": "कनपटी", "reason": "canonical spelling denotes the temple of the head; the earlier rendering काँपे was meaningless" },
+    { "source": "F**k", "spoken": "कमबख़्त", "reason": "censored expletive rendered as a natural Hindi exclamation of the same force" },
+    { "source": "Ouch...", "spoken": "आह...", "reason": "natural Hindi pain interjection" },
+    { "source": "Eh?", "spoken": "अरे?", "reason": "natural Hindi interjection" },
+    { "source": "Pa!", "spoken": "धप्!", "reason": "natural Hindi impact onomatopoeia" },
+    { "source": "[1]", "spoken": "", "reason": "footnote reference mark is not prose; the endnote is read separately at the end" }
+  ],
+  "lines": [
+    {"index": 1, "speaker_id": "narrator", "scene_id": "ch01-s01", "source_block_ids": [3,13], "emotion": "Pain, Disoriented", "situation": "Cold open. Pure physical agony breaking a dream apart; the reader should feel the skull-splitting throb before any plot.", "audio_file": "ch01-01-s01.wav"},
+    {"index": 2, "speaker_id": "narrator", "scene_id": "ch01-s02", "source_block_ids": [14,23], "emotion": "Panic, then Wry", "situation": "Fear of dying young slides into office-worker grumbling, then dry self-comfort. Comic relief inside the pain.", "audio_file": "ch01-02-s02.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 3, "speaker_id": "narrator", "scene_id": "ch01-s03", "source_block_ids": [24,32], "emotion": "Suspense, Observational", "situation": "Careful inventory of an unfamiliar room. Calm cataloguing that breaks on the revolver and the crimson moon.", "audio_file": "ch01-03-s03.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 4, "speaker_id": "narrator", "scene_id": "ch01-s04", "source_block_ids": [33,42], "emotion": "Suspense, Searching", "situation": "He surveys the room and finally his own reflection. Builds to the realisation that this is not his world.", "audio_file": "ch01-04-s04.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 5, "speaker_id": "narrator", "scene_id": "ch01-s05", "source_block_ids": [43,51], "emotion": "Suspense, Steadying", "situation": "Transmigration admitted, panic forced down, then Klein Moretti's inherited memories arrive — quieter, almost tender about the dead parents.", "audio_file": "ch01-05-s05.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 6, "speaker_id": "narrator", "scene_id": "ch01-s06", "source_block_ids": [52,60], "emotion": "Reveal, Dread", "situation": "Family background turns into the Hermes line. The written sentence is the chapter's hinge and must land with space around it.", "audio_file": "ch01-06-s06.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 7, "speaker_id": "narrator", "scene_id": "ch01-s07", "source_block_ids": [61,73], "emotion": "Suspense, Dawning Horror", "situation": "Logic reasserts itself, then the bloody handprint. He walks toward the mirror knowing what he will find.", "audio_file": "ch01-07-s07.wav", "lead_gap_override_seconds": 0.9},
+    {"index": 8, "speaker_id": "narrator", "scene_id": "ch01-endnote", "source_block_ids": [76,76], "emotion": "Calm, Explanatory", "situation": "Translator endnote on the Lord Ye proverb. Read plainly, clearly outside the story.", "audio_file": "ch01-09-endnote.wav", "lead_gap_override_seconds": 1.6}
+  ]
+}

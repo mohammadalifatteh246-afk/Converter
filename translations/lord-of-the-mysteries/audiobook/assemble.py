@@ -57,6 +57,10 @@ def plan_timeline(lines: list[dict[str, Any]]) -> list[dict[str, Any]]:
         if position == 0:
             # The scene must not open on silence.
             gap = 0.0
+        elif line.get("lead_gap_override_seconds") is not None:
+            # Chapter and scene joins need a longer, deliberately chosen rest
+            # than the per-line defaults give.
+            gap = float(line["lead_gap_override_seconds"])
         else:
             gap = (
                 director.SPEAKER_CHANGE_GAP

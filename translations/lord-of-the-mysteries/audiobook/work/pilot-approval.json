@@ -107,5 +107,30 @@
     "remaining_lines_in_scene": "canonical blocks 344-347 still to render",
     "status": "pending-user-review",
     "approved": false
+  },
+  "chapter_01_render": {
+    "chapter": 1,
+    "engine": "hosted neural speech, user-selected voice voice-00",
+    "manifest": "work/humanized-ch01.json",
+    "file": "output/chapter-01/lotm-chapter-01.mp3",
+    "duration_seconds": 638.304,
+    "scenes_rendered": 8,
+    "scenes_expected": 9,
+    "missing_scene": {
+      "scene_id": "ch01-s08",
+      "block_ids": [
+        74,
+        75
+      ],
+      "word_count": 52,
+      "reason": "speech content moderation refused the graphic head-wound description twice, including a softened rewrite"
+    },
+    "qa": {
+      "integrated_lufs": -14.13,
+      "true_peak_dbtp": -1.9,
+      "pass": true
+    },
+    "status": "pending-user-review",
+    "approved": false
   }
 }
