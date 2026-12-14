@@ -1,0 +1,933 @@
+[
+ {
+  "exp_s": 522,
+  "exp_e": 527,
+  "len": 5,
+  "q": "Dard!",
+  "text": "Dard!"
+ },
+ {
+  "exp_s": 528,
+  "exp_e": 539,
+  "len": 11,
+  "q": "Kitna dard!",
+  "text": "Kitna dard!"
+ },
+ {
+  "exp_s": 540,
+  "exp_e": 579,
+  "len": 39,
+  "q": "Sar me itna bhayankar dard ho raha hai!",
+  "text": "Sar me itna bhayankar dard ho raha hai!"
+ },
+ {
+  "exp_s": 977,
+  "exp_e": 1177,
+  "len": 200,
+  "q": "Ouch... Hosh ki seema par pade Zhou Mingrui ne karwa",
+  "text": "Ouch... Hosh ki seema par pade Zhou Mingrui ne karwat badalne, sar uthane, uthkar baithne ki koshish ki; lekin uska ek bhi ang hil nahi raha tha, jaise usne apne hi shareer par se control kho diya ho."
+ },
+ {
+  "exp_s": 1178,
+  "exp_e": 1371,
+  "len": 193,
+  "q": "Lagta hai, main abhi bhi jaag nahi paya. Main abhi b",
+  "text": "Lagta hai, main abhi bhi jaag nahi paya. Main abhi bhi sapne me hi hoon... Kaun jaane, shayad agla drishya yahi ho ki mujhe lage main jaag gaya hoon, lekin asal me main abhi bhi so raha hoon..."
+ },
+ {
+  "exp_s": 1787,
+  "exp_e": 1842,
+  "len": 55,
+  "q": "Aadhi raat ko achanak itna asahniya dard kaise ho ga",
+  "text": "Aadhi raat ko achanak itna asahniya dard kaise ho gaya?"
+ },
+ {
+  "exp_s": 1843,
+  "exp_e": 1880,
+  "len": 37,
+  "q": "Aur yeh sach me bahut zyada dard hai!",
+  "text": "Aur yeh sach me bahut zyada dard hai!"
+ },
+ {
+  "exp_s": 1881,
+  "exp_e": 1927,
+  "len": 46,
+  "q": "Kahin yeh brain hemorrhage jaisa kuch to nahi?",
+  "text": "Kahin yeh brain hemorrhage jaisa kuch to nahi?"
+ },
+ {
+  "exp_s": 1928,
+  "exp_e": 1976,
+  "len": 48,
+  "q": "F**k, aisa na ho ki main jawani me hi mar jaaun?",
+  "text": "F**k, aisa na ho ki main jawani me hi mar jaaun?"
+ },
+ {
+  "exp_s": 1977,
+  "exp_e": 2000,
+  "len": 23,
+  "q": "Mujhe jaagna hai! Abhi!",
+  "text": "Mujhe jaagna hai! Abhi!"
+ },
+ {
+  "exp_s": 2001,
+  "exp_e": 2139,
+  "len": 138,
+  "q": "Eh? Pehle jitna dard ho raha tha utna ab kyun nahi h",
+  "text": "Eh? Pehle jitna dard ho raha tha utna ab kyun nahi ho raha? Lekin phir bhi lagta hai jaise koi kundh chhuri mere dimaag ko kaat rahi ho..."
+ },
+ {
+  "exp_s": 2140,
+  "exp_e": 2211,
+  "len": 71,
+  "q": "Lagta hai, ab main aage so nahi paunga. Kal kaam par",
+  "text": "Lagta hai, ab main aage so nahi paunga. Kal kaam par kaise pahunchunga?"
+ },
+ {
+  "exp_s": 2212,
+  "exp_e": 2374,
+  "len": 162,
+  "q": "Main abhi bhi kaam ke baare me soch kyun raha hoon?",
+  "text": "Main abhi bhi kaam ke baare me soch kyun raha hoon? Yeh to asli sar dard hai. Bilkul chhutti leni chahiye! Manager ke bak-bak ki chinta karne ki zaroorat hi nahi!"
+ },
+ {
+  "exp_s": 2375,
+  "exp_e": 2484,
+  "len": 109,
+  "q": "Arre, aisa soch ke dekha to itna bura bhi nahi lag r",
+  "text": "Arre, aisa soch ke dekha to itna bura bhi nahi lag raha. Hehe, apne liye kuch fursat ka waqt nikal hi jayega!"
+ },
+ {
+  "exp_s": 3706,
+  "exp_e": 3877,
+  "len": 171,
+  "q": "Ek bandook? Ek revolver? Zhou Mingrui poore hosh ud",
+  "text": "Ek bandook? Ek revolver? Zhou Mingrui poore hosh ud gaye. Jo cheezein unke saamne rakhi thi, wo unke liye bilkul ajnabi thi. Yeh unke kamre jaisa bilkul nahi lag raha tha!"
+ },
+ {
+  "exp_s": 4243,
+  "exp_e": 4540,
+  "len": 297,
+  "q": "Yeh... Zhou Mingrui ko be-wajah ghabrahat hui aur wo",
+  "text": "Yeh... Zhou Mingrui ko be-wajah ghabrahat hui aur woh achanak uth khade hue. Lekin unke pair poore seedhe hote uske pehle hi unka dimaag dard se cheekh uttha. Ek pal ke liye unki saari taakat chali gayi aur woh bekaabu hokar gir pade. Unka koolha bhaari bhurbhur lakdi ki kursi par zor se ja gira."
+ },
+ {
+  "exp_s": 4541,
+  "exp_e": 4544,
+  "len": 3,
+  "q": "Pa!",
+  "text": "Pa!"
+ },
+ {
+  "exp_s": 5668,
+  "exp_e": 5779,
+  "len": 111,
+  "q": "Yeh... Zhou Mingrui ne turant ek gehri saans li, aur",
+  "text": "Yeh... Zhou Mingrui ne turant ek gehri saans li, aur unke mann me saikdon be-bas, uljhe hue andaaze ubhar aaye."
+ },
+ {
+  "exp_s": 5912,
+  "exp_e": 5994,
+  "len": 82,
+  "q": "K-kahin main transmigrate to nahi ho gaya? Zhou Ming",
+  "text": "K-kahin main transmigrate to nahi ho gaya? Zhou Mingrui ka muh thoda sa khul gaya."
+ },
+ {
+  "exp_s": 6176,
+  "exp_e": 6352,
+  "len": 176,
+  "q": "Yeh shayad wahi hota hai jise fantasy se pyaar kehte",
+  "text": "Yeh shayad wahi hota hai jise fantasy se pyaar kehte hain [1]? Ek hi minute me Zhou Mingrui ne khud ko hi kos liya — aur apni be-halati se aage badhne ka raasta dhoondhne lage."
+ },
+ {
+  "exp_s": 6498,
+  "exp_e": 6620,
+  "len": 122,
+  "q": "Shant ho jao, shant ho jao, shant ho jao... Kayi geh",
+  "text": "Shant ho jao, shant ho jao, shant ho jao... Kayi gehri saansein lene ke baad Zhou Mingrui ne poore mann se ghabrahat roki."
+ },
+ {
+  "exp_s": 7850,
+  "exp_e": 8136,
+  "len": 286,
+  "q": "Hermes bhasha? Zhou Mingrui ke mann me halchal hui.",
+  "text": "Hermes bhasha? Zhou Mingrui ke mann me halchal hui. Unhone haath badha ke apne dhadakte kanpe ko sehlaaya. Uski nazar mez par, khuli notebook par padi — aur unhe dikha ki peele panne par likhai ajeeb se andekhi lagne lagi, phir andekhi se jaani-pehchaani, aur phir padhne layak ho gayi."
+ },
+ {
+  "exp_s": 8238,
+  "exp_e": 8373,
+  "len": 135,
+  "q": "Hiss! Zhou Mingrui ko be-wajah ghabrahat hui. Sahaj",
+  "text": "Hiss! Zhou Mingrui ko be-wajah ghabrahat hui. Sahaj hi woh peeche hat gaye, jaise notebook aur uski likhai se doori badhana chahte hon."
+ },
+ {
+  "exp_s": 8902,
+  "exp_e": 8998,
+  "len": 96,
+  "q": "Klein ki family haalat me, unke paas revolver kharid",
+  "text": "Klein ki family haalat me, unke paas revolver kharidne ke paise ya zariya bhla kahan se aayenge?"
+ },
+ {
+  "exp_s": 9228,
+  "exp_e": 9390,
+  "len": 162,
+  "q": "Khoon ka handprint? Zhou Mingrui ne sahvash apna daa",
+  "text": "Khoon ka handprint? Zhou Mingrui ne sahvash apna daayaan haath palta, jo mez ka kinara pakde hue tha. Neeche dekha — unki hatheli aur ungliyan khoon se bhari thi."
+ },
+ {
+  "exp_s": 9484,
+  "exp_e": 9514,
+  "len": 30,
+  "q": "Kya maine apna sar phaad liya?",
+  "text": "Kya maine apna sar phaad liya?"
+ },
+ {
+  "exp_s": 9767,
+  "exp_e": 9803,
+  "len": 36,
+  "q": "Kya yeh hi main hoon? Klein Moretti?",
+  "text": "Kya yeh hi main hoon? Klein Moretti?"
+ },
+ {
+  "exp_s": 10950,
+  "exp_e": 10964,
+  "len": 14,
+  "q": "Tap! Tap! Tap!",
+  "text": "Tap! Tap! Tap!"
+ },
+ {
+  "exp_s": 11134,
+  "exp_e": 11194,
+  "len": 60,
+  "q": "Itne bhayankar zakhm ke saath koi zinda kaise ho sak",
+  "text": "Itne bhayankar zakhm ke saath koi zinda kaise ho sakta hai!?"
+ },
+ {
+  "exp_s": 15057,
+  "exp_e": 15070,
+  "len": 13,
+  "q": "Clink! Clang!",
+  "text": "Clink! Clang!"
+ },
+ {
+  "exp_s": 16772,
+  "exp_e": 17010,
+  "len": 238,
+  "q": "Haan, mujhe apne sar se khoon ke daag saaf karne cha",
+  "text": "Haan, mujhe apne sar se khoon ke daag saaf karne chahiye, warna main khud hi ek crime scene jaisa dikhta rahunga. Khud ko dara kar theek hai, par agar kal subah-tubeh karke uthi meri behen Melissa dar gayi to yeh kaafi badi museebat hogi!"
+ },
+ {
+  "exp_s": 19990,
+  "exp_e": 20016,
+  "len": 26,
+  "q": "Yeh bandook aayi kahan se?",
+  "text": "Yeh bandook aayi kahan se?"
+ },
+ {
+  "exp_s": 20017,
+  "exp_e": 20060,
+  "len": 43,
+  "q": "Yeh khudkhushi thi ya khudkhushi ka naatak?",
+  "text": "Yeh khudkhushi thi ya khudkhushi ka naatak?"
+ },
+ {
+  "exp_s": 20061,
+  "exp_e": 20137,
+  "len": 76,
+  "q": "Aam gharane ka ek history graduate kis tarah ki muse",
+  "text": "Aam gharane ka ek history graduate kis tarah ki museebat me phans sakta hai?"
+ },
+ {
+  "exp_s": 20138,
+  "exp_e": 20286,
+  "len": 148,
+  "q": "Khudkhushi ka aisa tareeqa aakhir itna kam khoon kyu",
+  "text": "Khudkhushi ka aisa tareeqa aakhir itna kam khoon kyun chhodta? Kya isliye ki main waqt par transmigrate ho gaya aur uske saath shifa ke faayde aaye?"
+ },
+ {
+  "exp_s": 20770,
+  "exp_e": 20921,
+  "len": 151,
+  "q": "Click. Click. Click... Zhou Mingrui ka daayaan haath",
+  "text": "Click. Click. Click... Zhou Mingrui ka daayaan haath be-ikhtiyaar revolver ka cylinder kheench kar, baar-baar usse wapas apni jagah par patak raha tha."
+ },
+ {
+  "exp_s": 20922,
+  "exp_e": 21079,
+  "len": 157,
+  "q": "Haan, mere liye is daur aur pehle me zyada farq nahi",
+  "text": "Haan, mere liye is daur aur pehle me zyada farq nahi raha. Main bas thoda naseeb ka maara tha, lekin bina kisi ajeeb wajah ke main transmigrate kyun ho gaya?"
+ },
+ {
+  "exp_s": 21080,
+  "exp_e": 21164,
+  "len": 84,
+  "q": "Bad luck... Haan! Aaj dinner se pehle maine ek luck",
+  "text": "Bad luck... Haan! Aaj dinner se pehle maine ek luck enhancement ritual try kiya tha!"
+ },
+ {
+  "exp_s": 25267,
+  "exp_e": 25352,
+  "len": 85,
+  "q": "Do din baad unhe Tingen University ke History depart",
+  "text": "Do din baad unhe Tingen University ke History department ke interview me jaana hai..."
+ },
+ {
+  "exp_s": 25353,
+  "exp_e": 25544,
+  "len": 191,
+  "q": "Loen Kingdom ke university graduates me apni alma ma",
+  "text": "Loen Kingdom ke university graduates me apni alma mater me rukne ki riwayat nahi hai... Unke mentor ne unhe Tingen University aur Backlund University ke liye recommendation letter diya tha..."
+ },
+ {
+  "exp_s": 26022,
+  "exp_e": 26096,
+  "len": 74,
+  "q": "Lekin meri koi chhoti behen nahi hai... Turant unhon",
+  "text": "Lekin meri koi chhoti behen nahi hai... Turant unhone khud ko hi jhutlaya."
+ },
+ {
+  "exp_s": 29185,
+  "exp_e": 29216,
+  "len": 31,
+  "q": "Yeh to aadhi-niyamit cheez thi!",
+  "text": "Yeh to aadhi-niyamit cheez thi!"
+ },
+ {
+  "exp_s": 29217,
+  "exp_e": 29242,
+  "len": 25,
+  "q": "Isse bachche dar jayenge!",
+  "text": "Isse bachche dar jayenge!"
+ },
+ {
+  "exp_s": 29243,
+  "exp_e": 29277,
+  "len": 34,
+  "q": "Aur mere sar par zakhm bhi to hai!",
+  "text": "Aur mere sar par zakhm bhi to hai!"
+ },
+ {
+  "exp_s": 31525,
+  "exp_e": 31638,
+  "len": 113,
+  "q": "Button ko khenchna to aam taur par waqt set karne ke",
+  "text": "Button ko khenchna to aam taur par waqt set karne ke liye hota hai... Zhou Mingrui ka chehra turant sunn ho gaya."
+ },
+ {
+  "exp_s": 32281,
+  "exp_e": 32342,
+  "len": 61,
+  "q": "Uske chehre par yeh kaisi heirangi aur be-basi ki jh",
+  "text": "Uske chehre par yeh kaisi heirangi aur be-basi ki jhalak thi?"
+ },
+ {
+  "exp_s": 32343,
+  "exp_e": 32403,
+  "len": 60,
+  "q": "Kya yeh apne sust bhai ke liye pyaar aur fikar ki na",
+  "text": "Kya yeh apne sust bhai ke liye pyaar aur fikar ki nazar thi?"
+ },
+ {
+  "exp_s": 32626,
+  "exp_e": 32847,
+  "len": 221,
+  "q": "Klein ne bina silencer ke khudkhushi ki. Achha, abhi",
+  "text": "Klein ne bina silencer ke khudkhushi ki. Achha, abhi ke liye main ise khudkhushi hi maan leta hoon. Uski khudkhushi se zaroor kaafi shor hua hoga; phir bhi, bas ek deewar ki door thi Melissa, jise kuch pata hi nahi chala."
+ },
+ {
+  "exp_s": 32848,
+  "exp_e": 32944,
+  "len": 96,
+  "q": "Kya woh bahut gehri neend so rahi thi? Ya Klein ki k",
+  "text": "Kya woh bahut gehri neend so rahi thi? Ya Klein ki khudkhushi shuru se hi raaz me lipti hui thi?"
+ },
+ {
+  "exp_s": 32945,
+  "exp_e": 33153,
+  "len": 208,
+  "q": "Click! Pocket watch khuli. Clack! Pocket watch band",
+  "text": "Click! Pocket watch khuli. Clack! Pocket watch band hui... Melissa munh dho kar wapas aayi aur apne bhai ki yeh be-ikhtiyaar aadat dekhi ki woh pocket watch ko baar-baar khol rahe hain aur band kar rahe hain."
+ },
+ {
+  "exp_s": 33878,
+  "exp_e": 34118,
+  "len": 240,
+  "q": "Isme na burada hai na had se zyada gluten, lekin phi",
+  "text": "Isme na burada hai na had se zyada gluten, lekin phir bhi iska swaad achha nahi hai... Zhou Mingrui abhi bhi kamzor the aur bhookh se mar rahe the. Unhone chai ke saath bread nigalne ki jabar-dasti ki aur andar hi andar shikayat karte rahe."
+ },
+ {
+  "exp_s": 34460,
+  "exp_e": 34616,
+  "len": 156,
+  "q": "Beshak, woh apne sust bhai ke liye fikar hi dikha ra",
+  "text": "Beshak, woh apne sust bhai ke liye fikar hi dikha rahi thi. Isse zor dene ke liye use ek baar phir dohrana pada... Zhou Mingrui ne muskurate hue sar hilaya."
+ },
+ {
+  "exp_s": 36437,
+  "exp_e": 36492,
+  "len": 55,
+  "q": "Maaf karo, main sach me ghar wapas jaana chahta hoon",
+  "text": "Maaf karo, main sach me ghar wapas jaana chahta hoon..."
+ },
+ {
+  "exp_s": 38631,
+  "exp_e": 38767,
+  "len": 136,
+  "q": "Dekho, inke design kitne khoobsurat hain. Isse Katho",
+  "text": "Dekho, inke design kitne khoobsurat hain. Isse Kathor aur purana-fasion George III aur uski dono moochhein khaas hi pyaari lagti hain..."
+ },
+ {
+  "exp_s": 38768,
+  "exp_e": 38953,
+  "len": 185,
+  "q": "Dekho, note ko dhoop me rakhne par jo watermark dikh",
+  "text": "Dekho, note ko dhoop me rakhne par jo watermark dikhta hai, woh kitna dilkash hai. Anti-counterfeit label ka nafees design isse un fake fancy nakli cheezon se bilkul alag bana deta hai!"
+ },
+ {
+  "exp_s": 39691,
+  "exp_e": 39810,
+  "len": 119,
+  "q": "Klein ki khudkhushi ajeeb baaton se bhari hui thi. A",
+  "text": "Klein ki khudkhushi ajeeb baaton se bhari hui thi. Agar woh aise hi nikal jayein, to kahin unka koi ‘hadsa’ na ho jaye?"
+ },
+ {
+  "exp_s": 40489,
+  "exp_e": 40528,
+  "len": 39,
+  "q": "Kahin main galti se goli na chala doon?",
+  "text": "Kahin main galti se goli na chala doon?"
+ },
+ {
+  "exp_s": 43992,
+  "exp_e": 44077,
+  "len": 85,
+  "q": "Oh, yeh jo Tingen biscuits aur lemon cakes banati ha",
+  "text": "Oh, yeh jo Tingen biscuits aur lemon cakes banati hain, woh bahut lazeez hote hain..."
+ },
+ {
+  "exp_s": 46944,
+  "exp_e": 46996,
+  "len": 52,
+  "q": "Ise pichhle mahine se pehle pandrah pence padta tha.",
+  "text": "Ise pichhle mahine se pehle pandrah pence padta tha."
+ },
+ {
+  "exp_s": 47450,
+  "exp_e": 47494,
+  "len": 44,
+  "q": "Log is qanoon ke khilaf virodh kyun karenge?",
+  "text": "Log is qanoon ke khilaf virodh kyun karenge?"
+ },
+ {
+  "exp_s": 48204,
+  "exp_e": 48266,
+  "len": 62,
+  "q": "Melissa ko zaroor pasand aayega. Lekin entrance fee",
+  "text": "Melissa ko zaroor pasand aayega. Lekin entrance fee kitni hai?"
+ },
+ {
+  "exp_s": 49171,
+  "exp_e": 49247,
+  "len": 76,
+  "q": "Ruko... Unhe achanak is duniya ki tarot divination k",
+  "text": "Ruko... Unhe achanak is duniya ki tarot divination ki kaifiyat yaad aa gayi."
+ },
+ {
+  "exp_s": 50886,
+  "exp_e": 50961,
+  "len": 75,
+  "q": "Yeh... Is aam gyaan ko achanak yaad karne par unhe a",
+  "text": "Yeh... Is aam gyaan ko achanak yaad karne par unhe apna mattha peetna pada."
+ },
+ {
+  "exp_s": 50962,
+  "exp_e": 51000,
+  "len": 38,
+  "q": "Kya yeh koi transmigration senior hai?",
+  "text": "Kya yeh koi transmigration senior hai?"
+ },
+ {
+  "exp_s": 51338,
+  "exp_e": 51388,
+  "len": 50,
+  "q": "Muft? Muft cheezon ki keemat sabse zyada hoti hai!",
+  "text": "Muft? Muft cheezon ki keemat sabse zyada hoti hai!"
+ },
+ {
+  "exp_s": 51525,
+  "exp_e": 51622,
+  "len": 97,
+  "q": "Agar sach me itni kaabiliyat hai, to divination kark",
+  "text": "Agar sach me itni kaabiliyat hai, to divination karke dikhao ki main yahan transmigrate hua hoon!"
+ },
+ {
+  "exp_s": 52480,
+  "exp_e": 52612,
+  "len": 132,
+  "q": "Kya Roselle bhi koi ‘senior’ the... pata nahi woh bh",
+  "text": "Kya Roselle bhi koi ‘senior’ the... pata nahi woh bhi mere hi mulk ke the ya nahi... Zhou Mingrui ne be-ikhtiyaar khud se budbudaya."
+ },
+ {
+  "exp_s": 53282,
+  "exp_e": 53364,
+  "len": 82,
+  "q": "Ek keyboard folklorist hone ke naate, main aisi chal",
+  "text": "Ek keyboard folklorist hone ke naate, main aisi chalaakiyan bahut dekh chuka hoon!"
+ },
+ {
+  "exp_s": 54399,
+  "exp_e": 54664,
+  "len": 265,
+  "q": "Abhi tak mujhe bewakoof bana rahi thi? Itni tang-dil",
+  "text": "Abhi tak mujhe bewakoof bana rahi thi? Itni tang-dil hona zaroori hai kya? Maine bas kuch baar poochha tha ki yeh muft service hai ya nahi? Zhou Mingrui ke gaal thoda se kaanp gaye. Unhone ek gehri saans li aur tarot ki gaddi wapas le kar dobara shuffle aur cut ki."
+ },
+ {
+  "exp_s": 55892,
+  "exp_e": 56099,
+  "len": 207,
+  "q": "The Fool? Tarot ka “0” card? Ek shuruaat? Har tarah",
+  "text": "The Fool? Tarot ka “0” card? Ek shuruaat? Har tarah ke imkaanaat ke saath ek nayi shuruaat? Zhou Mingrui ko tarot ka shauq bhi nahi tha, is liye woh bas apne andaazon par ek moti-moti tashreeh kar sakte the."
+ },
+ {
+  "exp_s": 56507,
+  "exp_e": 56761,
+  "len": 254,
+  "q": "Animal trainer? Zhou Mingrui ki aankhein ab roshni k",
+  "text": "Animal trainer? Zhou Mingrui ki aankhein ab roshni ke aadi ho chuki thi. Unhone dekha ki wahi jaisi dikhne wali, tez noki hat aur kaali frock wali aurat, jiska chehra bhi laal-peela lipa hua tha. Bas farq yeh tha ki woh lambi thi aur uska jism patla tha."
+ },
+ {
+  "exp_s": 57546,
+  "exp_e": 57613,
+  "len": 67,
+  "q": "Laanat! Unhe fortune-teller banke to ek animal train",
+  "text": "Laanat! Unhe fortune-teller banke to ek animal trainer hi mil gaya?"
+ },
+ {
+  "exp_s": 57614,
+  "exp_e": 57691,
+  "len": 77,
+  "q": "Jo animal trainer fortune-teller nahi banna chahta,",
+  "text": "Jo animal trainer fortune-teller nahi banna chahta, woh achha clown nahi tha?"
+ },
+ {
+  "exp_s": 60194,
+  "exp_e": 60224,
+  "len": 30,
+  "q": "Kya woh wapas pahunch payenge?",
+  "text": "Kya woh wapas pahunch payenge?"
+ },
+ {
+  "exp_s": 60225,
+  "exp_e": 60248,
+  "len": 23,
+  "q": "Kya iska koi asar hoga?",
+  "text": "Kya iska koi asar hoga?"
+ },
+ {
+  "exp_s": 60249,
+  "exp_e": 60284,
+  "len": 35,
+  "q": "Kahin koi anokhi haalat na aa jaye?",
+  "text": "Kahin koi anokhi haalat na aa jaye?"
+ },
+ {
+  "exp_s": 61391,
+  "exp_e": 61438,
+  "len": 47,
+  "q": "Agar tu zindagi se khelta nahi to marti nahi...",
+  "text": "Agar tu zindagi se khelta nahi to marti nahi..."
+ },
+ {
+  "exp_s": 65172,
+  "exp_e": 65363,
+  "len": 191,
+  "q": "Main kahan hoon? Main yahan kya karne ka iraada rakh",
+  "text": "Main kahan hoon? Main yahan kya karne ka iraada rakhta hoon? Yeh to main bhi jaanna chahta hoon... Khud ko shaant karte hue Zhou Mingrui ne un dono ke poochhe hue sawaal chupchaap dohra liye."
+ },
+ {
+  "exp_s": 66865,
+  "exp_e": 67073,
+  "len": 208,
+  "q": "Ek koshish... ek koshish? Audrey Hall ne grey-white",
+  "text": "Ek koshish... ek koshish? Audrey Hall ne grey-white dhundh me lipte us rahasyamay shaks ko dekha, aur uske zehen me bas ek hi khayaal aaya — jo bhi ho raha tha, woh bekaar, mazaakiya, daraawana aur ajeeb tha."
+ },
+ {
+  "exp_s": 68272,
+  "exp_e": 68323,
+  "len": 51,
+  "q": "Is halat me mehmaan woh hain, aur maalik main hoon!",
+  "text": "Is halat me mehmaan woh hain, aur maalik main hoon!"
+ },
+ {
+  "exp_s": 70066,
+  "exp_e": 70167,
+  "len": 101,
+  "q": "Achha sawaal hai! Jawab to main bhi jaanna chahta ho",
+  "text": "Achha sawaal hai! Jawab to main bhi jaanna chahta hoon... Zhou Mingrui ne andar hi andar shikayat ki."
+ },
+ {
+  "exp_s": 71352,
+  "exp_e": 71490,
+  "len": 138,
+  "q": "Beshak dilchasp hai... Zhou Mingrui ne apna daayaan",
+  "text": "Beshak dilchasp hai... Zhou Mingrui ne apna daayaan haath badhaya aur bina koi ehsaas dikhaye kansa ki mez ke kinare ko halke se sehlaaya."
+ },
+ {
+  "exp_s": 73876,
+  "exp_e": 73922,
+  "len": 46,
+  "q": "Sequence 9? Zhou Mingrui ne khud se budbudaya.",
+  "text": "Sequence 9? Zhou Mingrui ne khud se budbudaya."
+ },
+ {
+  "exp_s": 77287,
+  "exp_e": 77378,
+  "len": 91,
+  "q": "Main ya mere saamne baitha aadmi — hum me se kaun us",
+  "text": "Main ya mere saamne baitha aadmi — hum me se kaun usse dhokha dene ki juraat kar sakta hai!"
+ },
+ {
+  "exp_s": 81663,
+  "exp_e": 81871,
+  "len": 208,
+  "q": "Ek oonche khandaan ki jawan ladki... Kya mera achaar",
+  "text": "Ek oonche khandaan ki jawan ladki... Kya mera achaar aur lehja itna hi saaf dikhta hai? Audrey ne khali nazron se dekha, muh thoda khula reh gaya, lekin woh turant sambhli aur bina kisi jhijhak ke sar hilaya."
+ },
+ {
+  "exp_s": 82569,
+  "exp_e": 82740,
+  "len": 171,
+  "q": "Beshak, duniya koi bhi ho — muft ka khaana jaisi koi",
+  "text": "Beshak, duniya koi bhi ho — muft ka khaana jaisi koi cheez nahi hoti... Zhou Mingrui ne phir apna daayaan haath badhaya aur ungli se lambi mez ka kinara dheere se bajaaya."
+ },
+ {
+  "exp_s": 83965,
+  "exp_e": 84146,
+  "len": 181,
+  "q": "Halanki shayad main Mr. Fool se apni asli pehchaan n",
+  "text": "Halanki shayad main Mr. Fool se apni asli pehchaan nahi chhupa paungi, lekin mere saamne baitha shakhs kuch khatra to rakhta hi hai. Main use apni pehchaan bilkul nahi batane dungi!"
+ },
+ {
+  "exp_s": 90482,
+  "exp_e": 90786,
+  "len": 304,
+  "q": "Abhi-abhi hui ‘gathering’ waqai dilchasp thi. Duniya",
+  "text": "Abhi-abhi hui ‘gathering’ waqai dilchasp thi. Duniya ke alag-alag kono me rehne wale log saikdon kilometer ki doori ko bas kuch inch tak la kar aapas me aamne-saamne baith kar baten kar sakte hain aur ek doosre ki zaroorat poori kar sakte hain. Uh, baat karte hue yeh thoda jaana-pehchana sa lagta hai..."
+ },
+ {
+  "exp_s": 90989,
+  "exp_e": 90996,
+  "len": 7,
+  "q": "Whoosh!",
+  "text": "Whoosh!"
+ },
+ {
+  "exp_s": 93425,
+  "exp_e": 93428,
+  "len": 3,
+  "q": "Pa!",
+  "text": "Pa!"
+ },
+ {
+  "exp_s": 93680,
+  "exp_e": 93686,
+  "len": 6,
+  "q": "Crack!",
+  "text": "Crack!"
+ },
+ {
+  "exp_s": 94104,
+  "exp_e": 94242,
+  "len": 138,
+  "q": "Bang! Unhone us aadmi ko dhaal banaya aur aage badh",
+  "text": "Bang! Unhone us aadmi ko dhaal banaya aur aage badh kar deewar par de diya. Unki haddi-haddi se bhari bahut hi mazboot baah raakshasi thi."
+ },
+ {
+  "exp_s": 97112,
+  "exp_e": 97178,
+  "len": 66,
+  "q": "Knock! Knock! Achanak kisi ne uske bedroom ka darwaz",
+  "text": "Knock! Knock! Achanak kisi ne uske bedroom ka darwaza khatkhataya."
+ },
+ {
+  "exp_s": 105307,
+  "exp_e": 105312,
+  "len": 5,
+  "q": "Honk!",
+  "text": "Honk!"
+ },
+ {
+  "exp_s": 105571,
+  "exp_e": 105588,
+  "len": 17,
+  "q": "Boom! Boom! Boom!",
+  "text": "Boom! Boom! Boom!"
+ },
+ {
+  "exp_s": 109309,
+  "exp_e": 109322,
+  "len": 13,
+  "q": "Groan! Groan!",
+  "text": "Groan! Groan!"
+ },
+ {
+  "exp_s": 109646,
+  "exp_e": 109649,
+  "len": 3,
+  "q": "Pa!",
+  "text": "Pa!"
+ },
+ {
+  "exp_s": 109726,
+  "exp_e": 109836,
+  "len": 110,
+  "q": "Sawaara. Main teen ghante soya... Klein ne pocket wa",
+  "text": "Sawaara. Main teen ghante soya... Klein ne pocket watch wapas linen shirt ki jeb me rakhi aur gala nigal gaya."
+ },
+ {
+  "exp_s": 110888,
+  "exp_e": 110970,
+  "len": 82,
+  "q": "Bina paani ke woh rye bread ka loaves khaane par koi",
+  "text": "Bina paani ke woh rye bread ka loaves khaane par koi bhi gala dabaa kar reh jaata."
+ },
+ {
+  "exp_s": 110971,
+  "exp_e": 111264,
+  "len": 293,
+  "q": "Yaar. Sirf raat ke khaane me gosht — yeh to bahut bu",
+  "text": "Yaar. Sirf raat ke khaane me gosht — yeh to bahut bura hoga... Nahi, ruko, yeh to pehle se hi exception hai. Agar mera interview saamne na hota, to Melissa humein hafte me sirf do baar gosht khaane deti, Klein ne socha, bhookhe hue aas-paas dekhte hue. Unke paas karne ko kuch behtar nahi tha."
+ },
+ {
+  "exp_s": 111362,
+  "exp_e": 111516,
+  "len": 154,
+  "q": "Nahi, mujhe Melissa ke saath khaane ke liye intezaar",
+  "text": "Nahi, mujhe Melissa ke saath khaane ke liye intezaar karna chahiye, Klein ne socha, sar hilaya aur abhi aadha gosht pakane ka khayaal mann se nikaal diya."
+ },
+ {
+  "exp_s": 111887,
+  "exp_e": 112027,
+  "len": 140,
+  "q": "Potatoes! Klein ke zehen me turant ek khayaal aaya.",
+  "text": "Potatoes! Klein ke zehen me turant ek khayaal aaya. Woh tezi se cupboard ki taraf palte aur potatoes ke chhote se dher me se do nikaal liye."
+ },
+ {
+  "exp_s": 112408,
+  "exp_e": 112417,
+  "len": 9,
+  "q": "Ffffffff!",
+  "text": "Ffffffff!"
+ },
+ {
+  "exp_s": 112680,
+  "exp_e": 112849,
+  "len": 169,
+  "q": "Kitna khushbudar! Uska texture powdery tha aur chaba",
+  "text": "Kitna khushbudar! Uska texture powdery tha aur chabaane par woh meetha lag raha tha. Woh turant bhaavuk ho gaye aur dono potatoes nigal gaye. Thodi si chilka bhi kha li."
+ },
+ {
+  "exp_s": 112960,
+  "exp_e": 113154,
+  "len": 194,
+  "q": "Bachpan me main potatoes aise hi khaane ka bahut maz",
+  "text": "Bachpan me main potatoes aise hi khaane ka bahut maza leta tha... Pet bhara hua Klein apne zehen me bole. Isi waqt unhone bread ka ek chhota tukda noch kar ‘soup’ me dubaya, narm kiya aur khaya."
+ },
+ {
+  "exp_s": 113490,
+  "exp_e": 113636,
+  "len": 146,
+  "q": "Main bhaag nahi sakta. Mujhe mysticism se judne ka a",
+  "text": "Main bhaag nahi sakta. Mujhe mysticism se judne ka aur — jaise Justice aur The Hanged Man ne bataya — Beyonder banne ka koi raasta sochna hi hoga."
+ },
+ {
+  "exp_s": 113637,
+  "exp_e": 113676,
+  "len": 39,
+  "q": "Mujhe anjaan ke darr ko paar karna hai.",
+  "text": "Mujhe anjaan ke darr ko paar karna hai."
+ },
+ {
+  "exp_s": 113677,
+  "exp_e": 113836,
+  "len": 159,
+  "q": "Ab ek hi raasta hai — agli ‘gathering’ ka intezaar.",
+  "text": "Ab ek hi raasta hai — agli ‘gathering’ ka intezaar. Mujhe dekhna hai ki main ‘Spectator’ potion ka formula seekh sakta hoon ya mysticism se judi koi aur cheez."
+ },
+ {
+  "exp_s": 113837,
+  "exp_e": 113969,
+  "len": 132,
+  "q": "Monday se pehle chaar din baaki hain. Is se pehle mu",
+  "text": "Monday se pehle chaar din baaki hain. Is se pehle mujhe Klein ki problem samajhni hogi. Usne khudkhushi kyun ki? Uske saath hua kya?"
+ },
+ {
+  "exp_s": 117011,
+  "exp_e": 117161,
+  "len": 150,
+  "q": "Hmm, to Klein apne future career ki fikr me tha, is",
+  "text": "Hmm, to Klein apne future career ki fikr me tha, is liye interview par dhyan de raha tha. Lekin sab bekaar gaya... Klein khud ko rok na sake aur bole."
+ },
+ {
+  "exp_s": 119349,
+  "exp_e": 119570,
+  "len": 221,
+  "q": "Yaani 27 June ki entry zaroor thi — wahi line... Sab",
+  "text": "Yaani 27 June ki entry zaroor thi — wahi line... Sab mar jayenge, mujh sahit... Klein us page par gaye jo unhone aate hi sabse pehle dekha tha, aur andaza lagate hue unke jism par kaanpte hue murgi ke ronge khade ho gaye."
+ },
+ {
+  "exp_s": 120098,
+  "exp_e": 120192,
+  "len": 94,
+  "q": "Shayad police bula loon? Lekin yeh kehna ki maine kh",
+  "text": "Shayad police bula loon? Lekin yeh kehna ki maine khudkhushi ki thi, bewakoofi hogi, hai na..."
+ },
+ {
+  "exp_s": 120193,
+  "exp_e": 120199,
+  "len": 6,
+  "q": "Knock!",
+  "text": "Knock!"
+ },
+ {
+  "exp_s": 120200,
+  "exp_e": 120213,
+  "len": 13,
+  "q": "Knock, knock!",
+  "text": "Knock, knock!"
+ },
+ {
+  "exp_s": 120309,
+  "exp_e": 120315,
+  "len": 6,
+  "q": "Knock!",
+  "text": "Knock!"
+ },
+ {
+  "exp_s": 120316,
+  "exp_e": 120329,
+  "len": 13,
+  "q": "Knock, knock!",
+  "text": "Knock, knock!"
+ },
+ {
+  "exp_s": 120825,
+  "exp_e": 120911,
+  "len": 86,
+  "q": "Bitsch Mountbatten... Yeh naam sunte hi Klein ko us",
+  "text": "Bitsch Mountbatten... Yeh naam sunte hi Klein ko us naam ke maalik ka khayaal aa gaya."
+ },
+ {
+  "exp_s": 122056,
+  "exp_e": 122281,
+  "len": 225,
+  "q": "Inspectors? Klein ne be-ikhtiyaar baaki teen ke kand",
+  "text": "Inspectors? Klein ne be-ikhtiyaar baaki teen ke kandhe ke badges dekhe aur paaya ki unme se do par teen chandi ke hexagons the aur ek par do — dono Bitsch Mountbatten se oonche lag rahe the, jiske paas sirf teen chevrons the."
+ },
+ {
+  "exp_s": 122491,
+  "exp_e": 122663,
+  "len": 172,
+  "q": "To yeh teen inspectors hain? Benson, Welch aur apne",
+  "text": "To yeh teen inspectors hain? Benson, Welch aur apne classmates ki baaton se mutasir hokar Klein me itni samajh aa gayi ki woh raasta de kar kamre ki taraf ishaara kar dein."
+ },
+ {
+  "exp_s": 125226,
+  "exp_e": 125280,
+  "len": 54,
+  "q": "Welch bhi is shareer ke asli maalik ki tarah mar gay",
+  "text": "Welch bhi is shareer ke asli maalik ki tarah mar gaya?"
+ },
+ {
+  "exp_s": 125281,
+  "exp_e": 125305,
+  "len": 24,
+  "q": "Yeh thoda daraawana hai!",
+  "text": "Yeh thoda daraawana hai!"
+ },
+ {
+  "exp_s": 125529,
+  "exp_e": 125553,
+  "len": 24,
+  "q": "Shayad khudkhushi thi...",
+  "text": "Shayad khudkhushi thi..."
+ },
+ {
+  "exp_s": 125920,
+  "exp_e": 126296,
+  "len": 376,
+  "q": "Ek ladki kursi par ghutno ke bal baithi hai aur apna",
+  "text": "Ek ladki kursi par ghutno ke bal baithi hai aur apna chehra paani se bhare basin me daal rahi hai. Uske narm bhoore baal hawa me lehra rahe hain, lekin poori ladki be-harkat hai. Welch zameen par gira hai aur chhat ko ghoor raha hai. Uska maatha khoon se poori tarah bhura-bhura ho gaya hai, aur deewar par takraane ke nishaan khoon ki lakeeron ke saath saaf dikh rahe hain..."
+ },
+ {
+  "exp_s": 127680,
+  "exp_e": 127715,
+  "len": 35,
+  "q": "Damn! Main use chhupana bhool gaya!",
+  "text": "Damn! Main use chhupana bhool gaya!"
+ },
+ {
+  "exp_s": 128031,
+  "exp_e": 128301,
+  "len": 270,
+  "q": "Tumhara search warrant kahan hai? Klein ne poochhne",
+  "text": "Tumhara search warrant kahan hai? Klein ne poochhne ka iraada kiya, lekin phir socha ki Loen Kingdom ke judicial system me search warrant jaisi cheez shayad hoti hi nahi. Kam se kam unhe pata nahi ki hoti hai kya. Aakhir, police force bani hi pandrah-solah saal hui thi."
+ },
+ {
+  "exp_s": 128692,
+  "exp_e": 128950,
+  "len": 258,
+  "q": "Kya yeh aam samajh ki baat nahi ki devtaon ke siwa s",
+  "text": "Kya yeh aam samajh ki baat nahi ki devtaon ke siwa sab mar jaate hain? Klein ne taali-matoli ke liye taiyaar the, lekin achanak yaad aaya ki unhone kisi khatre ki surat me police se “judne” ka socha tha — par uske liye unke paas koi wajah ya bahana nahi tha."
+ },
+ {
+  "exp_s": 129772,
+  "exp_e": 129861,
+  "len": 89,
+  "q": "Yeh jhooth itna ghatiya hai ki isse unki aur unke sa",
+  "text": "Yeh jhooth itna ghatiya hai ki isse unki aur unke saathiyon ki aqal ki beizzati hoti hai!"
+ },
+ {
+  "exp_s": 129862,
+  "exp_e": 129943,
+  "len": 81,
+  "q": "Behtar hota ki aap khud ko pagal dikhate, yaaddasht",
+  "text": "Behtar hota ki aap khud ko pagal dikhate, yaaddasht kho jaane ka naatak karne se!"
+ },
+ {
+  "exp_s": 130181,
+  "exp_e": 130237,
+  "len": 56,
+  "q": "Kya? Usne sach me maan liya? Klein khud hairan reh g",
+  "text": "Kya? Usne sach me maan liya? Klein khud hairan reh gaye."
+ },
+ {
+  "exp_s": 130398,
+  "exp_e": 130493,
+  "len": 95,
+  "q": "Expert? Meri yaadein wapas laane me madad? Psycholog",
+  "text": "Expert? Meri yaadein wapas laane me madad? Psychology ke kshetra me? Klein ne bhaunh chadhaayi."
+ },
+ {
+  "exp_s": 130494,
+  "exp_e": 130582,
+  "len": 88,
+  "q": "Hey, agar unhe Earth ki yaadein khul gayin to? Unhe",
+  "text": "Hey, agar unhe Earth ki yaadein khul gayin to? Unhe achanak apna muh dhakne ka mann hua."
+ },
+ {
+  "exp_s": 130986,
+  "exp_e": 131143,
+  "len": 157,
+  "q": "Bass? Aaj ke liye itna hi? Koi aur sawaal nahi, koi",
+  "text": "Bass? Aaj ke liye itna hi? Koi aur sawaal nahi, koi gehri jaanch nahi? Ya mujhe thane le jaakar torture par maloomat nahi nikaalni? Klein uljhan me pad gaye."
+ },
+ {
+  "exp_s": 131797,
+  "exp_e": 131911,
+  "len": 114,
+  "q": "Norm yeh hai ki sab ek saath mar jayein? Bahut khush",
+  "text": "Norm yeh hai ki sab ek saath mar jayein? Bahut khush hoon ki main zinda hoon? Khushnaseeb hoon ki main zinda hoon?"
+ }
+]

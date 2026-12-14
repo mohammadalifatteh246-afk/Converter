@@ -1,0 +1,73 @@
+{
+ "batch": 4,
+ "source_pdf": "Clown - LotM Vol. 1-compressed.pdf",
+ "source_pages": "171-225",
+ "page_count": 55,
+ "chapters": [
+  {
+   "chapter": 16,
+   "title": "Rat-Baiting With Dogs",
+   "pages": "171-185",
+   "blocks": 135,
+   "italics": 30,
+   "footnotes": 2
+  },
+  {
+   "chapter": 17,
+   "title": "Special Operations Department",
+   "pages": "186-194",
+   "blocks": 76,
+   "italics": 12,
+   "footnotes": 0
+  },
+  {
+   "chapter": 18,
+   "title": "Origin and Cause",
+   "pages": "195-202",
+   "blocks": 57,
+   "italics": 3,
+   "footnotes": 0
+  },
+  {
+   "chapter": 19,
+   "title": "Sealed Artifacts",
+   "pages": "204-212",
+   "blocks": 60,
+   "italics": 4,
+   "footnotes": 0
+  },
+  {
+   "chapter": 20,
+   "title": "The Forgetful Dunn",
+   "pages": "213-225",
+   "blocks": 117,
+   "italics": 17,
+   "footnotes": 0
+  }
+ ],
+ "totals": {
+  "blocks": 445,
+  "paragraphs": 438,
+  "source_words": 12098,
+  "hinglish_words": 12335,
+  "italics": 66,
+  "footnotes": 2
+ },
+ "verification": "ch16-ch20: build_chapter.py + verify_chapter.py dono zero problems; 66 whole-paragraph italics aur 2 footnote (Ch 16) apni jagah; non-ASCII audit clean (sirf accents aur quotes)",
+ "glossary": "../glossary.json",
+ "seams": [
+  "Ch 17 ka pehla block Ch 16 ke aakhri block jaisa hai ('Blackthorn Security Company.') — source me hi repeat, dono jagah rakha",
+  "p.203 skip — Ch 19 p.204 se shuru (chapter-map.json)"
+ ],
+ "next_batch": {
+  "batch": 5,
+  "source_pages": "226-275",
+  "starts_at": "Chapter 21"
+ },
+ "deliverables": {
+  "pdf": "batches/batch04.pdf (53 pages, A5)",
+  "html": "batches/batch04.html",
+  "markdown": "batches/batch04.md",
+  "chapters": "batches/chapters/ch16..ch20 (.md/.md/.md + -source.json/-tr.json)"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "batch": 3,
+ "source_pdf": "Clown - LotM Vol. 1-compressed.pdf",
+ "source_pages": "123-170",
+ "page_count": 48,
+ "chapters": [
+  {
+   "chapter": 11,
+   "title": "Real Culinary Skills",
+   "pages": "123-132",
+   "blocks": 82
+  },
+  {
+   "chapter": 12,
+   "title": "Here Again",
+   "pages": "133-142",
+   "blocks": 87
+  },
+  {
+   "chapter": 13,
+   "title": "Nighthawk",
+   "pages": "143-151",
+   "blocks": 77
+  },
+  {
+   "chapter": 14,
+   "title": "The Medium",
+   "pages": "152-162",
+   "blocks": 95
+  },
+  {
+   "chapter": 15,
+   "title": "The Invitation",
+   "pages": "163-170",
+   "blocks": 64
+  }
+ ],
+ "totals": {
+  "blocks": 405,
+  "hinglish_words": 10509,
+  "italics": 55,
+  "footnotes": 1
+ },
+ "verification": "ch11-ch15: build_chapter.py + verify_chapter.py dono zero problems; 55 whole-paragraph italics aur ek footnote apni jagah",
+ "glossary": "../glossary.json",
+ "next_batch": {
+  "batch": 4,
+  "source_pages": "171-220",
+  "starts_at": "Chapter 16"
+ },
+ "deliverables": {
+  "pdf": "batches/batch03.pdf (45 pages, A5, print-ready)",
+  "html": "batches/batch03.html (browser reading copy)",
+  "markdown": "batches/batch03.md"
+ }
+}

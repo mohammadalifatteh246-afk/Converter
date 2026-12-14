@@ -1,0 +1,54 @@
+{
+ "batch": 2,
+ "source_pdf": "Clown - LotM Vol. 1-compressed.pdf",
+ "source_pages": "68-117",
+ "page_count": 50,
+ "chapters": [
+  {
+   "chapter": 6,
+   "title": "Beyonder",
+   "pages": "68-77",
+   "blocks": 76
+  },
+  {
+   "chapter": 7,
+   "title": "Code Names",
+   "pages": "78-87",
+   "blocks": 85
+  },
+  {
+   "chapter": 8,
+   "title": "A New Era",
+   "pages": "88-101",
+   "blocks": 125
+  },
+  {
+   "chapter": 9,
+   "title": "The Notebook",
+   "pages": "102-112",
+   "blocks": 86
+  },
+  {
+   "chapter": 10,
+   "title": "The Norm",
+   "pages": "113-117",
+   "blocks": 84
+  }
+ ],
+ "totals": {
+  "blocks": 456,
+  "hinglish_words": 12143
+ },
+ "verification": "ch06-ch10: inline italics (133 spans) aur dono footnotes Doc me live find_text anchors se verify hue; chapter 6-10 ke headings + body poore 132292 index tak insert hain",
+ "glossary": "../glossary.json",
+ "next_batch": {
+  "batch": 3,
+  "source_pages": "118-167",
+  "starts_at": "Chapter 11"
+ },
+ "deliverables": {
+  "pdf": "batches/batch02.pdf (46 pages, A5, print-ready)",
+  "html": "batches/batch02.html (browser reading copy)",
+  "markdown": "batches/batch02.md"
+ }
+}
