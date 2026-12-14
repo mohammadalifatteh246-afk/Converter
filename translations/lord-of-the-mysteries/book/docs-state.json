@@ -4,8 +4,8 @@
  "url": "https://docs.google.com/document/d/1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk/edit",
  "tab_id": "t.0",
  "header_id": "kix.if1cf4o09jvv",
- "doc_end_index": 318873,
- "chapters_appended": 25,
+ "doc_end_index": 380195,
+ "chapters_appended": 30,
  "chapter_spans": {
   "1": [
    600,
@@ -71,9 +71,29 @@
   "22": 271044,
   "23": 281553,
   "24": 293417,
-  "25": 306046
+  "25": 306046,
+  "26": [
+   318729,
+   318749
+  ],
+  "27": [
+   332107,
+   332135
+  ],
+  "28": [
+   343583,
+   343607
+  ],
+  "29": [
+   354353,
+   354404
+  ],
+  "30": [
+   366516,
+   366547
+  ]
  },
- "next_chapter_start_index": 318873,
+ "next_chapter_start_index": 379863,
  "formatting": {
   "page": "A5 420x595pt, margins 45pt",
   "body": "NORMAL_TEXT style: EB Garamond 400, 10.5pt, #1b1a17, justified; per-paragraph overrides only for title/index/chapter/caption",
@@ -84,7 +104,7 @@
   "header": "Lord of the Mysteries · Hinglish, 8pt italic centered"
  },
  "append_rule": "google_docs append_text inserts BEFORE the final newline; every chunk must start with '\\n'",
- "built_by": "tools/docs_build.py plan -> 11 insert_text chunks + batch 3 (Ch11-15), batch 4 (Ch16-20), batch 5 (Ch21-25: 16 chunks of the 58,954-char payload at 259,439, end 318,391; 5 HEADING_1 + Rye 17pt headings, 47 italic runs, 1 footnote at 8pt, body NORMAL_TEXT/JUSTIFIED; back matter rebuilt (17 plates + 16 captions), Contents rows Ch21-25 inserted at 765 and the back-matter labels moved below them; tab end 318,872)",
+ "built_by": "tools/docs_build.py plan -> 11 insert_text chunks + batch 3 (Ch11-15), batch 4 (Ch16-20), batch 5 (Ch21-25: 16 chunks of the 58,954-char payload at 259,439, end 318,391; 5 HEADING_1 + Rye 17pt headings, 47 italic runs, 1 footnote at 8pt, body NORMAL_TEXT/JUSTIFIED; back matter rebuilt (17 plates + 16 captions), Contents rows Ch21-25 inserted at 765 and the back-matter labels moved below them; tab end 318,872) Batch 6 (Ch26-30) 2026-12-01: body 318729..379862 (61,133 chars), Contents rows 795-953, italics 34, footnotes 2.",
  "indices_note": "live anchors 2026-12-01 (find_text): Ch21 259585 / Ch22 271044 / Ch23 281553 / Ch24 293417 / Ch25 306046 / End of Volume 318537(blank)+318539(heading) / To Be Continued 318842 / tab end 318872. Ch21-25 body span 259585..318537 = 58,952 chars = book/docs-batch5-body.txt exactly. tools/audit_doc.py verify me 13 find_text probes hain jo payload->live delta 0 par gate karte hain.",
  "layout": {
   "body": "EB Garamond 10pt justified, line spacing 100, space before/after 0",

@@ -1,0 +1,76 @@
+{
+ "batch": 6,
+ "source_pdf": "Clown - LotM Vol. 1-compressed.pdf",
+ "source_pages": "271-318",
+ "page_count": 48,
+ "chapters": [
+  {
+   "chapter": 26,
+   "title": "Practice",
+   "pages": "271-280",
+   "blocks": 86,
+   "italics": 14,
+   "footnotes": 1,
+   "source_words": 2234,
+   "hinglish_words": 2396
+  },
+  {
+   "chapter": 27,
+   "title": "Siblings’ Dinner",
+   "pages": "281-289",
+   "blocks": 72,
+   "italics": 6,
+   "footnotes": 0,
+   "source_words": 1979,
+   "hinglish_words": 2110
+  },
+  {
+   "chapter": 28,
+   "title": "Secret Order",
+   "pages": "290-298",
+   "blocks": 66,
+   "italics": 5,
+   "footnotes": 1,
+   "source_words": 1863,
+   "hinglish_words": 1960
+  },
+  {
+   "chapter": 29,
+   "title": "“Jobs” and Rentals Are Serious Business",
+   "pages": "299-307",
+   "blocks": 66,
+   "italics": 2,
+   "footnotes": 0,
+   "source_words": 2063,
+   "hinglish_words": 2164
+  },
+  {
+   "chapter": 30,
+   "title": "Brand New Beginning",
+   "pages": "308-318",
+   "blocks": 88,
+   "italics": 7,
+   "footnotes": 0,
+   "source_words": 2304,
+   "hinglish_words": 2359
+  }
+ ],
+ "totals": {
+  "blocks": 378,
+  "italics": 34,
+  "footnotes": 2,
+  "source_words": 10443,
+  "hinglish_words": 10989
+ },
+ "seams": {
+  "starts_at": "Chapter 26",
+  "ends_at": "Chapter 30",
+  "next_chapter": "Chapter 31 (Potion, p319)"
+ },
+ "next_batch": {
+  "batch": 7,
+  "source_pages": "319-368",
+  "starts_at": "Chapter 31",
+  "source_range_note": "ch31 p319 .. ch35 p? (measure with chapter-map.json before extracting)"
+ }
+}

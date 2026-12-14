@@ -59,6 +59,7 @@ Source: `Clown - LotM Vol. 1-compressed.pdf` — **2,061 pages, 213 chapters**.
 | 3 | 123–170 (48 pages) | 11–15 (Real Culinary Skills → The Invitation) | ✅ done, Doc me live |
 | 4 | 171–225 (55 pages) | 16–20 (Rat-Baiting With Dogs → The Forgetful Dunn) | ✅ done, Doc me live |
 | 5 | 226–270 (45 pages) | 21–25 (An Old Friend In A Different World → Cathedral) | ✅ done, Doc me live |
+| 6 | 271–318 (48 pages) | 26–30 (Practice → Brand New Beginning) | ✅ done, Doc me live |
 
 Page 1–15 = blank + Table of Contents (headers, front/full cover, synopsis).
 Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na toote.
@@ -69,7 +70,7 @@ Har batch chapter boundary par khatam hota hai, taaki koi chapter beech se na to
 book/Lord-of-the-Mysteries-Vol-1-Hinglish.pdf   # ✅ print edition (A5 PDF)
 book/docs-payload.json         # ✅ Doc transfer payload (text + ranges)
 book/docs-applied.json         # ✅ Doc me jo actually lagaya gaya (batches 1-5 + layout pass; 38 plates)
-book/expected.txt              # ✅ Doc ka canonical text (Ch25 tak; tab end 318,873 incl. 17 plates)
+book/expected.txt              # ✅ Doc ka canonical text (Ch25 tak; tab end 318,873 incl. 17 plates) — Ch26–30 ka payload `docs-batch6-body.txt` (61,133 chars)
 book/docs-plan.json            # ✅ per-chapter spans + style plan
 batches/
   batch01.pdf             # ✅ batch 1 ki A5 copy (50 pages)
@@ -83,6 +84,7 @@ batches/
   batch03-meta.json       # Ch 11–15 ka wahi record
   batch04.pdf / .md / .html   # Ch 16–20 ka wahi record
   batch05.pdf (43 pp) / .md / .html   # Ch 21–25 ka wahi record
+  batch06.pdf / .md / .html   # Ch 26–30 ka wahi record (batch06-meta.json)
   batch01-source.json     # extract kiya hua English source (audit ke liye)
   chapters/
     ch01.md … ch15.md     # rendered Hinglish (deliverable)
@@ -144,7 +146,11 @@ apne aap jud jaate hain — naya chapter translate hote hi bas:
 Aur ye PDF dobara ban jati hai, saare chapters ke saath, fresh contents aur
 bookmarks ke saath. Koi manual jodna nahi.
 
-Abhi: **25 adhyaay · 206 pages** · PDF bookmarks (Ch 1–25) · A5 · 6.6 MB.
+Abhi: **30 adhyaay · 243 pages** · PDF bookmarks (Ch 1–30) · A5 · 6.7 MB.
+
+Ch 26–30 (Practice → Brand New Beginning) add hue: Contents me 5 naye rows, body me
+Ch 26 p190, Ch 27 p198, Ch 28 p205, Ch 29 p211, Ch 30 p218; back matter p224 se.
+`verify_book_pdf.py` OK (243 pages, koi fallback/overflow/blank page nahi).
 
 Ch 21–25 pehle PDF me nahi aa rahe the (committed file 20-adhyaay/173-page build par
 atki hui thi, jabki `--check` 25 files uthata hai). `build_book_pdf.py` dobara chalane
@@ -160,11 +166,13 @@ Ch 25 (p182) tak, back matter p189 se. `verify_book_pdf.py` OK.
 document_id : 1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk
 tab_id      : t.0
 header_id   : kix.if1cf4o09jvv
-end_index   : 318903
+end_index   : 380195
 ```
 
-Abhi: **25 adhyaay** · live tab end **318,903** (Ch 1–25 + back matter; 17 plates).
-Body: `book/expected.txt` 318,853 chars; Ch 21–25 span 259,585–318,537.
+Abhi: **30 adhyaay** · live tab end **380,195** (Ch 1–25 + Ch 26–30 + back matter; 17 plates).
+Body: `book/expected.txt` 318,853 chars (Ch 25 tak); Ch 26–30 ka span **318,729–379,862**
+(`book/docs-batch6-body.txt`, 61,133 chars). Contents rows Ch 26–30: 794–953.
+Ch 26 318,729 · Ch 27 332,107 · Ch 28 343,583 · Ch 29 354,353 · Ch 30 366,516 · End of Volume 379,863.
 Digits ke bawajood ye `docs-state.json`, `docs-applied.json` aur `doc_anchors.py`
 me record hain — live `find_text` hi ground truth hai.
 

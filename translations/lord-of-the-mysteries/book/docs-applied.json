@@ -1,7 +1,7 @@
 {
  "document_id": "1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk",
  "tab_id": "t.0",
- "order": "type (48+5) -> paragraph (57+10) -> italics+footnotes (135+56) -> images (21, descending index). Batch 3 inserts no image; its body went in before 'End of Volume' and shifted every back-matter index +58,025. Layout pass 2026-12-01: cleared inherited pageBreakBefore on the five chapter bodies, restored NORMAL_TEXT+JUSTIFIED+spacing-0, added a 12pt first-line indent to the 8 continuation runs, re-applied HEADING_1 + pageBreakBefore on the 5 chapter titles, and deleted the stray duplicate 'End of Volume'/'Pathways Guide' + empty paragraphs from the Contents. 18 requests in one batch; every range was re-measured with find_text after the Contents insert shifted the tab by +93.",
+ "order": "type (48+5) -> paragraph (57+10) -> italics+footnotes (135+56) -> images (21, descending index). Batch 3 inserts no image; its body went in before 'End of Volume' and shifted every back-matter index +58,025. Layout pass 2026-12-01: cleared inherited pageBreakBefore on the five chapter bodies, restored NORMAL_TEXT+JUSTIFIED+spacing-0, added a 12pt first-line indent to the 8 continuation runs, re-applied HEADING_1 + pageBreakBefore on the 5 chapter titles, and deleted the stray duplicate 'End of Volume'/'Pathways Guide' + empty paragraphs from the Contents. 18 requests in one batch; every range was re-measured with find_text after the Contents insert shifted the tab by +93. Batch 6 (Ch26-30) inserted before 'End of Volume' at 318570, then Contents rows at 794 (+159 shift -> body base 318729); ek 2-char content fix (+2) ke baad poori styling re-applied at base 318729.",
  "type_requests": [
   {
    "updateTextStyle": {
@@ -5715,5 +5715,80 @@
    }
   },
   "verified": "every insert gated on get_document_end_index (end == previous end + chunk length); final tab end 318872 (318873 exclusive) == expected.txt 318,855 chars + 17 images; find_text live: Contents 97, Ch1 911, Ch16 190422, Ch21 259585, Ch22 271044, Ch23 281553, Ch24 293417, Ch25 306046, End of Volume 318559, To Be Continued — Faceless 318842"
+ },
+ "batch6": {
+  "chapters": "26-30",
+  "blocks": 378,
+  "payload_chars": 61133,
+  "italics": 34,
+  "footnotes": 2,
+  "images": 0,
+  "body_base": 318729,
+  "body_end": 379862,
+  "headings": [
+   318729,
+   332107,
+   343583,
+   354353,
+   366516
+  ],
+  "chapter_titles": [
+   "Chapter 26: Practice",
+   "Chapter 27: Siblings’ Dinner",
+   "Chapter 28: Secret Order",
+   "Chapter 29: “Jobs” and Rentals Are Serious Business",
+   "Chapter 30: Brand New Beginning"
+  ],
+  "contents_rows": {
+   "insert_at": 794,
+   "chars": 159,
+   "titles": [
+    "Chapter 26: Practice",
+    "Chapter 27: Siblings’ Dinner",
+    "Chapter 28: Secret Order",
+    "Chapter 29: “Jobs” and Rentals Are Serious Business",
+    "Chapter 30: Brand New Beginning"
+   ],
+   "style": "Rye 400 10.5pt crimson, CENTER, pageBreakBefore false (Ch16-25 rows jaisa)"
+  },
+  "footnote_ranges": [
+   [
+    331949,
+    332107
+   ],
+   [
+    354306,
+    354353
+   ]
+  ],
+  "note": "Text inserted before 'End of Volume' in 4 chunks (lens 18949/18767/18901/4165) at 318570 pre-shift; chunk3 ne EoV heading ko beech se kata tha — delete_text 375538..379704 + insert_text @375536 se EoV clean hua (379702). Contents rows 794 par insert hone se saara body +159 shift hua -> base 318729.",
+  "content_fix": {
+   "what": "Doc me ek 2-char gap: 'gale ko garma di' (payload me 'garma diya') — Ch27 me",
+   "fix": "insert_text 'ya' @338359 (2 chars) + italic true @338359..338361; isse par Ch28-30 ke saare indices +2 hue",
+   "verified": "post-fix probes: Aakhirkaar kaam khatam hua 377024, Klein ne bina hichkichahat jawab diya 379816, End of Volume 379864, Chapter 28 343583, Chapter 29 354353, Chapter 30 366516, Rubáiyát 354309, Mere baayein ek bathroom hai 368729 — sab delta 0"
+  },
+  "restyle": {
+   "applied": "2026-12-01",
+   "reason": "batch 6 body styling pehle shift se pehle (base 318570) lagi thi; Contents insert (+159) aur 2-char content fix (+2) ke baad saare ranges 2 se galat pad rahe the, aur ek galat footnote range ne ek italic paragraph ka hissa 8pt muted kar diya tha",
+   "heading_type_requests": 5,
+   "heading_paragraph_requests": 5,
+   "body_paragraph_requests": 5,
+   "footnote_requests": 4,
+   "italic_requests": 34,
+   "requests_per_call_cap": 20,
+   "final": {
+    "heading_font": "Rye",
+    "heading_pt": 13.0,
+    "heading_bold": false,
+    "heading_color": "crimson 0.549/0.122/0.157",
+    "named_style": "HEADING_1",
+    "alignment": "CENTER",
+    "pageBreakBefore": true,
+    "body": "NORMAL_TEXT JUSTIFIED pageBreakBefore:false spaceAbove/Below 0 lineSpacing 100",
+    "footnote": "8pt muted 0.29/0.27/0.235, italic false, alignment START"
+   },
+   "reverts": "do galat ranges (354147..354193 aur 355568..355666 unshifted) ko default EB Garamond 10.5pt ink / italic true se restore kiya gaya"
+  },
+  "verified": "find_text live (2026-12-01): Chapter 26 318729, Chapter 27 332107, Chapter 28 343583, Chapter 29 354353, Chapter 30 366516, End of Volume 379863; body span 318729..379862 = docs-batch6-body.txt 61,133 chars; ital 34 runs applied; footnotes 331949..332107 & 354306..354353"
  }
 }

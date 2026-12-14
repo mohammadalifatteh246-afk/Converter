@@ -146,7 +146,13 @@ def check_chapter_page_starts(reader):
     starts = {}
     for number, pg in enumerate(reader.pages, 1):
         text = (pg.extract_text() or '').strip()
-        m = re.match(r'^Chapter (\d+): ', text)
+        first = text.splitlines()[0] if text else ''
+        # The Contents can spill onto several pages, and a spilled page starts
+        # with a chapter row too ("Chapter 29: ... .. 211"). A row carries dot
+        # leaders plus a page number; the real heading carries neither.
+        if first.startswith('Contents') or re.search(r'(\.{2,}|…)\s*\d+$', first):
+            continue
+        m = re.match(r'^Chapter (\d+): ', first)
         if m:
             starts.setdefault(int(m.group(1)), number)
     check(starts, 'no chapter opens a page (chapter heading is never first on a page)')

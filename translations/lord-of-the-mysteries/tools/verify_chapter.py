@@ -34,7 +34,10 @@ IDENTICAL_OK = {'Transmigration!', '...', 'Clink! Clang!', 'Tap! Tap! Tap!',
                 '“Heave-ho!”',
                 # batch 5: the newspaper byline and the cathedral's own name —
                 # both are proper nouns the glossary keeps verbatim (Ch 25)
-                '“Reporter: John Browning.”', 'Saint Selena Cathedral!'}
+                '“Reporter: John Browning.”', 'Saint Selena Cathedral!',
+                # batch 6: a pure English greeting the source gives as a one-line
+                # paragraph -- the same idiom Ch 21 and Ch 26 keep verbatim
+                '“Good evening, Sir.”'}
 
 
 def md_blocks(path):
