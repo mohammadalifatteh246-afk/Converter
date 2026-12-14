@@ -153,12 +153,50 @@ def master_and_encode(
         )
 
 
+def publish_delivery(stem: str, clip_dir: Path, delivery_dir: Path) -> dict[str, Any]:
+    """Copy the finished MP3 and its record into the version-controlled folder.
+
+    Working audio under ``output/`` is ignored by Git and is not preserved
+    between sessions, so a finished chapter has to be published somewhere
+    durable or it is simply lost. WAV masters and per-line clips stay behind:
+    they are reproducible from the manifest and far too large to track.
+    """
+
+    clip_dir = Path(clip_dir)
+    delivery_dir = Path(delivery_dir)
+    mp3 = clip_dir / f"{stem}.mp3"
+    if not mp3.is_file():
+        raise FileNotFoundError(f"nothing to publish: {mp3.name} does not exist")
+    delivery_dir.mkdir(parents=True, exist_ok=True)
+
+    delivered: list[str] = []
+    for source in (mp3, clip_dir / f"{stem}-render.json", clip_dir / f"{stem}-qa.json"):
+        if source.is_file():
+            target = delivery_dir / source.name
+            target.write_bytes(source.read_bytes())
+            delivered.append(target.name)
+    payload = mp3.read_bytes()
+    return {
+        "stem": stem,
+        "delivery_dir": str(delivery_dir),
+        "delivered_files": sorted(delivered),
+        "bytes": len(payload),
+        "sha256": hashlib.sha256(payload).hexdigest(),
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, required=True)
     parser.add_argument("--clip-dir", type=Path, required=True)
     parser.add_argument("--stem", required=True)
     parser.add_argument("--post-gain-db", type=float, default=0.0)
+    parser.add_argument(
+        "--delivery-dir",
+        type=Path,
+        default=ROOT / "delivery",
+        help="version-controlled folder that keeps the finished MP3",
+    )
     args = parser.parse_args()
 
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
@@ -186,7 +224,11 @@ def main() -> int:
     (args.clip_dir / f"{args.stem}-render.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"Assembled {len(planned)} lines -> {report['duration_seconds']:.2f}s")
+    published = publish_delivery(args.stem, args.clip_dir, args.delivery_dir)
+    print(
+        f"Assembled {len(planned)} lines -> {report['duration_seconds']:.2f}s; "
+        f"published {published['bytes'] / 1e6:.1f} MB to {published['delivery_dir']}"
+    )
     return 0
 
 

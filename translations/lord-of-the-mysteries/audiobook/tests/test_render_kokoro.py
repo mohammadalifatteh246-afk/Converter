@@ -16,6 +16,14 @@ import render_kokoro  # noqa: E402
 from scene_manifest import build_scenes  # noqa: E402
 from source import build_block_ledger, load_payload  # noqa: E402
 
+# The rejected Kokoro renderer still hashes its pinned ONNX weights for
+# provenance, and those weights live under the ignored, non-persistent
+# output/ directory. Skip rather than fail when the download is absent.
+pytestmark = pytest.mark.skipif(
+    not render_kokoro.MODEL_PATH.is_file(),
+    reason=f"pinned Kokoro model is not present at {render_kokoro.MODEL_PATH}",
+)
+
 
 class FakeKokoro:
     def __init__(self, failures: int = 0):

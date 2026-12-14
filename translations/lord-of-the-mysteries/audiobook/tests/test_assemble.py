@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import sys
 from pathlib import Path
 
@@ -103,3 +104,28 @@ def test_an_override_never_adds_silence_before_the_first_line() -> None:
           "audio_file": "a.wav", "lead_gap_override_seconds": 2.0}]
     )
     assert planned[0]["lead_gap_seconds"] == 0.0
+
+
+def test_publish_delivery_copies_only_the_durable_files(tmp_path: Path) -> None:
+    clips = tmp_path / "output"
+    clips.mkdir()
+    (clips / "ch99.mp3").write_bytes(b"mp3-bytes")
+    (clips / "ch99-render.json").write_text("{}", encoding="utf-8")
+    (clips / "ch99-master.wav").write_bytes(b"huge-master")
+    (clips / "ch99-01-line.wav").write_bytes(b"per-line-clip")
+    delivery = tmp_path / "delivery"
+
+    record = assemble.publish_delivery("ch99", clips, delivery)
+
+    copied = sorted(p.name for p in delivery.iterdir())
+    assert copied == ["ch99-render.json", "ch99.mp3"]
+    assert record["bytes"] == len(b"mp3-bytes")
+    assert record["sha256"] == hashlib.sha256(b"mp3-bytes").hexdigest()
+    assert record["delivered_files"] == copied
+
+
+def test_publish_delivery_refuses_when_the_mp3_is_missing(tmp_path: Path) -> None:
+    clips = tmp_path / "output"
+    clips.mkdir()
+    with pytest.raises(FileNotFoundError, match="ch99.mp3"):
+        assemble.publish_delivery("ch99", clips, tmp_path / "delivery")
