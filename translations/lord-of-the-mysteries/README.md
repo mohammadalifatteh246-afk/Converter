@@ -114,7 +114,12 @@ apne aap jud jaate hain — naya chapter translate hote hi bas:
 Aur ye PDF dobara ban jati hai, saare chapters ke saath, fresh contents aur
 bookmarks ke saath. Koi manual jodna nahi.
 
-Abhi: **15 adhyaay · 146 pages** · PDF bookmarks (Ch 1–15) · A5.
+Abhi: **25 adhyaay · 206 pages** · PDF bookmarks (Ch 1–25) · A5 · 6.6 MB.
+
+Ch 21–25 pehle PDF me nahi aa rahe the (committed file 20-adhyaay/173-page build par
+atki hui thi, jabki `--check` 25 files uthata hai). `build_book_pdf.py` dobara chalane
+par PDF 206 pages ka ban gaya — Contents me Ch 21–25 ke rows, body me Ch 21 (p156) se
+Ch 25 (p182) tak, back matter p189 se. `verify_book_pdf.py` OK.
 
 
 ## 📗 THE GOOGLE DOC BOOK (asli book — yahi badhti hai)
@@ -125,10 +130,11 @@ Abhi: **15 adhyaay · 146 pages** · PDF bookmarks (Ch 1–15) · A5.
 document_id : 1F2sxAiYvCJQCMSBN_rbaKkGHyXWdd7yFsDVC1SyFxfk
 tab_id      : t.0
 header_id   : kix.if1cf4o09jvv
-end_index   : 190338
+end_index   : 318903
 ```
 
-Abhi: **15 adhyaay · 1,355 paragraphs · 190,315 characters · 188 italics · 3 footnotes · 21 plates.**
+Abhi: **25 adhyaay** · live tab end **318,903** (Ch 1–25 + back matter; 17 plates).
+Body: `book/expected.txt` 318,853 chars; Ch 21–25 span 259,585–318,537.
 Digits ke bawajood ye `docs-state.json`, `docs-applied.json` aur `doc_anchors.py`
 me record hain — live `find_text` hi ground truth hai.
 
