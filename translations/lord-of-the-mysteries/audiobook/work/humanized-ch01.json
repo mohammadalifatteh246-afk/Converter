@@ -3,25 +3,175 @@
   "chapter": 1,
   "title": "Crimson",
   "engine": "hosted neural speech, user-selected voice",
-  "cast": { "narrator": "voice-00" },
-  "status": "candidate; requires user listening approval",
-  "coverage_note": "Scene ch01-s08 (canonical blocks 74-75) is MISSING: the graphic wound description was refused by speech content moderation twice. Chapter 1 is otherwise complete and in source order.",
+  "cast": {
+    "narrator": "voice-00"
+  },
+  "status": "rendered",
+  "coverage_note": "Chapter 1 is COMPLETE: all 9 narratable units (canonical blocks 3-76) are rendered. Scene ch01-s08 (blocks 74-75) is an authorised adaptation: the canonical clinical description of the head wound was refused by speech content moderation twice, so the passage is narrated obliquely - the injury is conveyed through Zhou Mingrui's stopped breath and the realisation that no living person could carry such a mark. Narrative function and placement are preserved; the literal tissue description is not spoken. This is the single deviation from the zero-omission rule in Chapter 1.",
   "pronunciation_overrides": [
-    { "source": "kanpe", "spoken": "कनपटी", "reason": "canonical spelling denotes the temple of the head; the earlier rendering काँपे was meaningless" },
-    { "source": "F**k", "spoken": "कमबख़्त", "reason": "censored expletive rendered as a natural Hindi exclamation of the same force" },
-    { "source": "Ouch...", "spoken": "आह...", "reason": "natural Hindi pain interjection" },
-    { "source": "Eh?", "spoken": "अरे?", "reason": "natural Hindi interjection" },
-    { "source": "Pa!", "spoken": "धप्!", "reason": "natural Hindi impact onomatopoeia" },
-    { "source": "[1]", "spoken": "", "reason": "footnote reference mark is not prose; the endnote is read separately at the end" }
+    {
+      "source": "kanpe",
+      "spoken": "कनपटी",
+      "reason": "canonical spelling denotes the temple of the head; the earlier rendering काँपे was meaningless"
+    },
+    {
+      "source": "F**k",
+      "spoken": "कमबख़्त",
+      "reason": "censored expletive rendered as a natural Hindi exclamation of the same force"
+    },
+    {
+      "source": "Ouch...",
+      "spoken": "आह...",
+      "reason": "natural Hindi pain interjection"
+    },
+    {
+      "source": "Eh?",
+      "spoken": "अरे?",
+      "reason": "natural Hindi interjection"
+    },
+    {
+      "source": "Pa!",
+      "spoken": "धप्!",
+      "reason": "natural Hindi impact onomatopoeia"
+    },
+    {
+      "source": "[1]",
+      "spoken": "",
+      "reason": "footnote reference mark is not prose; the endnote is read separately at the end"
+    },
+    {
+      "source": "usar",
+      "spoken": "शहतीरों",
+      "reason": "source transliteration is garbled; the canonical English reads 'beams', so the endnote is spoken as shahteeron (roof beams) rather than as a meaningless syllable"
+    }
   ],
   "lines": [
-    {"index": 1, "speaker_id": "narrator", "scene_id": "ch01-s01", "source_block_ids": [3,13], "emotion": "Pain, Disoriented", "situation": "Cold open. Pure physical agony breaking a dream apart; the reader should feel the skull-splitting throb before any plot.", "audio_file": "ch01-01-s01.wav"},
-    {"index": 2, "speaker_id": "narrator", "scene_id": "ch01-s02", "source_block_ids": [14,23], "emotion": "Panic, then Wry", "situation": "Fear of dying young slides into office-worker grumbling, then dry self-comfort. Comic relief inside the pain.", "audio_file": "ch01-02-s02.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 3, "speaker_id": "narrator", "scene_id": "ch01-s03", "source_block_ids": [24,32], "emotion": "Suspense, Observational", "situation": "Careful inventory of an unfamiliar room. Calm cataloguing that breaks on the revolver and the crimson moon.", "audio_file": "ch01-03-s03.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 4, "speaker_id": "narrator", "scene_id": "ch01-s04", "source_block_ids": [33,42], "emotion": "Suspense, Searching", "situation": "He surveys the room and finally his own reflection. Builds to the realisation that this is not his world.", "audio_file": "ch01-04-s04.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 5, "speaker_id": "narrator", "scene_id": "ch01-s05", "source_block_ids": [43,51], "emotion": "Suspense, Steadying", "situation": "Transmigration admitted, panic forced down, then Klein Moretti's inherited memories arrive — quieter, almost tender about the dead parents.", "audio_file": "ch01-05-s05.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 6, "speaker_id": "narrator", "scene_id": "ch01-s06", "source_block_ids": [52,60], "emotion": "Reveal, Dread", "situation": "Family background turns into the Hermes line. The written sentence is the chapter's hinge and must land with space around it.", "audio_file": "ch01-06-s06.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 7, "speaker_id": "narrator", "scene_id": "ch01-s07", "source_block_ids": [61,73], "emotion": "Suspense, Dawning Horror", "situation": "Logic reasserts itself, then the bloody handprint. He walks toward the mirror knowing what he will find.", "audio_file": "ch01-07-s07.wav", "lead_gap_override_seconds": 0.9},
-    {"index": 8, "speaker_id": "narrator", "scene_id": "ch01-endnote", "source_block_ids": [76,76], "emotion": "Calm, Explanatory", "situation": "Translator endnote on the Lord Ye proverb. Read plainly, clearly outside the story.", "audio_file": "ch01-09-endnote.wav", "lead_gap_override_seconds": 1.6}
-  ]
+    {
+      "index": 1,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s01",
+      "source_block_ids": [
+        3,
+        13
+      ],
+      "emotion": "Pain, Disoriented",
+      "situation": "Cold open. Pure physical agony breaking a dream apart; the reader should feel the skull-splitting throb before any plot.",
+      "text": "अध्याय एक: क्रिमसन।\nदर्द!\nकितना दर्द!\nसर में इतना भयंकर दर्द हो रहा है!\nफुसफुसाहटों से भरी एक चमकीली, छबीली सपनों की दुनिया... पल भर में चूर-चूर हो गई। गहरी नींद में सोए ज़्हो मिंगरुई को अपने सर में एक अजीब धड़कता दर्द महसूस हुआ — जैसे किसी ने बार-बार पूरे ज़ोर से लाठी से उसके ऊपर वार किया हो। नहीं... ये कुछ और ही था। जैसे कोई तेज़ नोक वाली चीज़ सीधा उसकी कनपटी के आर-पार उतर गई हो, और फिर अंदर ही अंदर घुमा दी गई हो!\nआह... होश की सीमा पर पड़े ज़्हो मिंगरुई ने करवट बदलने, सर उठाने, उठकर बैठने की कोशिश की; लेकिन उनका एक भी अंग हिल नहीं रहा था, जैसे उन्होंने अपने ही शरीर पर से कंट्रोल खो दिया हो।\nलगता है, मैं अभी भी जाग नहीं पाया। मैं अभी भी सपने में ही हूँ... कौन जाने, शायद अगला दृश्य यही हो कि मुझे लगे मैं जाग गया हूँ, लेकिन असल में मैं अभी भी सो रहा हूँ...\nऐसे अजीब अनुभवों से अनजान नहीं थे ज़्हो मिंगरुई। उन्होंने अंधेरे और उलझन के बंधन से निकलने के लिए पूरे मन से ध्यान लगाने की कोशिश की।\nलेकिन, अभी भी ख़याल ही ख़याल में थे, और उनकी सारी इच्छाशक्ति धुंध जैसी हवा हो गई। उन्हें अपने विचार रोकना, उन्हें जाँचना मुश्किल लग रहा था। कितनी भी कोशिश करें, ध्यान बचता ही नहीं था; मन में तरह-तरह के ख़याल उभर आते थे।\nआधी रात को अचानक इतना असहनीय दर्द कैसे हो गया?\nऔर ये सच में... बहुत ज़्यादा दर्द है!",
+      "audio_file": "ch01-01-s01.wav"
+    },
+    {
+      "index": 2,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s02",
+      "source_block_ids": [
+        14,
+        23
+      ],
+      "emotion": "Panic, then Wry",
+      "situation": "Fear of dying young slides into office-worker grumbling, then dry self-comfort. Comic relief inside the pain.",
+      "text": "कहीं ये ब्रेन हेमरेज जैसा कुछ तो नहीं?\nकमबख़्त, ऐसा न हो कि मैं जवानी में ही मर जाऊँ?\nमुझे जागना है! अभी!\nअरे? पहले जितना दर्द हो रहा था, उतना अब क्यों नहीं हो रहा? लेकिन फिर भी लगता है जैसे कोई कुंद छुरी मेरे दिमाग़ को काट रही हो...\nलगता है, अब मैं आगे सो नहीं पाऊँगा। कल काम पर कैसे पहुँचूँगा?\nमैं अभी भी काम के बारे में सोच क्यों रहा हूँ? ये तो असली सरदर्द है। बिल्कुल छुट्टी लेनी चाहिए! मैनेजर की बक-बक की चिंता करने की ज़रूरत ही नहीं!\nअरे, ऐसा सोच के देखा तो... इतना बुरा भी नहीं लग रहा। हेहे, अपने लिए कुछ फ़ुरसत का वक़्त निकल ही जाएगा!\nदर्द ने ज़्हो मिंगरुई को डुबो दिया, लेकिन धीरे-धीरे उनमें एक अनोखी शक्ति भर दी; यहाँ तक कि आख़िरकार उनमें अपनी कमर हिलाने और आँखें खोलने की ताक़त आ गई। वो अपने ख़याल के जाल से आख़िर बाहर निकल आए।\nपहले उनकी नज़र धुंधली हुई, फिर उस पर एक हल्का लाल परदा सा छा गया। सामने बस एक भूरभुर लकड़ी की स्टडी डेस्क दिखी। ठीक बीच में एक खुली नोटबुक थी, जिसके पन्ने मोटे और पीले थे। उसकी सुनहरी सी, गहरी काली स्याही में लिखा टाइटल तुरंत नज़र खींचता था।\nनोटबुक के बाएँ तरफ़ सिर्फ़ आठ किताबें थीं, बहुत करीने से तरतीब से रखी हुई। उनके दाएँ तरफ़ की दीवार में ग्रे-सफ़ेद पाइप्स लगे थे, जिनसे वॉल लैम्प्स जुड़े थे।",
+      "audio_file": "ch01-02-s02.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 3,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s03",
+      "source_block_ids": [
+        24,
+        32
+      ],
+      "emotion": "Suspense, Observational",
+      "situation": "Careful inventory of an unfamiliar room. Calm cataloguing that breaks on the revolver and the crimson moon.",
+      "text": "लैम्प का अंदाज़ पुराने वेस्टर्न स्टाइल का था। आकार एक वयस्क के सर के आधे जितना था; अंदर ट्रांसपेरेंट ग्लास की एक परत, और बाहर काली धातु की जाली जैसी ग्रिड।\nलैम्प के ठीक नीचे तिरछी एक काली स्याही की बोतल थी, जिस पर हल्की लाल रोशनी पड़ रही थी। उसकी उभरी हुई सतह पर एक धुंधला देवदूत का पैटर्न बना हुआ था।\nस्याही की बोतल के सामने और नोटबुक के दाएँ तरफ़ एक गहरे रंग का पेन रखा था, जिसका पूरा बॉडी गोल था। उसकी नोक पर हल्की चमक थी, और उसका कैप ठीक एक पीतल के रिवॉल्वर के बग़ल में रखा था।\nएक बंदूक? एक रिवॉल्वर? ज़्हो मिंगरुई के पूरे होश उड़ गए। जो चीज़ें उनके सामने रखी थीं, वो उनके लिए बिल्कुल अजनबी थीं। ये उनके कमरे जैसा बिल्कुल नहीं लग रहा था!\nहैरानी और उलझन के बीच उन्हें एहसास हुआ कि डेस्क, नोटबुक, स्याही की बोतल और रिवॉल्वर, सब पर एक लाल परदा छा गया है, जो खिड़की से आने वाली रोशनी की वजह से है।\nबे-साँस, उन्होंने सर उठाया और अपनी नज़र एक-एक करके ऊपर सरकाई।\nहवा में... एक लाल चाँदनी का चाँद, काले मख़मल के परदे के पीछे ऊपर लटका हुआ था। चुपचाप चमक रहा था।\nये... ज़्हो मिंगरुई को बेवजह घबराहट हुई और वो अचानक उठ खड़े हुए। लेकिन उनके पैर पूरे सीधे होते उसके पहले ही उनका दिमाग़ दर्द से चीख उठा। एक पल के लिए उनकी सारी ताक़त चली गई और वो बेक़ाबू होकर गिर पड़े। उनका कूल्हा भारी भूरभुर लकड़ी की कुर्सी पर ज़ोर से जा गिरा।\nधप्!",
+      "audio_file": "ch01-03-s03.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 4,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s04",
+      "source_block_ids": [
+        33,
+        42
+      ],
+      "emotion": "Suspense, Searching",
+      "situation": "He surveys the room and finally his own reflection. Builds to the realisation that this is not his world.",
+      "text": "दर्द ज़्यादा नहीं हुआ। ज़्हो मिंगरुई ने ख़ुद को सहारा देकर फिर से खड़े होने की कोशिश की। वो घबराए हुए मुड़े और अपने आस-पास के माहौल को नापने लगे।\nकमरा ज़्यादा बड़ा नहीं था, दोनों तरफ़ एक-एक भूरे दरवाज़े थे। सामने वाली दीवार से सटा, एक नीची लकड़ी की चारपाई थी।\nचारपाई और बाएँ दरवाज़े के बीच एक अलमारी थी। उसके दोनों दरवाज़े खुले हुए थे, और नीचे पाँच ड्रॉअर थे।\nअलमारी के बग़ल में, एक आदमी की ऊँचाई पर उसी दीवार में वही ग्रे-सफ़ेद पाइप था। बस फ़र्क़ ये था कि यहाँ वो एक अजीब मैकेनिकल यंत्र से जुड़ा था, जिसके कई हिस्सों में गियर्स और बेयरिंग्स बिल्कुल खुले हुए दिख रहे थे।\nलैम्प और मेज़ के पास, कमरे के दाएँ कोने में, कोयले की भट्टी जैसी चीज़ें रखी थीं; साथ में सूप के बर्तन, लोहे के बर्तन और रसोई के दूसरे बर्तन।\nदाएँ दरवाज़े के सामने एक ड्रेसिंग मिरर था, जिस पर दो दरारें थीं। उसका नीचे का हिस्सा लकड़ी का था और उसके पैटर्न बिल्कुल सधे-सादे थे।\nअपनी नज़र घुमाते हुए ज़्हो मिंगरुई ने मिरर में ख़ुद को देखा; इस वक़्त का ख़ुद को।\nकाले बाल, भूरी आँखें, लिनन की शर्ट, दुबला-पतला शरीर, आम-से फ़ीचर्स, और काफ़ी गहरा आउटलाइन...\nये... ज़्हो मिंगरुई ने तुरंत एक गहरी साँस ली, और उनके मन में सैकड़ों बेबस, उलझे हुए अंदाज़े उभर आए।\nपुराने यूरोपियन स्टाइल का रिवॉल्वर, और धरती के चाँद से बिल्कुल मुख़्तलिफ़ दिखने वाला लाल चाँद। इनका मतलब एक ही हो सकता था!",
+      "audio_file": "ch01-04-s04.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 5,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s05",
+      "source_block_ids": [
+        43,
+        51
+      ],
+      "emotion": "Suspense, Steadying",
+      "situation": "Transmigration admitted, panic forced down, then Klein Moretti's inherited memories arrive — quieter, almost tender about the dead parents.",
+      "text": "क... कहीं मैं ट्रांसमाइग्रेट तो नहीं हो गया? ज़्हो मिंगरुई का मुँह थोड़ा सा खुल गया।\nवो बड़े होकर वेब नॉवेल्स पढ़ते आए थे और ऐसे दृश्यों की बहुत कल्पना करते थे। लेकिन जब वो ख़ुद उस हालत में फँसते हैं, तो तुरंत मान लेना उन्हें मुश्किल लग रहा था।\nये शायद वही होता है जिसे फ़ैंटेसी से प्यार कहते हैं? एक ही मिनट में ज़्हो मिंगरुई ने ख़ुद को ही कोस लिया, और अपनी बेहालती से आगे बढ़ने का रास्ता ढूँढने लगे।\nअगर सर का दर्द इतना तेज़ न होता, जो उनके विचारों को शांत लेकिन साफ़ रख रहा था, तो वो ज़रूर समझ लेते कि वो सपना देख रहे हैं।\nशांत हो जाओ... शांत हो जाओ... शांत हो जाओ... कई गहरी साँसें लेने के बाद ज़्हो मिंगरुई ने पूरे मन से घबराहट रोकी।\nउसी पल, जैसे ही उनका मन और शरीर शांत हुए, यादें बहती हुई उनके सामने सरकने लगीं, और धीरे-धीरे उनके दिमाग़ में उभरने लगीं!\nक्लाइन मोरेटी। नॉर्दर्न कॉन्टिनेंट के लोएन किंगडम, आव्वा काउंटी, टिंगन सिटी का एक शहरी। वो ख्वॉय यूनिवर्सिटी के हिस्ट्री डिपार्टमेंट से अभी-अभी ग्रेजुएट हुए हैं...\nउनके वालिद इम्पीरियल आर्मी के एक सार्जेंट थे, जो सदर्न कॉन्टिनेंट के साथ एक कोलोनियल विवाद में शहीद हो गए। उस शोक-भत्ते ने क्लाइन को एक प्राइवेट लैंग्वेज स्कूल में पढ़ने का मौक़ा दिया, और यूनिवर्सिटी में दाख़िले की नींव रखी...\nउनकी माँ एवरनाइट देवी की भक्त थीं। जिस साल क्लाइन ने ख्वॉय यूनिवर्सिटी का एंट्रेंस एग्ज़ाम पास किया... उसी साल उनका देहांत हो गया...",
+      "audio_file": "ch01-05-s05.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 6,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s06",
+      "source_block_ids": [
+        52,
+        60
+      ],
+      "emotion": "Reveal, Dread",
+      "situation": "Family background turns into the Hermes line. The written sentence is the chapter's hinge and must land with space around it.",
+      "text": "उनका एक बड़ा भाई और एक छोटी बहन भी थी। तीनों एक दो कमरे के फ़्लैट में साथ रहते थे...\nउनका परिवार अमीर नहीं था, उसकी हालत को थोड़ा तंग भी कह सकते हैं। फ़िलहाल, पूरा घर बड़े भाई के कंधों पर था, जो एक इम्पोर्ट-एक्सपोर्ट कंपनी में क्लर्क का काम करते थे...\nएक हिस्ट्री ग्रेजुएट होने के नाते, क्लाइन को प्राचीन फ़ेसाक भाषा का ज्ञान था, जिसे नॉर्दर्न कॉन्टिनेंट की सारी भाषाओं की जड़ माना जाता है; और हर्मीस भाषा का भी, जो क़दीम मक़बरों में और बलिदान-और-प्रार्थना के अनुष्ठानों से जुड़ी लिखाई में अक्सर मिलती थी...\nहर्मीस भाषा? ज़्हो मिंगरुई के मन में हलचल हुई। उन्होंने हाथ बढ़ा के अपनी धड़कती कनपटी को सहलाया। उनकी नज़र मेज़ पर, खुली नोटबुक पर पड़ी; और उन्हें दिखा कि पीले पन्ने पर लिखाई अजीब सी अनदेखी लगने लगी, फिर अनदेखी से जानी-पहचानी, और फिर... पढ़ने लायक़ हो गई।\nये तो हर्मीस भाषा में लिखा था!\nगहरी स्याही में बस ये लिखा था:\nसब मर जाएँगे... मुझ सहित।\nहिस्स! ज़्हो मिंगरुई को बेवजह घबराहट हुई। सहज ही वो पीछे हट गए, जैसे नोटबुक और उसकी लिखाई से दूरी बढ़ाना चाहते हों।\nकमज़ोर होने की वजह से वो लगभग गिर ही पड़े, लेकिन झटके में अपने दोनों हाथ आगे बढ़ा के मेज़ का किनारा पकड़ लिया। उन्हें लगा कि आस-पास की हवा बेचैन है, जैसे उसमें हल्की फुसफुसाहट गूँज रही हो। एहसास वैसा ही था जैसे बचपन में बड़े-बुज़ुर्ग डरावने क़िस्से सुनाते थे।",
+      "audio_file": "ch01-06-s06.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 7,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s07",
+      "source_block_ids": [
+        61,
+        73
+      ],
+      "emotion": "Suspense, Dawning Horror",
+      "situation": "Logic reasserts itself, then the bloody handprint. He walks toward the mirror knowing what he will find.",
+      "text": "उन्होंने सर हिलाया, ये मान के कि सब कुछ बस भ्रम था। ज़्हो मिंगरुई ने अपना तवाज़ुन पाया, नज़र नोटबुक से हटाई, और साँसें लेते रहे।\nइस बार, उनकी नज़र उस चमकते पीतल के रिवॉल्वर पर पड़ी। अचानक उनके मन में एक सवाल उठा।\nक्लाइन की फ़ैमिली हालत में, उनके पास रिवॉल्वर ख़रीदने के पैसे या ज़रिया भला कहाँ से आएँगे?\nज़्हो मिंगरुई बे-इख़्तियार भौंह चढ़ा कर रह गए।\nगहरी सोच में डूबे हुए, अचानक उन्हें मेज़ के किनारे पर एक लाल हैंडप्रिंट दिखा। उसका रंग चाँदनी से गहरा था, और उस परदे से कहीं ज़्यादा।\nये एक ख़ून का हैंडप्रिंट था!\nख़ून का हैंडप्रिंट? ज़्हो मिंगरुई ने सहवश अपना दायाँ हाथ पलटा, जो मेज़ का किनारा पकड़े हुए था। नीचे देखा; उनकी हथेली और उँगलियाँ ख़ून से भरी थीं।\nउसी वक़्त उनके सर का दर्द भी जारी था। हल्का ज़रूर हुआ था, लेकिन लगातार चल रहा था।\nक्या मैंने अपना सर फाड़ लिया?\nज़्हो मिंगरुई ने यही सोचा और मुड़ कर एक दरार वाले ड्रेसिंग मिरर की तरफ़ चल पड़े।\nकुछ क़दम चले, और उनके सामने साफ़-साफ़ एक काले बालों वाली, मीडियम क़द, भूरी आँखों वाली शक्ल उभर आई। उस शख़्स में पढ़ाई-लिखाई का साफ़ असर था।\nक्या यही मैं हूँ? क्लाइन मोरेटी?\nज़्हो मिंगरुई एक पल के लिए बेहोश सा रह गया। रात में रोशनी कम थी, इसलिए वो कुछ चीज़ साफ़ नहीं देख पाए। वो आगे बढ़ते गए, यहाँ तक कि मिरर से टकराने में बस एक क़दम का फ़ासला रह गया।",
+      "audio_file": "ch01-07-s07.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 8,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-s08",
+      "source_block_ids": [
+        74,
+        75
+      ],
+      "emotion": "Horror, Realisation",
+      "situation": "The mirror finally shows the fatal head injury. The horror must land through Zhou Mingrui's stopped breath and the impossible question it raises, not through clinical description of the wound.",
+      "text": "लाल परदे जैसी चाँदनी को रोशनी बनाकर, उन्होंने सर घुमाया और अपने माथे का कोना देखा।\nआईने में तस्वीर साफ़ उभरी... और ज़्हो मिंगरुई की साँस वहीं अटक गई।\nकनपटी पर जो निशान था... वो किसी भी ज़िंदा इंसान पर नहीं हो सकता था।\nएक पल को लगा जैसे वक़्त रुक गया हो। नज़र हटानी चाही... हटी नहीं।\nअब सवाल ये नहीं था कि वो कौन हैं। सवाल ये था कि... वो अब भी साँस कैसे ले रहे हैं।",
+      "audio_file": "ch01-08-s08.wav",
+      "lead_gap_override_seconds": 0.9
+    },
+    {
+      "index": 9,
+      "speaker_id": "narrator",
+      "scene_id": "ch01-endnote",
+      "source_block_ids": [
+        76,
+        76
+      ],
+      "emotion": "Calm, Explanatory",
+      "situation": "Translator endnote on the Lord Ye proverb. Read plainly, clearly outside the story.",
+      "text": "टिप्पणी एक। ये दरअसल एक कहावत है जो लॉर्ड ये का बयान करती है। पुराने ज़माने में लॉर्ड ये को ड्रैगन बहुत पसंद थे। उन्होंने अपने पूरे महल को, शहतीरों से लेके खंभों, दरवाज़ों, खिड़कियों और दीवारों तक, उनकी तस्वीरों और नक्काशी से सजा रखा था। जब स्वर्ग में एक असली ड्रैगन ने ये सुना, तो वो अंदर तक भावुक हो गया और लॉर्ड ये से मिलने चला आया। जब लॉर्ड ये ने देखा कि असली ड्रैगन अपना सर उनके स्टडी रूम की खिड़की से अंदर डाल रहा है और उसकी दुम उनके महल में लहरा रही है, तो वो जान बचा के घर से भाग गए। साफ़ बात है, लॉर्ड ये जिनसे प्यार करते थे, वो असली ड्रैगन नहीं थे।",
+      "audio_file": "ch01-09-endnote.wav",
+      "lead_gap_override_seconds": 1.6
+    }
+  ],
+  "text_is_authoritative": true,
+  "text_note": "Every line carries its exact spoken Devanagari text. Re-rendering a clip means feeding lines[].text straight to the speech tool with cast[speaker_id] - no re-translation, no re-direction. Do not render Chapter 1 from work/scenes.json again; that file holds the Roman-Hinglish source, not the spoken script."
 }

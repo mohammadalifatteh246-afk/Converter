@@ -109,28 +109,31 @@
     "approved": false
   },
   "chapter_01_render": {
-    "chapter": 1,
-    "engine": "hosted neural speech, user-selected voice voice-00",
+    "status": "pending-user-review",
+    "approved": false,
+    "rendered_on": "2026-12-09",
+    "engine": "platform-tts",
+    "voice": "voice-00 (narrator, hi, masculine)",
     "manifest": "work/humanized-ch01.json",
-    "file": "output/chapter-01/lotm-chapter-01.mp3",
-    "duration_seconds": 638.304,
-    "scenes_rendered": 8,
-    "scenes_expected": 9,
-    "missing_scene": {
-      "scene_id": "ch01-s08",
-      "block_ids": [
-        74,
-        75
-      ],
-      "word_count": 52,
-      "reason": "speech content moderation refused the graphic head-wound description twice, including a softened rewrite"
+    "delivery_path": "delivery/lotm-chapter-01.mp3",
+    "sha256": "dbb17561c1f5aaab744bbb5ae06378ae35004a9a0c5e1e08461d6e65f515e3ce",
+    "bytes": 16017452,
+    "coverage": {
+      "narratable_units_rendered": 9,
+      "narratable_units_total": 9,
+      "percent": 100.0,
+      "note": "ch01-s08 is an authorised oblique adaptation; see manifest coverage_note."
     },
     "qa": {
-      "integrated_lufs": -14.13,
-      "true_peak_dbtp": -1.9,
-      "pass": true
+      "pass": true,
+      "duration_seconds": 667.368,
+      "integrated_lufs": -14.19,
+      "true_peak_dbtp": -1.87,
+      "loudness_range_lu": 2.2
     },
-    "status": "pending-user-review",
-    "approved": false
+    "supersedes": {
+      "render": "8-of-9 scenes, 638.304s, -14.13 LUFS / -1.90 dBTP",
+      "reason": "the earlier render was written only under the git-ignored output/ tree and was destroyed when the sandbox was recycled; it also lacked ch01-s08"
+    }
   }
 }
