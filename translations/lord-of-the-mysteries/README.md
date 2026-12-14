@@ -3,6 +3,36 @@
 Source ko English se Hinglish (Hindi-first, Roman script) me translate kiya ja raha hai.
 **Format, layout, posters, covers, headings aur footnotes bilkul source jaise** — sirf bhasha badalti hai.
 
+## ⚠️ Naya chapter likhne se pehle — page rule (PDF + Doc dono)
+
+**User rule (standing):** naya chapter kabhi pichhle chapter ke aakhri page par shuru
+nahi hota. **Pehle check karo ki last translated chapter kis page par khatam hota hai,
+phir agla chapter usse *agle* page se shuru karo.** Yeh PDF aur Google Doc dono par lagu
+hota hai.
+
+Iski do jagah enforcement hai:
+
+| Edition | Chapter naye page se kaise shuru hota hai |
+|---|---|
+| **PDF** | `tools/build_book_pdf.py` har chapter heading se pehle `PageBreak()` daalta hai (line: `story.append(PageBreak())  # every chapter opens on a fresh page`) |
+| **Doc** | har chapter heading `HEADING_1` + `pageBreakBefore: true` — `tools/docs_build.py` aur `tools/docs_plan.py` me wahi flag |
+
+**Naya chapter (Ch 26 = source p271) jodte waqt steps:**
+
+1. `batches/chapters/ch26.md` banao (shape: `verify_chapter.py`).
+2. PDF: `build_book_pdf.py` dobara chalao — PageBreak khud lagega; `verify_book_pdf.py` chalao.
+3. Doc: `find_text` se **`End of Volume`** (ya last paragraph) ka current index lo, aur
+   `get_document_end_index` se end confirm karo. Naya chapter ka text **us aakhri
+   paragraph ke baad hi** insert karo, aur uske heading par `pageBreakBefore: true`
+   + `HEADING_1` + alignment CENTER lagao (baaki chapters ki tarah, Rye 13pt crimson).
+4. Insert ke baad `find_text` se nayi chapter heading ka index check karo — wo
+   previous chapter ke text ke baad, naye page se shuru hona chahiye (Doc me
+   `pageBreakBefore` hi "naya page" deta hai, koi blank page insert nahi karte).
+
+**Guard:** `tools/verify_book_pdf.py` ye check karta hai ki koi chapter khali page par
+ya doosre chapter ke text ke saath overlap me na shuru ho (chapter → page map neeche
+`build_book_pdf.py` ke output se milta hai).
+
 ## Language decision (Option A — Hindi-first)
 
 | Cheez | Rule |

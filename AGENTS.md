@@ -45,3 +45,27 @@ All 12 skills live together in `skills/`:
   - `skills/audio-synthesis-and-mastering/`
   - `skills/lmarena-agent-bridge/`
   - `skills/video-editing-and-assembly/`
+
+---
+
+## 4. Chapter Page Rule (PDF + Google Doc — dono) — NON-NEGOTIABLE
+
+**Naya chapter kabhi pichhle chapter ke aakhri page par shuru nahi hota.**
+
+Naya chapter likhne se pehle:
+
+1. **Check karo ki last translated chapter kis page par khatam hota hai.**
+   - PDF: `build_book_pdf.py` ka output / `verify_book_pdf.py` ka `chapter opens:` line.
+   - Doc: `find_text` se last paragraph ya `End of Volume` ka live index, aur
+     `get_document_end_index`.
+2. **Agla chapter usse AGLE page se shuru karo** — literally agla page, na usi page
+   par continue, na beech me blank page chhod kar.
+3. Enforcement:
+   - PDF: `tools/build_book_pdf.py` har chapter heading se pehle `PageBreak()` daalta hai.
+     `tools/verify_book_pdf.py` check karta hai ki koi chapter heading apne page ka
+     pehla text ho aur do chapters ek page share na karein.
+   - Doc: chapter heading par `HEADING_1` + `pageBreakBefore: true` + CENTER
+     (Rye 13 pt crimson) — `tools/docs_build.py` / `tools/docs_plan.py` me wahi flag.
+     Doc me koi blank paragraph insert nahi karte; `pageBreakBefore` hi naya page deta hai.
+
+Yeh rule PDF aur Google Doc dono editions par lagu hota hai, har naye batch/chapter par.

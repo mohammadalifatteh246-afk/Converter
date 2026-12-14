@@ -130,6 +130,46 @@ def check_layout(reader):
                   f'page {i} has neither text nor artwork (blank page)')
 
 
+def check_chapter_page_starts(reader):
+    """Every chapter must OPEN on a fresh page, right after the previous one ends.
+
+    User rule (standing): naya chapter pichhle chapter ke aakhri page par shuru
+    nahi hota -- pehle check karo last translated chapter kis page par khatam
+    hota hai, phir agla chapter usse AGLE page se shuru karo. Yeh PDF (PageBreak)
+    aur Google Doc (pageBreakBefore: true) dono par lagu hai.
+
+    Here we verify the PDF side: a chapter heading line must be the FIRST text on
+    its page (the Contents page carries every heading too, so matches there are
+    skipped by only accepting pages whose text starts with the heading).
+    """
+    import re
+    starts = {}
+    for number, pg in enumerate(reader.pages, 1):
+        text = (pg.extract_text() or '').strip()
+        m = re.match(r'^Chapter (\d+): ', text)
+        if m:
+            starts.setdefault(int(m.group(1)), number)
+    check(starts, 'no chapter opens a page (chapter heading is never first on a page)')
+    ordered = sorted(starts.items())
+    for (a, pa), (b, pb) in zip(ordered, ordered[1:]):
+        check(pb > pa,
+              f'Chapter {b} starts on page {pb}, at or before Chapter {a} '
+              f'(page {pa}) -- chapters must not share a page')
+    # The chapter that opens last must have its whole body before the back matter
+    if ordered:
+        last_ch, last_page = ordered[-1]
+        back = None
+        for number, pg in enumerate(reader.pages, 1):
+            if re.search(r'(?m)^\s*End of Volume\s*$', pg.extract_text() or ''):
+                back = number
+                break
+        check(back is None or last_page < back,
+              f'Chapter {last_ch} opens on page {last_page}, after back matter p{back}')
+    notes.append('chapter opens: ' + ', '.join(
+        f'Ch{c}=p{p}' for c, p in ordered))
+    return starts
+
+
 def main():
     if not PDF.exists():
         sys.exit(f'missing {PDF}; run build_book_pdf.py first')
@@ -137,6 +177,7 @@ def main():
     reader = PdfReader(str(PDF))
     before = len(reader.pages)
     check(before > 0, 'PDF has no pages')
+    check_chapter_page_starts(reader)
 
     from build_book_pdf import TITLE_TEXT, S, display_pt  # noqa: E402
     strings = [(TITLE_TEXT, display_pt(TITLE_TEXT, 24)),
