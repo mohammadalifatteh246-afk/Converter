@@ -19,6 +19,19 @@ See [AGENTS.md](./AGENTS.md), [GEMINI.md](./GEMINI.md), and [.agent/rules/compul
 
 ---
 
+## Active Projects
+
+| Project | Guide | Status |
+|---|---|---|
+| **Lord of the Mysteries — Hindi Audiobook** | [`translations/lord-of-the-mysteries/AUDIOBOOK-GUIDE.md`](./translations/lord-of-the-mysteries/AUDIOBOOK-GUIDE.md) | Paused. Read the guide before starting any audio work on this book. |
+
+> **Agents:** if the user asks for Hindi audiobook narration of *Lord of the Mysteries*, read
+> `translations/lord-of-the-mysteries/AUDIOBOOK-GUIDE.md` **first**. It is self-contained and
+> records the user's non-negotiable rules, the engines already rejected, the full production
+> pipeline, and where the deleted implementation lives in Git history.
+
+---
+
 ## All 12 Skills (`skills/`)
 
 ### Core Conversion, Writing & Strategy Skills (6)
